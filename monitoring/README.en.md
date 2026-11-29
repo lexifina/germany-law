@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Germany only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-28 13:18 UTC, Gesetze im Internet (Federal Ministry of Justice): 7073 addresses read; 0 added, 0 changed, 0 removed; changes found; 35 not published, 0 of them with no reason. Flags: `verify-differ`, `audit-disagrees`.
+**Last check:** 2026-11-29 06:59 UTC, Gesetze im Internet (Federal Ministry of Justice): 7059 addresses read; 0 added, 2 changed, 0 removed; changes found; 29 not published, 0 of them with no reason. Flags: `verify-differ`, `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Gesetze im Internet (Federal Ministry of Justice)](https://www.gesetze-im-internet.de) | `bund/gesetze/`, `grundgesetz/` | daily | 2026-11-28 13:18 UTC | changes found | watched |
+| [Gesetze im Internet (Federal Ministry of Justice)](https://www.gesetze-im-internet.de) | `bund/gesetze/`, `grundgesetz/` | daily | 2026-11-29 06:59 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-29 05:01](checks/2026-11.md#de-gii-20261129t050106z) | gii | 7059 | 0 | 2 | 0 | 29 (0) | changes found `verify-differ` `audit-disagrees` | — |
 | [2026-11-28 10:01](checks/2026-11.md#de-gii-20261128t100103z) | gii | 7073 | 0 | 0 | 0 | 35 (0) | changes found `verify-differ` `audit-disagrees` | [1](https://github.com/lexifina/germany-law/compare/417b9de7f5e8...14676b312991) |
 | [2026-11-28 09:01](checks/2026-11.md#de-gii-20261128t090103z) | gii | 4 | 0 | 0 | 0 | 0 (0) | the source did not answer | — |
 | [2026-11-28 08:01](checks/2026-11.md#de-gii-20261128t080103z) | gii | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |

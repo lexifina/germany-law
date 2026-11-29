@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-28T13:19:00Z",
+ "generated": "2026-11-29T07:45:47Z",
  "latest": {
   "gii|germany/bund/acts": {
-   "attempt": 5,
+   "attempt": 1,
    "audit": {
     "match_neither": 2,
     "match_new": 3,
@@ -10,64 +10,60 @@
     "method": "read again as the act's HTML page on Gesetze im Internet (BJNR….html, the whole act; the check and verify read its xml.zip): the words of the folder against the page's norms (footnotes, the frame norm's citation and Stand box, and an Inhaltsübersicht's body where the XML holds it as a TOC the converter does not write, left out) with the runner's word check (>= 99.5% of written words on the page, >= 97% of the page's words written)",
     "rows": [
      {
-      "id": "rvo",
-      "published": true,
-      "read": "https://www.gesetze-im-internet.de/rvo/BJNR005090911.html",
-      "verdict": "match_neither",
-      "why": "words: 1315/1369 written found, 1315/3768 source written"
-     },
-     {
-      "id": "seeschstro_1971",
-      "published": true,
-      "read": "https://www.gesetze-im-internet.de/seeschstro_1971/BJNR006410971.html",
-      "verdict": "match_new"
-     },
-     {
-      "id": "strsaareg",
-      "published": true,
-      "read": "https://www.gesetze-im-internet.de/strsaareg/BJNR003390959.html",
-      "verdict": "match_new"
-     },
-     {
-      "id": "agrargeoschdg",
+      "id": "wzg_35usabek",
       "published": false,
-      "read": "https://www.gesetze-im-internet.de/agrargeoschdg/BJNR0090B0026.html",
+      "read": "https://www.gesetze-im-internet.de/wzg_35usabek/BJNR003680952.html",
+      "verdict": "match_neither",
+      "why": "words: 80/81 written found, 80/110 source written"
+     },
+     {
+      "id": "enwfachwbaprofv",
+      "published": false,
+      "read": "https://www.gesetze-im-internet.de/enwfachwbaprofv/BJNR1000A0023.html",
       "verdict": "match_new"
      },
      {
-      "id": "m_nz10dmbek_1999-11-23",
+      "id": "versmeldev",
       "published": false,
-      "read": "https://www.gesetze-im-internet.de/m_nz10dmbek_1999-11-23/BJNR248300999.html",
+      "read": "https://www.gesetze-im-internet.de/versmeldev/BJNR079300016.html",
+      "verdict": "match_new"
+     },
+     {
+      "id": "ewpg",
+      "published": false,
+      "read": "https://www.gesetze-im-internet.de/ewpg/BJNR142310021.html",
+      "verdict": "match_new"
+     },
+     {
+      "id": "m_nz10eurobek_2007-05-05",
+      "published": false,
+      "read": "https://www.gesetze-im-internet.de/m_nz10eurobek_2007-05-05/BJNR074300007.html",
       "verdict": "match_neither",
-      "why": "words: 256/257 written found, 256/295 source written"
+      "why": "words: 233/238 written found, 233/280 source written"
      }
     ],
     "sampled": 5,
     "unread": 0
    },
    "census": {
-    "checked": 880,
-    "current": 6120,
+    "checked": 879,
+    "current": 6126,
     "gone": 4,
     "held": 6154,
     "newest_at_source": "bartschv_2005",
     "newest_in_repo": "bartschv_2005",
-    "pending": 30,
+    "pending": 24,
     "repo": 6150,
     "source_in_scope": 6151
    },
-   "check_id": "de-gii-20261128T100103Z",
-   "commits": {
-    "count": 1,
-    "from": "417b9de7f5e82b97bb1ca837d348edcb325fa27d",
-    "to": "14676b312991e5f538f7fe9030eb3171a214114d"
-   },
+   "check_id": "de-gii-20261129T050106Z",
+   "commits": null,
    "corpus": "germany/bund/acts",
    "error": null,
-   "finished": "2026-11-28T13:18:59Z",
+   "finished": "2026-11-29T06:59:44Z",
    "flags": [
     {
-     "detail": "16 of 880 texts differ from the source",
+     "detail": "20 of 879 texts differ from the source",
      "flag": "verify-differ"
     },
     {
@@ -75,62 +71,64 @@
      "flag": "audit-disagrees"
     }
    ],
-   "gap": 35,
+   "gap": 29,
    "note": "every act on Gesetze im Internet is held here (bund/gesetze/<act>/, the Grundgesetz in grundgesetz/): an act listed and not held is pending-publish; held acts are compared by their xml.zip's Last-Modified with the read this repository last made of them",
    "outcome": "changed",
    "published": {
     "added": [],
-    "changed": [
-     "rvo",
-     "seeschstro_1971",
-     "strsaareg"
-    ],
+    "changed": [],
     "removed": []
    },
-   "requests": 7073,
+   "requests": 7059,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [],
+    "changed": [
+     "bartschv_2005",
+     "luftvzo"
+    ],
     "removed": []
    },
-   "snapshot": "2026-11-27T20:55:10Z",
+   "snapshot": "2026-11-28T20:55:04Z",
    "source": "gii",
-   "started": "2026-11-28T10:01:03Z",
+   "started": "2026-11-29T05:01:06Z",
    "unexplained": 0,
    "update": {
-    "changed": 3,
-    "confirmed": 5,
-    "held": 31
+    "confirmed": 2,
+    "held": 25
    },
    "verify": {
     "acts_held": 6154,
     "cycle_days": 7,
     "examples": [
-     "urag: 1 files differ (e.g. ['index.md']), 18 files the source no longer has",
-     "vagewgdg_3: 1 files differ (e.g. ['index.md']), 14 files the source no longer has",
-     "verkfing: 1 files differ (e.g. ['index.md']), 29 files the source no longer has",
-     "verkfing_1971: 1 files differ (e.g. ['index.md']), 15 files the source no longer has",
-     "versch_ndg: 1 files differ (e.g. ['index.md']), 16 files the source no longer has",
-     "versrmabschr: 1 files differ (e.g. ['index.md']), 16 files the source no longer has",
-     "verwf_g: 1 files differ (e.g. ['index.md']), 7 files the source no longer has",
-     "vkenog: 1 files differ (e.g. ['index.md']), 4 files the source no longer has",
-     "vstrg: 1 files differ (e.g. ['index.md']), 4 files the source no longer has",
-     "wdneuog: 1 files differ (e.g. ['index.md']), 4 files the source no longer has",
-     "wgsvg_ndg: 1 files differ (e.g. ['index.md']), 6 files the source no longer has",
-     "wismutagabkg: 1 files differ (e.g. ['index.md']), 25 files the source no longer has",
-     "wobaug2_ndg: 1 files differ (e.g. ['index.md']), 17 files the source no longer has",
-     "wwsug: 1 files differ (e.g. ['index.md']), 27 files the source no longer has",
-     "wwsuvtranl_i: 1 files differ (e.g. ['index.md']), 22 files the source no longer has",
-     "zg_ndg_4_1964: 1 files differ (e.g. ['index.md']), 2 files the source no longer has"
+     "_appro_ndv_5: 1 files differ (e.g. ['index.md']), 11 files the source no longer has",
+     "_appro_ndv_7: 1 files differ (e.g. ['index.md']), 10 files the source no longer has",
+     "abag: 1 files differ (e.g. ['index.md']), 6 files the source no longer has",
+     "adg: 1 files differ (e.g. ['index.md']), 11 files the source no longer has",
+     "amrnog: 1 files differ (e.g. ['index.md']), 7 files the source no longer has",
+     "aoeg_1977: 1 files differ (e.g. ['index.md']), 74 files the source no longer has",
+     "arztwohnortg: 1 files differ (e.g. ['index.md']), 8 files the source no longer has",
+     "aufenthv: 1 files differ (e.g. ['0072.md']), 0 files the source no longer has",
+     "aufsratabkcheg: 1 files differ (e.g. ['index.md']), 11 files the source no longer has",
+     "bastrlschg: 1 files differ (e.g. ['index.md']), 2 files the source no longer has",
+     "bausfamtg: 1 files differ (e.g. ['index.md']), 4 files the source no longer has",
+     "bbankg: 1 files differ (e.g. ['index.md']), 1 files the source no longer has",
+     "bbvanpg_91: 1 files differ (e.g. ['index.md']), 12 files the source no longer has",
+     "bdgminiano: 1 files differ (e.g. ['index.md']), 9 files the source no longer has",
+     "beamt_besr_ndg_5: 1 files differ (e.g. ['index.md']), 6 files the source no longer has",
+     "beitrentlg: 1 files differ (e.g. ['index.md']), 3 files the source no longer has",
+     "besvng_1: 1 files differ (e.g. ['index.md']), 44 files the source no longer has",
+     "besvng_2: 1 files differ (e.g. ['index.md']), 54 files the source no longer has",
+     "bgsneuregg: 1 files differ (e.g. ['index.md']), 5 files the source no longer has",
+     "bgspersg: 1 files differ (e.g. ['index.md']), 5 files the source no longer has"
     ],
-    "explained": 0,
+    "explained": 3,
     "method": "a seventh of the held acts each check (and the Grundgesetz): the act's xml.zip re-rendered with the repository's converter (tools/bundesrecht.py act_from_xml) and compared with its folder file for file, byte for byte; the Grundgesetz's articles as tools/grundgesetz.py writes them (article_md of gii_units); acts with a gap this check explains (pending, held back by the builder's checks) counted as explained",
     "ok": false,
-    "unread": 0,
-    "versions_checked": 880,
-    "versions_differ": 16
+    "unread": 1,
+    "versions_checked": 879,
+    "versions_differ": 20
    }
   }
  },
