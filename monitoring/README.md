@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Deutschland: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-30 07:00 UTC, Gesetze im Internet (Bundesministerium der Justiz): 7062 Adressen gelesen; 0 hinzugefügt, 2 geändert, 0 entfernt; Änderungen gefunden; 32 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`, `audit-disagrees`.
+**Letzte Prüfung:** 2026-12-01 07:00 UTC, Gesetze im Internet (Bundesministerium der Justiz): 7070 Adressen gelesen; 2 hinzugefügt, 14 geändert, 1 entfernt; Änderungen gefunden; 23 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`, `audit-disagrees`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Gesetze im Internet (Bundesministerium der Justiz)](https://www.gesetze-im-internet.de) | `bund/gesetze/`, `grundgesetz/` | täglich | 2026-11-30 07:00 UTC | Änderungen gefunden | beobachtet |
+| [Gesetze im Internet (Bundesministerium der Justiz)](https://www.gesetze-im-internet.de) | `bund/gesetze/`, `grundgesetz/` | täglich | 2026-12-01 07:00 UTC | Änderungen gefunden | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 05:01](checks/2026-12.md#de-gii-20261201t050108z) | gii | 7070 | 2 | 14 | 1 | 23 (0) | Änderungen gefunden `verify-differ` `audit-disagrees` | [2](https://github.com/lexifina/germany-law/compare/12528c058e53...a3af462d888d) |
 | [2026-11-30 05:01](checks/2026-11.md#de-gii-20261130t050107z) | gii | 7062 | 0 | 2 | 0 | 32 (0) | Änderungen gefunden `verify-differ` `audit-disagrees` | [1](https://github.com/lexifina/germany-law/compare/dc7f3b8674fe...50985f41123a) |
 | [2026-11-29 05:01](checks/2026-11.md#de-gii-20261129t050106z) | gii | 7059 | 0 | 2 | 0 | 29 (0) | Änderungen gefunden `verify-differ` `audit-disagrees` | — |
 | [2026-11-28 10:01](checks/2026-11.md#de-gii-20261128t100103z) | gii | 7073 | 0 | 0 | 0 | 35 (0) | Änderungen gefunden `verify-differ` `audit-disagrees` | [1](https://github.com/lexifina/germany-law/compare/417b9de7f5e8...14676b312991) |
