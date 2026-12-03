@@ -7,6 +7,7 @@
 - [§ 1 Zentrale Einrichtungen zur Zusammenarbeit in kriminalpolizeilichen Angelegenheiten](0001.md)
 - [§ 2 Zentralstelle](0002.md)
 - [§ 3 Internationale Zusammenarbeit](0003.md)
+- [§ 3a Abwehr von Gefahren durch Angriffe auf die Sicherheit in der Informationstechnik](0003a.md)
 - [§ 4 Strafverfolgung](0004.md)
 - [§ 5 Abwehr von Gefahren des internationalen Terrorismus](0005.md)
 - [§ 6 Schutz von Mitgliedern der Verfassungsorgane und der Leitung des Bundeskriminalamtes](0006.md)
@@ -83,13 +84,15 @@
 - [§ 51 Überwachung der Telekommunikation](0051.md)
 - [§ 52 Erhebung von Telekommunikationsverkehrsdaten und Nutzungsdaten](0052.md)
 - [§ 53 Identifizierung und Lokalisierung von Mobilfunkkarten und -endgeräten](0053.md)
+- [§ 53a Informationstechnikbezogene Abwehrmaßnahmen](0053a.md)
 - [§ 54 Platzverweisung](0054.md)
 - [§ 55 Aufenthaltsvorgabe und Kontaktverbot](0055.md)
 - [§ 56 Elektronische Aufenthaltsüberwachung](0056.md)
 - [§ 57 Gewahrsam](0057.md)
 - [§ 58 Durchsuchung von Personen](0058.md)
-- [§ 59 Durchsuchung von Sachen](0059.md)
+- [§ 59 Durchsuchung von Gegenständen](0059.md)
 - [§ 60 Sicherstellung](0060.md)
+- [§ 60a Zurückstellung der Benachrichtigung; Offenbarungsverbot](0060a.md)
 - [§ 61 Betreten und Durchsuchen von Wohnungen](0061.md)
 - [§ 62 Schutz zeugnisverweigerungsberechtigter Personen](0062.md)
 
@@ -109,6 +112,15 @@
 
 - [§ 67 Befugnisse zur Sicherung des Bundeskriminalamtes](0067.md)
 - [§ 68 Sicherheitsüberprüfung](0068.md)
+
+## Abschnitt 8a Befugnisse zur Abwehr von Angriffen auf die Sicherheit in der Informationstechnik
+
+- [§ 68a Befugnisse](0068a.md)
+- [§ 68b Untersagung des Betriebs informationstechnischer Systeme](0068b.md)
+- [§ 68c Einschränkung, Unterbindung und Umleitung von Datenverkehr](0068c.md)
+- [§ 68d Auslesen, Löschen und Verändern gefahrgegenständlicher Daten in informationstechnischen Systemen](0068d.md)
+- [§ 68e Besondere Bestimmungen für Eingriffe in private informationstechnische Systeme](0068e.md)
+- [§ 68f Offenbarungsverbot](0068f.md)
 
 ## Abschnitt 9 Datenschutz und Datensicherheit, Rechte der betroffenen Person
 
@@ -152,6 +164,7 @@
 ## Abschnitt 10 Schlussvorschriften
 
 - [§ 87 Strafvorschriften](0087.md)
+- [§ 87a Bußgeldvorschriften](0087a.md)
 - [§ 88 Berichtspflicht gegenüber dem Deutschen Bundestag](0088.md)
 - [§ 89 Einschränkung von Grundrechten](0089.md)
 - [§ 90 Gerichtliche Zuständigkeit, Verfahren](0090.md)

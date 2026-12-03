@@ -26,6 +26,7 @@
 - [§ 14 Untersuchung der Sicherheit in der Informationstechnik, Auskunftsverlangen](0014.md)
 - [§ 15 Detektion von Angriffsmethoden und von Sicherheitsrisiken für die Netz- und IT-Sicherheit](0015.md)
 - [§ 16 Anordnungen von Maßnahmen des Bundesamtes gegenüber Anbietern von Telekommunikationsdiensten](0016.md)
+- [§ 16a Anordnungen des Bundesamtes gegenüber Top Level Domain Name Registries und Domain-Name-Registry-Dienstleistern](0016a.md)
 - [§ 17 Anordnungen von Maßnahmen des Bundesamtes gegenüber Anbietern von digitalen Diensten](0017.md)
 - [§ 18 Anordnungen von Maßnahmen des Bundesamtes gegenüber Herstellern von IKT-Produkten](0018.md)
 - [§ 19 Bereitstellung von IT-Sicherheitsprodukten](0019.md)
@@ -90,7 +91,7 @@
 ## Teil 6 Verordnungsermächtigungen, Grundrechtseinschränkungen und Berichtspflichten
 
 - [§ 56 Ermächtigung zum Erlass von Rechtsverordnungen](0056.md)
-- [§ 57 Einschränkung von Grundrechten](0057.md)
+- [§ 57 Einschränkung eines Grundrechts](0057.md)
 - [§ 58 Berichtspflichten des Bundesamtes](0058.md)
 
 ## Teil 7 Aufsicht

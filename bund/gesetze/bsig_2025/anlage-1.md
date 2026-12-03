@@ -4,14 +4,14 @@
 | Nummer | Sektor | Branche | Einrichtungsart |
 | 1 | Energie |  |  |
 | 1.1 |  | Stromversorgung |  |
-| 1.1.1 |  |  | Stromlieferanten nach § 3 Nummer 31c EnWG |
-| 1.1.2 |  |  | Betreiber von Elektrizitätsverteilernetzen nach § 3 Nummer 3 EnWG |
-| 1.1.3 |  |  | Betreiber von Übertragungsnetzen nach § 3 Nummer 10 EnWG |
-| 1.1.4 |  |  | Betreiber von Erzeugungsanlagen nach § 3 Nummer 18d EnWG |
+| 1.1.1 |  |  | Stromlieferanten nach § 3 Nummer 94 EnWG |
+| 1.1.2 |  |  | Betreiber von Elektrizitätsverteilernetzen nach § 3 Nummer 9 EnWG |
+| 1.1.3 |  |  | Betreiber von Übertragungsnetzen nach § 3 Nummer 16 EnWG |
+| 1.1.4 |  |  | Betreiber von Erzeugungsanlagen nach § 3 Nummer 43 EnWG |
 | 1.1.5 |  |  | Nominierte Strommarktbetreiber nach Artikel 2 Nummer 8 der Verordnung (EU) 2019/943 |
-| 1.1.6 |  |  | Aggregatoren nach § 3 Nummer 1a EnWG |
-| 1.1.7 |  |  | Betreiber von Energiespeicheranlagen nach § 3 Nummer 15d EnWG |
-| 1.1.8 |  |  | Anbieter von Ausgleichsleistungen nach § 3 Nummer 1b EnWG |
+| 1.1.6 |  |  | Digitale Energiedienste nach § 3 Nummer 26 EnWG |
+| 1.1.7 |  |  | Betreiber von Energiespeicheranlagen nach § 3 Nummer 36 EnWG |
+| 1.1.8 |  |  | Anbieter von Ausgleichsleistungen nach § 3 Nummer 3 EnWG |
 | 1.1.9 |  |  | Ladepunktbetreiber nach § 2 Nummer 8 LSV |
 | 1.2 |  | Fernwärmeversorgung oder Fernkälteversorgung |  |
 | 1.2.1 |  |  | Betreiber von Fernwärme- oder Fernkälteversorgung im Sinne von § 3 Nummer 19 oder Nummer 20 GModG |

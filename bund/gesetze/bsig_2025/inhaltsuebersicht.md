@@ -22,6 +22,7 @@ Aufgaben und Befugnisse
 | § 14 | Untersuchung der Sicherheit in der Informationstechnik, Auskunftsverlangen |
 | § 15 | Detektion von Angriffsmethoden und von Sicherheitsrisiken für die Netz- und IT-Sicherheit |
 | § 16 | Anordnungen von Maßnahmen des Bundesamtes gegenüber Anbietern von Telekommunikationsdiensten |
+| § 16a | Anordnungen des Bundesamtes gegenüber Top Level Domain Name Registries und Domain-Name-Registry-Dienstleistern |
 | § 17 | Anordnungen von Maßnahmen des Bundesamtes gegenüber Anbietern von digitalen Diensten |
 | § 18 | Anordnungen von Maßnahmen des Bundesamtes gegenüber Herstellern von IKT-Produkten |
 | § 19 | Bereitstellung von IT-Sicherheitsprodukten |
@@ -78,7 +79,7 @@ Zertifizierung, Konformitätserklärung und Kennzeichen
 Teil 6
 Verordnungsermächtigungen, Grundrechtseinschränkungen und Berichtspflichten
 | § 56 | Ermächtigung zum Erlass von Rechtsverordnungen |
-| § 57 | Einschränkung von Grundrechten |
+| § 57 | Einschränkung eines Grundrechts |
 | § 58 | Berichtspflichten des Bundesamtes |
 Teil 7
 Aufsicht
