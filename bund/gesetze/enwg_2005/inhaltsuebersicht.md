@@ -135,6 +135,7 @@
 | § 24a | Bundeszuschüsse; Festlegungskompetenz |
 | § 24b | Zuschuss zur anteiligen Finanzierung der Übertragungsnetzkosten; Zahlungsmodalitäten |
 | § 24c | Weiterer Zuschuss zur anteiligen Finanzierung der Übertragungsnetzkosten; Zahlungsmodalitäten; Festlegungskompetenz |
+| § 24d | Zuschuss zur anteiligen Finanzierung der Übertragungsnetzkosten der Jahre 2027 bis 2029; Zahlungsmodalitäten; Festlegungskompetenz |
 | § 25 | Ausnahmen vom Zugang zu den Gasversorgungsnetzen im Zusammenhang mit unbedingten Zahlungsverpflichtungen; Verordnungsermächtigung |
 | § 26 | Zugang zu LNG-Anlagen, vorgelagerten Rohrleitungsnetzen und Gasspeicheranlagen im Bereich der leitungsgebundenen Versorgung mit Erdgas |
 | § 27 | Zugang zu den vorgelagerten Rohrleitungsnetzen; Verordnungsermächtigung |
