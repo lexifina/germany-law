@@ -59,6 +59,7 @@
 - [§ 39 Abwehr unbemannter Fahrzeugsysteme](0039.md)
 - [§ 40 Überwachung der Telekommunikation](0040.md)
 - [§ 41 Identifizierung und Lokalisierung von Mobilfunkkarten und -endgeräten](0041.md)
+- [§ 41a Besondere Abwehrmaßnahmen gegen Angriffe auf die Sicherheit in der Informationstechnik](0041a.md)
 
 #### Titel 2 Weiterverarbeitung und Übermittlung von Daten
 

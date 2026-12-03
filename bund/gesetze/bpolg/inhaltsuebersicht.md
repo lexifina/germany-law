@@ -53,6 +53,7 @@ Datenerhebung
 | § 39 | Abwehr unbemannter Fahrzeugsysteme |
 | § 40 | Überwachung der Telekommunikation |
 | § 41 | Identifizierung und Lokalisierung von Mobilfunkkarten und -endgeräten |
+| § 41a | Besondere Abwehrmaßnahmen gegen Angriffe auf die Sicherheit in der Informationstechnik |
 Titel 2
 Weiterverarbeitung und Übermittlung von Daten
 | § 42 | Weiterverarbeitung personenbezogener Daten |
