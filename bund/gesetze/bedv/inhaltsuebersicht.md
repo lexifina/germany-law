@@ -18,5 +18,4 @@ Kompensationsverfahren, Datenschutz, Datensicherheit
 | § 10 | Anwendbare Regelungen |
 Abschnitt 4
 Sonstige Regelungen, Schlussbestimmungen
-| § 11 | Evaluierung |
-| § 12 | Inkrafttreten |
+| § 11 | Inkrafttreten |

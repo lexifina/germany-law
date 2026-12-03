@@ -24,5 +24,4 @@
 
 ## Abschnitt 4 Sonstige Regelungen, Schlussbestimmungen
 
-- [§ 11 Evaluierung](0011.md)
-- [§ 12 Inkrafttreten](0012.md)
+- [§ 11 Inkrafttreten](0011.md)

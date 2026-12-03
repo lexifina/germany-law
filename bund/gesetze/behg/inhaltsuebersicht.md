@@ -36,9 +36,9 @@ Sanktionen
 | § 22 | Bußgeldvorschriften |
 Abschnitt 7
 Evaluierung
-| § 23 | Erfahrungsbericht |
+| § 23 | (weggefallen) |
 Abschnitt 8
 Schlussvorschriften
-| § 24 | Übergangsbestimmungen |
+| § 24 | Überleitungsregelung; Verordnungsermächtigung |
 | Anlage 1 | Brennstoffe |
 | Anlage 2 | Brennstoffe für die Emissionsberichterstattung in den Jahren 2021 und 2022 |

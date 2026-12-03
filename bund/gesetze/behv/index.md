@@ -25,7 +25,7 @@
 - [§ 9 Besondere Zugangsbedingungen zum Festpreisverkauf](0009.md)
 - [§ 10 Bestimmung der Nachkaufmenge, Mindestkaufmenge](0010.md)
 
-### Unterabschnitt 3 Besondere Vorschriften für die Veräußerung von Emissionszertifikaten für das Jahr 2026
+### Unterabschnitt 3 Besondere Vorschriften für die Veräußerung von Emissionszertifikaten für die Jahre 2026 und 2027
 
 - [§ 11 Versteigerungsmenge, Versteigerungstermine](0011.md)
 - [§ 12 Versteigerungsverfahren](0012.md)
@@ -33,10 +33,10 @@
 - [§ 14 Verkauf der Überschussmenge](0014.md)
 - [§ 15 Verkauf der Nachkaufmenge](0015.md)
 
-### Unterabschnitt 4 Besondere Vorschriften für den Verkauf von Emissionszertifikaten für die Jahre ab dem Jahr 2027
+### Unterabschnitt 4 Besondere Vorschriften für den Verkauf von Emissionszertifikaten für die Jahre ab dem Jahr 2028
 
-- [§ 16 Fortführung des nationalen Brennstoffemissionshandels für die Jahre ab dem Jahr 2027](0016.md)
-- [§ 17 Sonderregelung bei Verschiebung des Beginns des EU-Brennstoffemissionshandels](0017.md)
+- [§ 16 Fortführung des nationalen Brennstoffemissionshandels für die Jahre ab dem Jahr 2028](0016.md)
+- [§ 17 (weggefallen)](0017.md)
 
 ## Abschnitt 3 Nationales Emissionshandelsregister (zu § 12 des Gesetzes)
 
@@ -63,7 +63,7 @@
 ### Unterabschnitt 4 Emissionszertifikate
 
 - [§ 28 Erzeugung von Emissionszertifikaten](0028.md)
-- [§ 29 Einschränkung der Gültigkeit von dem Kalenderjahr 2026 zugeordneten Emissionszertifikaten](0029.md)
+- [§ 29 Einschränkung der Gültigkeit von den Kalenderjahren 2026 und 2027 zugeordneten Emissionszertifikaten](0029.md)
 - [§ 30 Übertragung von veräußerten Emissionszertifikaten](0030.md)
 - [§ 31 Ausführung von Transaktionen](0031.md)
 - [§ 32 Annullierung abgeschlossener Transaktionen](0032.md)

@@ -45,10 +45,10 @@
 
 ## Abschnitt 7 Evaluierung
 
-- [§ 23 Erfahrungsbericht](0023.md)
+- [§ 23 (weggefallen)](0023.md)
 
 ## Abschnitt 8 Schlussvorschriften
 
-- [§ 24 Übergangsbestimmungen](0024.md)
+- [§ 24 Überleitungsregelung; Verordnungsermächtigung](0024.md)
 - [Anlage 1 (zu § 2 Absatz 1)Brennstoffe](anlage-1.md)
 - [Anlage 2 (zu § 7 Absatz 2)Brennstoffe für die Emissionsberichterstattung in den Jahren 2021 und 2022](anlage-2.md)
