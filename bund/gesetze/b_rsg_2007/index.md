@@ -92,7 +92,8 @@ an Wertpapierbörsen
 
 - [§ 48 Freiverkehr](0048.md)
 - [§ 48a KMU-Wachstumsmarkt](0048a.md)
-- [§ 48b Organisiertes Handelssystem an einer Börse](0048b.md)
+- [§ 48b Transparenzanforderungen an Freiverkehre beim Handel von Aktien,deren Emittenten über Mehrstimmrechtsaktienstrukturen verfügen](0048b.md)
+- [§ 48c Organisiertes Handelssystem an einer Börse](0048c.md)
 
 ## Abschnitt 6 Straf- und Bußgeldvorschriften;
 Schlussvorschriften

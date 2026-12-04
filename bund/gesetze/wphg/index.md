@@ -130,6 +130,7 @@
 - [§ 74 Besondere Anforderungen an multilaterale Handelssysteme](0074.md)
 - [§ 75 Besondere Anforderungen an organisierte Handelssysteme](0075.md)
 - [§ 76 KMU-Wachstumsmärkte; Verordnungsermächtigung](0076.md)
+- [§ 76a Transparenzanforderungen an multilaterale Handelssysteme beim Handel von Aktien, deren Emittenten über Mehrstimmrechtsaktienstrukturen verfügen](0076a.md)
 - [§ 77 Direkter elektronischer Zugang](0077.md)
 - [§ 78 Handeln als General-Clearing-Mitglied](0078.md)
 - [§ 79 Mitteilungspflicht von systematischen Internalisierern](0079.md)

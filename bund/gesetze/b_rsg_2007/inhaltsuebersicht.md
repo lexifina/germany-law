@@ -95,7 +95,8 @@
 |  |
 | § 48 | Freiverkehr |
 | § 48a | KMU-Wachstumsmarkt |
-| § 48b | Organisiertes Handelssystem an einer Börse |
+| § 48b | Transparenzanforderungen an Freiverkehre beim Handel von Aktien, deren Emittenten über Mehrstimmrechtsaktienstrukturen verfügen |
+| § 48c | Organisiertes Handelssystem an einer Börse |
 |  |
 | Abschnitt 6 |
 | Straf- und Bußgeldvorschriften; Schlussvorschriften |
