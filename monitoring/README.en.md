@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Germany only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 06:59 UTC, Gesetze im Internet (Federal Ministry of Justice): 7046 addresses read; 0 added, 2 changed, 0 removed; changes found; 33 not published, 0 of them with no reason. Flags: `verify-differ`, `audit-disagrees`.
+**Last check:** 2026-12-08 07:01 UTC, Gesetze im Internet (Federal Ministry of Justice): 7056 addresses read; 1 added, 9 changed, 0 removed; changes found; 22 not published, 0 of them with no reason. Flags: `verify-differ`, `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Gesetze im Internet (Federal Ministry of Justice)](https://www.gesetze-im-internet.de) | `bund/gesetze/`, `grundgesetz/` | daily | 2026-12-07 06:59 UTC | changes found | watched |
+| [Gesetze im Internet (Federal Ministry of Justice)](https://www.gesetze-im-internet.de) | `bund/gesetze/`, `grundgesetz/` | daily | 2026-12-08 07:01 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 05:01](checks/2026-12.md#de-gii-20261208t050112z) | gii | 7056 | 1 | 9 | 0 | 22 (0) | changes found `verify-differ` `audit-disagrees` | [3](https://github.com/lexifina/germany-law/compare/779471e45b2c...50b5bedaf587) |
 | [2026-12-07 05:01](checks/2026-12.md#de-gii-20261207t050112z) | gii | 7046 | 0 | 2 | 0 | 33 (0) | changes found `verify-differ` `audit-disagrees` | — |
 | [2026-12-06 05:03](checks/2026-12.md#de-gii-20261206t050324z) | gii | 7046 | 0 | 2 | 0 | 30 (0) | changes found `verify-differ` `audit-disagrees` | — |
 | [2026-12-05 05:01](checks/2026-12.md#de-gii-20261205t050110z) | gii | 7059 | 0 | 15 | 0 | 36 (0) | changes found `verify-differ` `audit-disagrees` | — |
