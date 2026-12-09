@@ -42,6 +42,7 @@
 - [§ 18 Mindestkontrollsatz; Kontrollstichproben](0018.md)
 - [§ 19 Zeitraum der Kontrollen](0019.md)
 - [§ 20 Kontrollbericht; Information des Begünstigten](0020.md)
+- [§ 20a Übermittlung von Informationen](0020a.md)
 
 ### Abschnitt 2 Verwaltungssanktionen
 
