@@ -110,8 +110,7 @@ The documentation commit comes last, dated `2026-10-28`, so a rebuild gives the 
 
 ## What an AI model did
 
-This repository was built on 28 October 2026 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus
-5.5** (model id `claude-opus-5-5`), working from goals set by the user at Lexifina: a git history of the Grundgesetz with
+This repository was built on 28 October 2026 by an AI model, working from goals set by the user at Lexifina: a git history of the Grundgesetz with
 proper dates, then all German law in one repository named for the country, kept up to date with every correction found.
 
 The model wrote the scripts and these files, chose the design, found the problems corrected above (including by
