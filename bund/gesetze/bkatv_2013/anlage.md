@@ -668,6 +668,7 @@ Fahrlässig begangene Ordnungswidrigkeiten
 |  | Auflagen bei Ausnahmegenehmigungen |  |  |
 | 232 | Als Fahrzeugführer, ohne Halter zu sein, einer vollziehbaren Auflage einer Ausnahmegenehmigung nicht nachgekommen | § 71 § 69a Absatz 5 Nummer 8 | 15 € |
 | 233 | Als Halter einer vollziehbaren Auflage einer Ausnahmegenehmigung nicht nachgekommen | § 71 § 69a Absatz 5 Nummer 8 | 70 € |
+| Lfd. Nr. | Tatbestand | ElektrokleinstfahrzeugeVerordnung(eKFV) | Regelsatz in Euro (€), Fahrverbot in Monaten |
 |  | e) Elektrokleinstfahrzeuge-Verordnung (eKFV) |  |  |
 |  | Betriebsbeschränkungen |  |  |
 | 234 | Elektrokleinstfahrzeug ohne die erforderliche Allgemeine Betriebserlaubnis oder Einzelbetriebserlaubnis auf öffentlichen Straßen in Betrieb gesetzt | § 2 Absatz 1 Satz 1 Nummer 1 § 14 Nummer 1 | 70 € |
@@ -732,16 +733,20 @@ Vorsätzlich begangene Ordnungswidrigkeiten
 | 249 | (weggefallen) |  |  |
 |  | Genehmigungs- oder Erlaubnisbescheid |  |  |
 | 250 | Genehmigungs- oder Erlaubnisbescheid auf Verlangen nicht ausgehändigt | § 46 Absatz 3 Satz 3 § 49 Absatz 4 Nummer 5 | 10 € |
+| Lfd. Nr. | Tatbestand | StVZO | Regelsatz in Euro (€), Fahrverbot in Monaten |
 |  | Verkehrseinrichtungen zum Schutz der Infrastruktur |  |  |
 | 250a | Vorschriftswidrig ein Verbot für Kraftwagen mit einem die Gesamtmasse beschränkenden Zusatzzeichen (Zeichen 251 mit Zusatzzeichen 1053-33) oder eine tatsächliche Höhenbeschränkung (Zeichen 265) nicht beachtet, wobei die Straßenfläche zusätzlich durch Verkehrseinrichtungen (Anlage 4 lfd. Nr. 1 bis 4 zu § 43 Absatz 3 StVO) gekennzeichnet ist. | § 41 Absatz 1 i. V. m. Anlage 2 lfd. Nr. 27 Spalte 3, lfd. Nr. 29 (Zeichen 251) Spalte 3, lfd. Nr. zu 36 bis 40, lfd. Nr. 39 (Zeichen 265) § 43 Absatz 3 Satz 2 § 49 Absatz 3 Nummer 4, 6 | 500 €Fahrverbot 2 Monate |
+| Lfd. Nr. | Tatbestand | FeV | Regelsatz in Euro (€), Fahrverbot in Monaten |
 |  | b) Fahrerlaubnis-VerordnungAushändigen von Führerscheinen und Bescheinigungen |  |  |
 | 251 | Führerschein, Bescheinigung oder die Übersetzung des ausländischen Führerscheins auf Verlangen nicht ausgehändigt | § 4 Absatz 2 Satz 2, 3 § 5 Absatz 4 Satz 2, 3 § 48 Absatz 3 Satz 2 § 48a Absatz 3 Satz 2 § 74 Absatz 4 Satz 5 § 75 Nummer 4 § 75 Nummer 13 | 10 € |
 | 251a | Beim begleiteten Fahren ab 17 Jahren ein Kraftfahrzeug der Klasse B oder BE ohne Begleitung geführt | § 48a Absatz 2 Satz 1 § 75 Nummer 9 | 70 € |
+| Lfd. Nr. | Tatbestand | FZV | Regelsatz in Euro (€), Fahrverbot in Monaten |
 |  | c) Fahrzeug-Zulassungsverordnung |  |  |
 |  | Aushändigen von Fahrzeugpapieren |  |  |
 | 252 | Die Zulassungsbescheinigung Teil I oder sonstige Bescheinigung auf Verlangen nicht ausgehändigt | § 4 Absatz 5 Satz 1 § 13 Absatz 6 Satz 1 § 28 Satz 2 § 31 Satz 3 § 52 Absatz 1 Satz 6 § 77 Nummer 4 | 10 € |
 |  | Betriebsverbot und Beschränkungen |  |  |
 | 253 | Einem Verbot, ein Fahrzeug in Betrieb zu setzen, zuwidergehandelt oder Beschränkung nicht beachtet | § 5 Absatz 1 Satz 1 § 77 Nummer 6 | 70 € |
+| Lfd. Nr. | Tatbestand | StVZO | Regelsatz in Euro (€), Fahrverbot in Monaten |
 |  | d) Straßenverkehrs-Zulassungs-OrdnungErlöschen der Betriebserlaubnis |  |  |
 | 253a | Änderungen am Fahrzeug vorgenommen oder vornehmen lassen, die zum Erlöschen der Betriebserlaubnis führen | § 19 Absatz 2 Satz 3 § 69a Absatz 2 Nummer 1a |  |
 | 253a.1 | – als Hersteller oder Importeur |  | 800 € |
