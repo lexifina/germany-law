@@ -1,4 +1,4 @@
-# Besondere Gebührenverordnung des Bundesministeriums für Digitales und Verkehr für telekommunikationsrechtliche Tätigkeiten
+# Besondere Gebührenverordnung des Bundesministeriums für Digitales und Staatsmodernisierung für telekommunikationsrechtliche Tätigkeiten
 
 - [Eingangsformel](eingangsformel.md)
 - [§ 1 Erhebung von Gebühren und Auslagen](0001.md)

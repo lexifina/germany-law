@@ -161,8 +161,8 @@ Abschnitt 3
 Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (eIDAS-Verordnung) und Vertrauensdienstegesetz (VDG)
 | Nummer | Gebühren- oder Auslagentatbestand | Gebühren/Auslagen in Euro |
 | 1 | Erteilung des Qualifikationsstatus für Vertrauensdiensteanbieter und die von ihnen erbrachten Vertrauensdienste nach Artikel 21 Absatz 2 der Verordnung (EU) Nr. 910/2014 | nach Zeitaufwand |
-| 2 | Beaufsichtigung qualifizierter Vertrauensdiensteanbieter und der von ihnen erbrachten qualifizierten Vertrauensdienste nach Artikel 17 Absatz 3 Buchstabe a, Absatz 4 der Verordnung (EU) Nr. 910/2014 in Verbindung mit § 4 Absatz 2 VDG | nach Zeitaufwand |
-| 3 | Durchführung von Aufsichtsmaßnahmen in Bezug auf nichtqualifizierte Vertrauensdiensteanbieter nach Artikel 17 Absatz 3 Buchstabe b, Absatz 4 der Verordnung (EU) Nr. 910/2014 in Verbindung mit § 4 Absatz 2 VDG | nach Zeitaufwand |
+| 2 | Beaufsichtigung qualifizierter Vertrauensdiensteanbieter und der von ihnen erbrachten qualifizierten Vertrauensdienste nach Artikel 46b Absatz 3 Buchstabe a, Absatz 4 der Verordnung (EU) Nr. 910/2014 in Verbindung mit § 4 Absatz 2 VDG | nach Zeitaufwand |
+| 3 | Durchführung von Aufsichtsmaßnahmen in Bezug auf nichtqualifizierte Vertrauensdiensteanbieter nach Artikel 46b Absatz 3 Buchstabe b, Absatz 4 der Verordnung (EU) Nr. 910/2014 in Verbindung mit § 4 Absatz 2 VDG | nach Zeitaufwand |
 | 4 | Untersagung des Betriebs nach § 4 Absatz 3 VDG | nach Zeitaufwand |
 | 5 | Anerkennung von Zertifizierungsstellen nach Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014 | nach Zeitaufwand |
 Abschnitt 4
