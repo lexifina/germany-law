@@ -1,0 +1,8 @@
+# (XXXX)
+
+Gemäß den §§ 2, 4 und 5 des Münzgesetzes vom 16. Dezember 1999 (BGBl. I S. 2402) hat die Bundesregierung beschlossen, eine 100-Euro-Goldmünze „Die Judenbuche (Annette von Droste-Hülshoff)“ prägen zu lassen. Die Münze bildet den vierten Teil einer achtteiligen Serie „Meisterwerke der deutschen Literatur“, bei der im Zeitraum 2023 – 2030 jährlich eine Münze erscheint. Die Serie stellt nicht den jeweiligen Autor in den Fokus, sondern das literarische Werk in seiner monumentalen Bedeutung für die Kultur.
+Die Münze besteht aus Gold mit einem Feingehalt von 999,9 Tausendteilen (Feingold), hat einen Durchmesser von 28 Millimetern und eine Masse von 15,55 Gramm. Der Münzrand ist geriffelt.
+Die Münze verfügt über eine digitale Reliefsignatur, welche nicht nur die zweifelsfreie Feststellung der Echtheit der Münze erlaubt, sondern auch die Verbindung mit exklusiven digitalen lnhalten ermöglicht (AuVerIn-Technologie).
+Der Entwurf stammt von dem Künstler Martin Dašek aus Staré Hradiště (Tschechien).
+Eine Buche, kombiniert mit einer den oberen Münzrand umspannenden Titelaufschrift, bildet die zentrale Gestaltung der Bildseite. Dem Baum nähert sich von links eine figürliche Darstellung mit Hut und Stab, die sich zugleich auf einem Untergrund bewegt, der durch autographische Zeilen Annette von Droste-Hülshoffs gestaltet wurde. Die bildliche Umsetzung ruht auf dem Namen der Autorin, der den Entwurf als Schriftzug am unteren Bildrand komplettiert.
+Die Wertseite zeigt einen Adler, den Schriftzug „BUNDESREPUBLIK DEUTSCHLAND“, die zwölf Europasterne, die Wertziffer, die Wertbezeichnung, die Jahreszahl „2026“ und – je nach Münzstätte – das Münzzeichen „A“ (Berlin), „D“ (München), „F“ (Stuttgart), „G“ (Karlsruhe) oder „J“ (Hamburg).
