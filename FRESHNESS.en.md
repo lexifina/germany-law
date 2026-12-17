@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Gesetze im Internet (Federal Ministry of Justice) · `germany/bund/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-16 06:59 UTC**.
-- Acts held here: 6 161; current at the source: 6 129; changed at the source since the version held here: 29; no longer at the source: 3.
-- Compared with the source in this read: 881 of the 6 161 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 33 (held by a check: 30, held here, no longer at the source: 3); with no reason: 0.
+- The official source last read and every act held here checked against it: **2026-12-17 07:04 UTC**.
+- Acts held here: 6 163; current at the source: 6 133; changed at the source since the version held here: 26; no longer at the source: 4.
+- Compared with the source in this read: 881 of the 6 163 acts held here; the others were not compared in this read (see the check's note).
+- Not published: 31 (held by a check: 27, held here, no longer at the source: 4); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).

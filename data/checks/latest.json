@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T07:45:49Z",
+ "generated": "2026-12-17T07:52:10Z",
  "latest": {
   "gii|germany/bund/acts": {
    "attempt": 1,
@@ -10,37 +10,37 @@
     "method": "read again as the act's HTML page on Gesetze im Internet (BJNR….html, the whole act; the check and verify read its xml.zip): the words of the folder against the page's norms (footnotes, the frame norm's citation and Stand box, and an Inhaltsübersicht's body where the XML holds it as a TOC the converter does not write, left out) with the runner's word check (>= 99.5% of written words on the page, >= 97% of the page's words written)",
     "rows": [
      {
-      "id": "brhauso_2026",
+      "id": "bmfwidvertrano_2026",
       "published": true,
-      "read": "https://www.gesetze-im-internet.de/brhauso_2026/BJNR17C0A0026.html",
+      "read": "https://www.gesetze-im-internet.de/bmfwidvertrano_2026/BJNR17D0A0026.html",
+      "verdict": "match_neither",
+      "why": "words: 26/26 written found, 26/56 source written"
+     },
+     {
+      "id": "telefinv_2027",
+      "published": true,
+      "read": "https://www.gesetze-im-internet.de/telefinv_2027/BJNR17E0A0026.html",
+      "verdict": "match_neither",
+      "why": "words: 162/162 written found, 162/194 source written"
+     },
+     {
+      "id": "apobetro_1987",
+      "published": true,
+      "read": "https://www.gesetze-im-internet.de/apobetro_1987/BJNR005470987.html",
       "verdict": "match_new"
      },
      {
-      "id": "m_nz100eurobek_2026-12-08",
+      "id": "vwvfg",
       "published": true,
-      "read": "https://www.gesetze-im-internet.de/m_nz100eurobek_2026-12-08/BJNR17B0A0026.html",
-      "verdict": "match_neither",
-      "why": "words: 274/275 written found, 274/314 source written"
-     },
-     {
-      "id": "m_nz35eurobek_2026-12-08_1",
-      "published": true,
-      "read": "https://www.gesetze-im-internet.de/m_nz35eurobek_2026-12-08_1/BJNR1790A0026.html",
-      "verdict": "match_neither",
-      "why": "words: 283/284 written found, 283/324 source written"
-     },
-     {
-      "id": "m_nz35eurobek_2026-12-08_2",
-      "published": true,
-      "read": "https://www.gesetze-im-internet.de/m_nz35eurobek_2026-12-08_2/BJNR17A0A0026.html",
-      "verdict": "match_neither",
-      "why": "words: 313/314 written found, 313/354 source written"
-     },
-     {
-      "id": "seelotg",
-      "published": true,
-      "read": "https://www.gesetze-im-internet.de/seelotg/BJNR210350954.html",
+      "read": "https://www.gesetze-im-internet.de/vwvfg/BJNR012530976.html",
       "verdict": "match_new"
+     },
+     {
+      "id": "ersatzbaustoffvev_bbodschvneuf_depv2009ua_ndv",
+      "published": false,
+      "read": "https://www.gesetze-im-internet.de/ersatzbaustoffvev_bbodschvneuf_depv2009ua_ndv/BJNR259800021.html",
+      "verdict": "match_neither",
+      "why": "words: 456/457 written found, 456/533 source written"
      }
     ],
     "sampled": 5,
@@ -48,27 +48,27 @@
    },
    "census": {
     "checked": 881,
-    "current": 6129,
-    "gone": 3,
-    "held": 6161,
-    "newest_at_source": "m_nz100eurobek_2026-12-08",
-    "newest_in_repo": "rvbeitrsbek_2027",
-    "pending": 29,
-    "repo": 6154,
-    "source_in_scope": 6159
+    "current": 6133,
+    "gone": 4,
+    "held": 6163,
+    "newest_at_source": "telefinv_2027",
+    "newest_in_repo": "m_nz100eurobek_2026-12-08",
+    "pending": 26,
+    "repo": 6157,
+    "source_in_scope": 6160
    },
-   "check_id": "de-gii-20261216T050108Z",
+   "check_id": "de-gii-20261217T050110Z",
    "commits": {
-    "count": 2,
-    "from": "b2a81c0fa5522dd8891c2952d3971a17cd15a608",
-    "to": "5e64c1a1931c35ca5aef11b8da8827ab913e3ba2"
+    "count": 3,
+    "from": "40fdecbbc0d0341d7d749727d9285114bd3ce4ac",
+    "to": "0495adc23eb322c481e1d2db9c49c7cb1b4fb2d9"
    },
    "corpus": "germany/bund/acts",
    "error": null,
-   "finished": "2026-12-16T06:59:44Z",
+   "finished": "2026-12-17T07:04:56Z",
    "flags": [
     {
-     "detail": "14 of 881 texts differ from the source",
+     "detail": "13 of 881 texts differ from the source",
      "flag": "verify-differ"
     },
     {
@@ -76,78 +76,80 @@
      "flag": "audit-disagrees"
     }
    ],
-   "gap": 33,
+   "gap": 31,
    "note": "every act on Gesetze im Internet is held here (bund/gesetze/<act>/, the Grundgesetz in grundgesetz/): an act listed and not held is pending-publish; held acts are compared by their xml.zip's Last-Modified with the read this repository last made of them",
    "outcome": "changed",
    "published": {
     "added": [
-     "brhauso_2026",
-     "m_nz100eurobek_2026-12-08",
-     "m_nz35eurobek_2026-12-08_1",
-     "m_nz35eurobek_2026-12-08_2"
+     "bmfwidvertrano_2026",
+     "telefinv_2027"
     ],
     "changed": [
-     "seelotg"
+     "apobetro_1987",
+     "vwvfg"
     ],
     "removed": []
    },
-   "requests": 7062,
+   "requests": 7068,
    "runner": "lawwatch germany (040e66c4a9)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [
-     "brhauso_2026",
-     "m_nz100eurobek_2026-12-08",
-     "m_nz35eurobek_2026-12-08_1",
-     "m_nz35eurobek_2026-12-08_2"
+     "bmfwidvertrano_2026",
+     "telefinv_2027"
     ],
     "changed": [
+     "apobetro_1987",
      "bartschv_2005",
-     "lmzdv",
+     "bdsg_2018",
+     "binschg",
+     "bmibgebv",
+     "bzrg",
      "luftvzo",
-     "passv_2007",
-     "seelotg",
-     "weinf_gewv"
+     "sgb_5",
+     "tvgdv",
+     "vwvfg",
+     "vwzg_2005",
+     "waffghzaowiv"
     ],
     "removed": [
-     "brsekrhauso"
+     "bmfwidvertrano_2019"
     ]
    },
-   "snapshot": "2026-12-15T20:55:09Z",
+   "snapshot": "2026-12-16T20:55:15Z",
    "source": "gii",
-   "started": "2026-12-16T05:01:08Z",
+   "started": "2026-12-17T05:01:10Z",
    "unexplained": 0,
    "update": {
-    "added": 4,
-    "changed": 1,
-    "confirmed": 4,
-    "held": 30
+    "added": 2,
+    "changed": 2,
+    "confirmed": 10,
+    "held": 27
    },
    "verify": {
-    "acts_held": 6161,
+    "acts_held": 6163,
     "cycle_days": 7,
     "examples": [
-     "intbestg: 1 files differ (e.g. ['index.md']), 6 files the source no longer has",
-     "intpat_bkg: 1 files differ (e.g. ['index.md']), 38 files the source no longer has",
-     "kagg_gewoergg: 1 files differ (e.g. ['index.md']), 11 files the source no longer has",
-     "karg: 1 files differ (e.g. ['index.md']), 16 files the source no longer has",
-     "kfbg: 1 files differ (e.g. ['index.md']), 4 files the source no longer has",
-     "kfldiausbv: 1 files differ (e.g. ['index.md']), 1 files the source no longer has",
-     "kkverbdg: 1 files differ (e.g. ['index.md']), 15 files the source no longer has",
-     "kovanpg_5: 1 files differ (e.g. ['index.md']), 4 files the source no longer has",
-     "kredwg_ndg_2: 1 files differ (e.g. ['index.md']), 7 files the source no longer has",
-     "kredwg_ndg_3: 1 files differ (e.g. ['index.md']), 3 files the source no longer has",
-     "kvkg: 1 files differ (e.g. ['index.md']), 20 files the source no longer has",
-     "kvwg: 1 files differ (e.g. ['index.md']), 7 files the source no longer has",
-     "lag_ndg_4: 1 files differ (e.g. ['index.md']), 11 files the source no longer has",
-     "lfz_kvr_ndg: 1 files differ (e.g. ['index.md']), 10 files the source no longer has"
+     "mietrverbg: 1 files differ (e.g. ['index.md']), 6 files the source no longer has",
+     "morvorschr_ndg: 1 files differ (e.g. ['index.md']), 5 files the source no longer has",
+     "mvzafwog: 1 files differ (e.g. ['index.md']), 7 files the source no longer has",
+     "natotrstatvtrg: 1 files differ (e.g. ['index.md']), 36 files the source no longer has",
+     "nehelg: 1 files differ (e.g. ['index.md']), 19 files the source no longer has",
+     "notv_3: 1 files differ (e.g. ['index.md']), 21 files the source no longer has",
+     "offshstabkg: 1 files differ (e.g. ['index.md']), 8 files the source no longer has",
+     "pflegevg: 1 files differ (e.g. ['index.md']), 20 files the source no longer has",
+     "pflnv: 1 files differ (e.g. ['index.md']), 6 files the source no longer has",
+     "pkdbsa: 1 files differ (e.g. ['index.md']), 6 files the source no longer has",
+     "ptneuog: 1 files differ (e.g. ['index.md']), 7 files the source no longer has",
+     "r_g: 1 files differ (e.g. ['index.md']), 50 files the source no longer has",
+     "rag_16: 1 files differ (e.g. ['index.md']), 19 files the source no longer has"
     ],
     "explained": 1,
     "method": "a seventh of the held acts each check (and the Grundgesetz): the act's xml.zip re-rendered with the repository's converter (tools/bundesrecht.py act_from_xml) and compared with its folder file for file, byte for byte; the Grundgesetz's articles as tools/grundgesetz.py writes them (article_md of gii_units); acts with a gap this check explains (pending, held back by the builder's checks) counted as explained",
     "ok": false,
-    "unread": 0,
+    "unread": 1,
     "versions_checked": 881,
-    "versions_differ": 14
+    "versions_differ": 13
    }
   }
  },
