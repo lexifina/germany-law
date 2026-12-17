@@ -205,8 +205,15 @@ Bürgerschaft's ParlDok, sitzung-online.de council systems.
 | `kommunen/<ARS>/ratsinfo/` | The councils' OParl APIs (every endpoint in `data/oparl/endpoints.yml`, every body): each paper (Vorlage, Antrag, Anfrage, Mitteilung …), each meeting and each agenda item with its result and resolution text | one commit per record; JSON only (documents stay at the council, linked); a documented machine API, so ≥ 2 s per provider with backoff instead of 10 s; papers and agenda items about private persons (building applications, personnel matters, honours, citizens named) keep only number, type, date and links under a neutral heading; non-public agenda items: number and result only |
 | `bundestag/aktivitaeten/`, `bundestag/personen/` | DIP API `aktivitaet` and `person`: every Aktivität (speech, question, answer, report, motion of a member or office holder) and every person record with roles | one commit per record; DIP at ≥ 1 s (documented API, own budget key) |
 | `bundestag/reden/` | Bundestag open-data XML (WP 19–21): every speech with speaker, party, role, agenda item, paragraphs and interjections | one commit per speech, from the files de-btpp already holds |
-| `bundestag/abstimmungen/` | www.bundestag.de list of namentliche Abstimmungen: the published XLSX per vote, one row per member | one commit per vote with totals per group and every member's vote |
+| `bundestag/abstimmungen/` | www.bundestag.de list of namentliche Abstimmungen: the published XLSX per vote, one row per member | one commit per vote with totals per group and every member's vote, using the name order below |
 | `kommunen/<ARS>/govdata/`, `laender/govdata/` | GovData CKAN API: catalogue records of Bebauungspläne, Satzungen, Flächennutzungspläne, Verordnungen, Beschlüsse, Veränderungssperren, Erhaltungssatzungen | one commit per dataset (metadata and the publisher's links) |
+
+**Names in Bundestag roll calls.** For the `Name` column under `Stimmen der Abgeordneten`, join the nonempty XLSX
+fields `Vorname`, `Titel`, `Name` in that order with a single space. Keep each field intact. In these exports `Titel`
+contains parts of the family name such as `von der`, `Frhr. von` and `Graf`. Use the spelling from the day of the vote.
+For example, the [18 March 2025 workbook](https://www.bundestag.de/resource/blob/1057530/20250318_3_xls.xlsx)
+gives `Christian Frhr. von Stetten` and `Konstantin von Notz`. Check each result against `Bezeichnung` in the same row,
+allowing for leading academic titles such as `Dr.` that appear only in `Bezeichnung`. Flag any other difference for review.
 
 **robots.txt.** Alan's standing rule (8 November 2026, restated 18 November): robots.txt is advisory, including rules
 that name AI agents. Overrides recorded in `host_tiers.json` this day: www.stuttgart.de and www.bonn.de (Stadtrecht;
