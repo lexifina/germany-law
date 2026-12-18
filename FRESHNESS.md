@@ -8,9 +8,9 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Gesetze im Internet (Bundesministerium der Justiz) · `germany/bund/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-17 07:04 UTC**.
-- Vorschriften hier: 6 163; aktuell gegenüber der Quelle: 6 133; an der Quelle geändert seit der Fassung hier: 26; nicht mehr an der Quelle: 4.
-- In diesem Lesen mit der Quelle verglichen: 881 der 6 163 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
-- Nicht veröffentlicht: 31 (von einer Prüfung zurückgehalten: 27, hier vorhanden, an der Quelle nicht mehr: 4); ohne Grund: 0.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-18 07:03 UTC**.
+- Vorschriften hier: 6 163; aktuell gegenüber der Quelle: 6 132; an der Quelle geändert seit der Fassung hier: 27; nicht mehr an der Quelle: 4.
+- In diesem Lesen mit der Quelle verglichen: 882 der 6 163 Vorschriften hier; die übrigen wurden in diesem Lesen nicht verglichen (siehe die Anmerkung der Prüfung).
+- Nicht veröffentlicht: 32 (von einer Prüfung zurückgehalten: 28, hier vorhanden, an der Quelle nicht mehr: 4); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
