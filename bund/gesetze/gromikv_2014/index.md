@@ -52,8 +52,7 @@
 
 ## Teil 4 Übergangs- und Schlussvorschriften
 
-- [§ 20 (weggefallen)](0020.md)
-- [§ 21 Inkrafttreten, Außerkrafttreten](0021.md)
+- [§ 20 Außerkrafttreten](0020.md)
 - [Anlage 1 (weggefallen)](anlage-1.md)
 - [Anlage 2 Meldeformular EA](anlage-2.md)
 - [Anlage 3 Meldeformular STA](anlage-3.md)
