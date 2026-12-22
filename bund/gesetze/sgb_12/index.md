@@ -313,7 +313,7 @@ der Sozialhilfe
 Artikel 116 Abs. 1 des Grundgesetzes](0133.md)
 - [§ 133a Übergangsregelung für Hilfeempfänger in Einrichtungen](0133a.md)
 - [§ 133b Übergangsregelung zu Bedarfen für Unterkunft und Heizung](0133b.md)
-- [§ 134 Fortschreibung der Regelbedarfsstufen zum 1. Januar 2023](0134.md)
+- [§ 134 Vertrauensschutz bei der Neuermittlung der Regelbedarfe](0134.md)
 - [§ 135 Übergangsregelung aus Anlass des Zweiten Rechtsbereinigungsgesetzes](0135.md)
 - [§ 136 Erstattung des Barbetrags durch den Bund in den Jahren 2017 bis 2019](0136.md)
 - [§ 136a Erstattung des Barbetrags durch den Bund ab dem Jahr 2020](0136a.md)

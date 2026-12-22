@@ -312,7 +312,7 @@
 | § 133 | Übergangsregelung für besondere Hilfen an Deutsche nach Artikel 116 Abs. 1 des Grundgesetzes |
 | § 133a | Übergangsregelung für Hilfeempfänger in Einrichtungen |
 | § 133b | Übergangsregelung zu Bedarfen für Unterkunft und Heizung |
-| § 134 | Fortschreibung der Regelbedarfsstufen zum 1. Januar 2023 |
+| § 134 | Vertrauensschutz bei der Neuermittlung der Regelbedarfe |
 | § 135 | Übergangsregelung aus Anlass des Zweiten Rechtsbereinigungsgesetzes |
 | § 136 | Erstattung des Barbetrags durch den Bund in den Jahren 2017 bis 2019 |
 | § 136a | Erstattung des Barbetrages durch den Bund ab dem Jahr 2020 |
