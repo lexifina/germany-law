@@ -8,7 +8,6 @@
 - [§ 5a Internationaler schiffsbezogener Sicherheitsstandard in besonderen Fällen](0005a.md)
 - [§ 6 Schiffsbezogener Sicherheitsstandard in übrigen Fällen](0006.md)
 - [§ 6a Dampfkessel](0006a.md)
-- [§ 6b Abwasserrückhalteanlagen](0006b.md)
 - [§ 7 Ausnahmen und Befreiungen](0007.md)
 - [§ 8 Funktionsfähigkeit von Schiffsausrüstung](0008.md)
 - [§ 9 Schiffszeugnisse und -bescheinigungen, Schiffsbesichtigungen](0009.md)

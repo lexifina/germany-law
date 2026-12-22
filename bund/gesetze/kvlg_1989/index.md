@@ -31,7 +31,7 @@
 
 - [§ 17 Träger der Krankenversicherung](0017.md)
 - [§ 18 (weggefallen)](0018.md)
-- [§ 18a Reduzierung der Kosten für Verwaltung und Verfahren](0018a.md)
+- [§ 18a Verwaltungsausgaben](0018a.md)
 - [§ 19 (weggefallen)](0019.md)
 - [§ 20 Versicherung besonderer Personengruppen](0020.md)
 - [§ 21 Wahlrecht der Studenten und Praktikanten](0021.md)

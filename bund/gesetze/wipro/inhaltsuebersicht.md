@@ -49,6 +49,7 @@ Fünfter Abschnitt
 Wirtschaftsprüfungsgesellschaften
 | § 27 | Rechtsform |
 | § 28 | Voraussetzungen für die Anerkennung |
+| § 28a | Mitarbeiterbeteiligung nicht berufsangehöriger Gesellschafter |
 | § 29 | Zuständigkeit und Verfahren |
 | § 30 | Änderungsanzeige |
 | § 31 | Bezeichnung „Wirtschaftsprüfungsgesellschaft“ |
@@ -80,7 +81,7 @@ Rechte und Pflichten der Wirtschaftsprüfer
 | § 44b | Gemeinsame Berufsausübung |
 | § 45 | Prokuristen |
 | § 46 | Beurlaubung |
-| § 47 | Zweigniederlassungen |
+| § 47 | (weggefallen) |
 | § 48 | Siegel |
 | § 49 | Versagung der Tätigkeit |
 | § 50 | Verschwiegenheitspflicht beschäftigter Personen |
@@ -261,8 +262,9 @@ Elfter Teil
 Übergangs- und Schlussvorschriften
 | § 134 | Anwendung von Vorschriften dieses Gesetzes auf Abschlussprüfer, Abschlussprüferinnen und Abschlussprüfungsgesellschaften aus Drittstaaten |
 | § 134a | Übergangsregelung |
-| §§ 135 | Übergangsvorschrift zum Finanzmarktintegritätsstärkungsgesetz |
-| §§ 136bis 139a | (weggefallen) |
+| § 135 | Übergangsvorschrift zum Finanzmarktintegritätsstärkungsgesetz |
+| § 136 | Übergangsvorschrift zum Gesetz zur Modernisierung des Berufsrechts der Wirtschaftsprüfer |
+| §§ 137bis 139a | (weggefallen) |
 | § 139b | Übergangsregelung für den bis zum 31. Dezember 2003 geltenden § 51a |
 | § 140 | (weggefallen) |
 | § 141 | Inkrafttreten |
