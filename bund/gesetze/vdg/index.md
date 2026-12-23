@@ -18,19 +18,19 @@
 - [§ 9 Deckungsvorsorge](0009.md)
 - [§ 10 Attribute in qualifizierten Zertifikaten für elektronische Signaturen und Siegel](0010.md)
 - [§ 11 Unterrichtung über Sicherheitsmaßnahmen und Rechtswirkungen](0011.md)
+- [§ 12 Widerruf qualifizierter Zertifikate](0012.md)
+- [§ 13 Langfristige Beweiserhaltung](0013.md)
 
 ## Teil 3 Qualifizierte elektronische Signaturen und Siegel
 
-- [§ 12 Widerruf qualifizierter Zertifikate](0012.md)
+- [§ 14 Benannte Stellen nach Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014](0014.md)
 
 ## Teil 4 Elektronische Attributsbescheinigungen
 
-- [§ 13 Langfristige Beweiserhaltung](0013.md)
+- [§ 15 Zentrale Anlaufstelle für öffentliche Stellen](0015.md)
 
 ## Teil 5 Schlussvorschriften
 
-- [§ 14 Benannte Stellen nach Artikel 30 Absatz 1 der Verordnung (EU) Nr. 910/2014](0014.md)
-- [§ 15 Zentrale Anlaufstelle für öffentliche Stellen](0015.md)
 - [§ 16 Bußgeldvorschriften](0016.md)
 - [§ 17 Verordnungsermächtigung](0017.md)
 - [§ 18 Übergangsvorschrift](0018.md)
