@@ -15,7 +15,7 @@ Dokumentation](0010.md)
 - [§ 11 Abschlußprüfung in der Fachrichtung Bildagentur](0011.md)
 - [§ 12 Abschlussprüfung in der Fachrichtung Medizinische Dokumentation](0012.md)
 - [§ 13 Übergangsregelung](0013.md)
-- [§ 14 Inkrafttreten/Außerkrafttreten](0014.md)
+- [§ 14 Außerkrafttreten](0014.md)
 - [Anlage 1 (zu § 4)
 
 Ausbildungsrahmenplan für die Berufsausbildung zum/zur
