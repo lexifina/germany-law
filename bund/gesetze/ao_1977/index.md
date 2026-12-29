@@ -598,6 +598,7 @@
 ##### III. Vollstreckung in Forderungen und andere Vermögensrechte
 
 - [§ 309 Pfändung einer Geldforderung](0309.md)
+- [§ 309a Elektronische Pfändung bei einem Kreditinstitut](0309a.md)
 - [§ 310 Pfändung einer durch Hypothek gesicherten Forderung](0310.md)
 - [§ 311 Pfändung einer durch Schiffshypothek oder Registerpfandrecht an einem Luftfahrzeug gesicherten Forderung](0311.md)
 - [§ 312 Pfändung einer Forderung aus indossablen Papieren](0312.md)

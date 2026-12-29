@@ -25,19 +25,16 @@
 - [§ 22 Verhältnis dieses Gesetzes zu den Artikeln 101 und 102 des Vertrages über die Arbeitsweise der Europäischen Union](0022.md)
 - [§ 23 (weggefallen)](0023.md)
 
-### Kapitel 4 Wettbewerbsregeln
+### Kapitel 4 (weggefallen)
 
-- [§ 24 Begriff, Antrag auf Anerkennung](0024.md)
-- [§ 25 Stellungnahme Dritter](0025.md)
-- [§ 26 Anerkennung](0026.md)
-- [§ 27 Veröffentlichung von Wettbewerbsregeln, Bekanntmachungen](0027.md)
+- [(XXXX) §§ 24 bis 27 (weggefallen)](xxxx-24-bis-27.md)
 
 ### Kapitel 5 Sonderregeln für bestimmte Wirtschaftsbereiche
 
 - [§ 28 Landwirtschaft](0028.md)
 - [§ 29 Energiewirtschaft](0029.md)
 - [§ 29a Kraftstoffmärkte](0029a.md)
-- [§ 30 Presse](0030.md)
+- [§ 30 Presse und Medien](0030.md)
 - [§ 31 Verträge der Wasserwirtschaft](0031.md)
 - [§ 31a Wasserwirtschaft, Meldepflicht](0031a.md)
 - [§ 31b Wasserwirtschaft, Aufgaben und Befugnisse der Kartellbehörde, Sanktionen](0031b.md)
@@ -55,6 +52,7 @@
 - [§ 32e Untersuchungen einzelner Wirtschaftszweige und einzelner Arten von Vereinbarungen](0032e.md)
 - [§ 32f Maßnahmen nach einer Sektoruntersuchung](0032f.md)
 - [§ 32g Untersuchung von möglichen Verstößen gegen die Verordnung (EU) 2022/1925 (Digital Markets Act)](0032g.md)
+- [§ 32h Vergabescreening](0032h.md)
 
 #### Abschnitt 2 Schadensersatz und Vorteilsabschöpfung
 
@@ -81,8 +79,7 @@
 - [§ 40 Verfahren der Zusammenschlusskontrolle](0040.md)
 - [§ 41 Vollzugsverbot, Entflechtung](0041.md)
 - [§ 42 Ministererlaubnis](0042.md)
-- [§ 43 Bekanntmachungen](0043.md)
-- [§ 43a Evaluierung](0043a.md)
+- [§ 43 Bekanntmachungen, Veröffentlichungen](0043.md)
 
 ### Kapitel 8 Monopolkommission
 
@@ -136,6 +133,7 @@
 ### Kapitel 3 Bundeskartellamt
 
 - [§ 51 Sitz, Organisation](0051.md)
+- [§ 51a Präsidentin oder Präsident](0051a.md)
 - [§ 52 Veröffentlichung allgemeiner Weisungen](0052.md)
 - [§ 53 Tätigkeitsbericht und Monitoringberichte](0053.md)
 
@@ -149,7 +147,9 @@
 
 - [§ 54 Einleitung des Verfahrens, Beteiligte, Beteiligtenfähigkeit](0054.md)
 - [§ 55 Vorabentscheidung über Zuständigkeit](0055.md)
-- [§ 56 Anhörung, Akteneinsicht, mündliche Verhandlung](0056.md)
+- [§ 56 Anhörung](0056.md)
+- [§ 56a Öffentliche mündliche Anhörung](0056a.md)
+- [§ 56b Akteneinsicht](0056b.md)
 - [§ 57 Ermittlungen, Beweiserhebung](0057.md)
 - [§ 58 Beschlagnahme](0058.md)
 - [§ 59 Auskunftsverlangen](0059.md)
@@ -179,10 +179,10 @@
 - [§ 75 Untersuchungsgrundsatz](0075.md)
 - [§ 76 Beschwerdeentscheidung](0076.md)
 
-#### Abschnitt 4 Rechtsbeschwerde und Nichtzulassungsbeschwerde
+#### Abschnitt 4 Rechtsbeschwerde
 
-- [§ 77 Zulassung, absolute Rechtsbeschwerdegründe](0077.md)
-- [§ 78 Nichtzulassungsbeschwerde](0078.md)
+- [§ 77 Rechtsbeschwerde](0077.md)
+- [§ 78 (weggefallen)](0078.md)
 - [§ 79 Rechtsbeschwerdeberechtigte, Form und Frist](0079.md)
 - [§ 80 Rechtsbeschwerdeentscheidung](0080.md)
 
@@ -215,6 +215,7 @@
 - [§ 82 Zuständigkeiten in Kartellbußgeldsachen](0082.md)
 - [§ 82a Befugnisse und Zuständigkeiten im Verfahren nach Einspruchseinlegung](0082a.md)
 - [§ 82b Besondere Ermittlungsbefugnisse](0082b.md)
+- [§ 82c Zustellung in Bußgeldverfahren](0082c.md)
 - [§ 83 Zuständigkeit des Oberlandesgerichts im gerichtlichen Verfahren](0083.md)
 - [§ 84 Rechtsbeschwerde zum Bundesgerichtshof](0084.md)
 - [§ 85 Wiederaufnahmeverfahren gegen Bußgeldbescheid](0085.md)
@@ -272,7 +273,7 @@
 - [§ 111 Vergabe von öffentlichen Aufträgen und Konzessionen, deren Teile unterschiedlichen rechtlichen Regelungen unterliegen](0111.md)
 - [§ 112 Vergabe von öffentlichen Aufträgen und Konzessionen, die verschiedene Tätigkeiten umfassen](0112.md)
 - [§ 113 Verordnungsermächtigung](0113.md)
-- [§ 114 Monitoring; Vergabestatistik; Datenservice Öffentlicher Einkauf](0114.md)
+- [§ 114 Monitoring, Vergabestatistik, Datenservice Öffentlicher Einkauf, Vergabescreening](0114.md)
 
 #### Abschnitt 2 Vergabe von öffentlichen Aufträgen durch öffentliche Auftraggeber
 

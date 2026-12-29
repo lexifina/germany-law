@@ -193,6 +193,11 @@
 
 - [§ 81 Safe-Harbour bei anerkannter nationaler Ergänzungssteuer](0081.md)
 
+#### Unterabschnitt 4 ...
+
+- [§ 81a ...](0081a.md)
+- [§ 81b ...](0081b.md)
+
 ## Teil 9 Übergangsregelungen
 
 

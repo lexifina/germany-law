@@ -5,6 +5,4 @@
 - [§ 3 Bevorrechtigungen](0003.md)
 - [§ 4 Kennzeichnung](0004.md)
 - [§ 5 Übergangsregelung](0005.md)
-- [§ 6 (weggefallen)](0006.md)
-- [§ 7 Berichterstattung](0007.md)
-- [§ 8 Inkrafttreten, Außerkrafttreten](0008.md)
+- [§ 6 Außerkrafttreten](0006.md)

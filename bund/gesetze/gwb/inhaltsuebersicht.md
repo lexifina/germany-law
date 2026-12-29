@@ -26,12 +26,9 @@
 | § 23 | (weggefallen) |
 |  |
 | Kapitel 4 |
-| Wettbewerbsregeln |
+| (weggefallen) |
 |  |
-| § 24 | Begriff, Antrag auf Anerkennung |
-| § 25 | Stellungnahme Dritter |
-| § 26 | Anerkennung |
-| § 27 | Veröffentlichung von Wettbewerbsregeln, Bekanntmachungen |
+| §§ 24 bis 27 | (weggefallen) |
 |  |
 | Kapitel 5 |
 | Sonderregeln für bestimmte Wirtschaftsbereiche |
@@ -39,7 +36,7 @@
 | § 28 | Landwirtschaft |
 | § 29 | Energiewirtschaft |
 | § 29a | Kraftstoffmärkte |
-| § 30 | Presse |
+| § 30 | Presse und Medien |
 | § 31 | Verträge der Wasserwirtschaft |
 | § 31a | Wasserwirtschaft, Meldepflicht |
 | § 31b | Wasserwirtschaft, Aufgaben und Befugnisse der Kartellbehörde, Sanktionen |
@@ -57,6 +54,7 @@
 | § 32e | Untersuchungen einzelner Wirtschaftszweige und einzelner Arten von Vereinbarungen |
 | § 32f | Maßnahmen nach einer Sektoruntersuchung |
 | § 32g | Untersuchung von möglichen Verstößen gegen die Verordnung (EU) 2022/1925 (Digital Markets Act) |
+| § 32h | Vergabescreening |
 |  |
 | Abschnitt 2 |
 | Schadensersatz und Vorteilsabschöpfung |
@@ -85,8 +83,8 @@
 | § 40 | Verfahren der Zusammenschlusskontrolle |
 | § 41 | Vollzugsverbot, Entflechtung |
 | § 42 | Ministererlaubnis |
-| § 43 | Bekanntmachungen |
-| § 43a | Evaluierung |
+| § 43 | Bekanntmachungen, Veröffentlichungen |
+| § 43a | (weggefallen) |
 |  |
 | Kapitel 8 |
 | Monopolkommission |
@@ -145,6 +143,7 @@
 | Bundeskartellamt |
 |  |
 | § 51 | Sitz, Organisation |
+| § 51a | Präsidentin oder Präsident |
 | § 52 | Veröffentlichung allgemeiner Weisungen |
 | § 53 | Tätigkeitsbericht und Monitoringberichte |
 |  |
@@ -157,7 +156,9 @@
 |  |
 | § 54 | Einleitung des Verfahrens, Beteiligte, Beteiligtenfähigkeit |
 | § 55 | Vorabentscheidung über Zuständigkeit |
-| § 56 | Anhörung, Akteneinsicht, mündliche Verhandlung |
+| § 56 | Anhörung |
+| § 56a | Öffentliche mündliche Anhörung |
+| § 56b | Akteneinsicht |
 | § 57 | Ermittlungen, Beweiserhebung |
 | § 58 | Beschlagnahme |
 | § 59 | Auskunftsverlangen |
@@ -190,10 +191,10 @@
 | § 76 | Beschwerdeentscheidung |
 |  |
 | Abschnitt 4 |
-| Rechtsbeschwerde und Nichtzulassungsbeschwerde |
+| Rechtsbeschwerde |
 |  |
-| § 77 | Zulassung, absolute Rechtsbeschwerdegründe |
-| § 78 | Nichtzulassungsbeschwerde |
+| § 77 | Rechtsbeschwerde |
+| § 78 | (weggefallen) |
 | § 79 | Rechtsbeschwerdeberechtigte, Form und Frist |
 | § 80 | Rechtsbeschwerdeentscheidung |
 |  |
@@ -228,6 +229,7 @@
 | § 82 | Zuständigkeiten in Kartellbußgeldsachen |
 | § 82a | Befugnisse und Zuständigkeiten im Verfahren nach Einspruchseinlegung |
 | § 82b | Besondere Ermittlungsbefugnisse |
+| § 82c | Zustellung in Bußgeldverfahren |
 | § 83 | Zuständigkeit des Oberlandesgerichts im gerichtlichen Verfahren |
 | § 84 | Rechtsbeschwerde zum Bundesgerichtshof |
 | § 85 | Wiederaufnahmeverfahren gegen Bußgeldbescheid |
@@ -287,7 +289,7 @@
 | § 111 | Vergabe von öffentlichen Aufträgen und Konzessionen, deren Teile unterschiedlichen rechtlichen Regelungen unterliegen |
 | § 112 | Vergabe von öffentlichen Aufträgen und Konzessionen, die verschiedene Tätigkeiten umfassen |
 | § 113 | Verordnungsermächtigung |
-| § 114 | Monitoring; Vergabestatistik; Datenservice Öffentlicher Einkauf |
+| § 114 | Monitoring, Vergabestatistik, Datenservice Öffentlicher Einkauf, Vergabescreening |
 |  |
 | Abschnitt 2 |
 | Vergabe von öffentlichen Aufträgen durch öffentliche Auftraggeber |
