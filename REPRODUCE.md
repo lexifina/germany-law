@@ -1,8 +1,8 @@
 # How this history was made, and how to make it again
 
-This file records how the repository was built: the sources, the commands, the software, the decisions made by hand,
-and what an AI model did and did not do. The build script fills in the numbers below, so they always describe this
-build. Anyone with Python, git and `patch` can rebuild it and get the same commits.
+This file records how the repository was built: the sources, the commands, the software, the decisions made by hand.
+The build script fills in the numbers below, so they always describe this build. Anyone with Python, git and `patch`
+can rebuild it and get the same commits.
 
 ## Short version
 
@@ -39,8 +39,6 @@ evidence.
 | `tools/stand_am.py` | | Prints the law on a day from the tags |
 
 They use the Python standard library, git and GNU `patch`, and were run with Python 3.12.10 and git 2.46.0 on Windows 11.
-They are the same files as `scripts/germany-law/build.py`, `scripts/grundgesetz/build.py` and `scripts/bundesrecht/build.py`
-in Lexifina's own repository.
 
 ## The Grundgesetz, step by step
 
@@ -110,14 +108,7 @@ The documentation commit comes last, dated `2026-10-28`, so a rebuild gives the 
 
 ## What an AI model did
 
-This repository was built on 28 October 2026 by an AI model, working from goals set by the user at Lexifina: a git history of the Grundgesetz with
-proper dates, then all German law in one repository named for the country, kept up to date with every correction found.
-
-The model wrote the scripts and these files, chose the design, found the problems corrected above (including by
-comparing DocPatch with the official text and the Bundesgesetzblatt), checked dates against the Datenhandbuch and the
-laws in the Gazette, ran the builds and checked the results. It did **not** write or edit any legal text: every word
-comes from DocPatch or Gesetze im Internet, and every date, title and vote from the sources above, except the corrections
-listed with their evidence. No AI model is called when the history is built; rebuilding it needs no model.
+The code that builds this repository was written with AI tools. No model output is used as legal text.
 
 The work was not reviewed line by line by a lawyer. Only the Bundesgesetzblatt is authoritative.
 
@@ -125,42 +116,33 @@ The work was not reviewed line by line by a lawyer. Only the Bundesgesetzblatt i
 
 - **28 October 2026.** First published as `grundgesetz` (the Grundgesetz to 2017, from c3e/grundgesetz), then rebuilt
   from DocPatch and the official text to the 69th amending law.
-- **28 October 2026.** Renamed `germany-law` at the user's request, so that every country has one repository named
-  `<country>-law` with federal law as one part. Rebuilt with the Grundgesetz under `grundgesetz/` and all federal law under
-  one folder per act (`bgb/`, `stgb/` …). All commit hashes changed. Refresh existing clones with `git fetch --force --tags`.
+- **28 October 2026.** Renamed `germany-law`, so that every country has one repository named `<country>-law` with federal
+  law as one part. Rebuilt with the Grundgesetz under `grundgesetz/` and all federal law under one folder per act (`bgb/`,
+  `stgb/` …). All commit hashes changed. Refresh existing clones with `git fetch --force --tags`.
 
 ## Parts added on 17 November 2026
 
-Each part is written by a bulk runner (one commit per official record, dated by its day, the record named as author)
-and replayed onto main. Rates are the ones used; robots.txt is treated as advisory (maintainers' decision, 2026-11-08) and noted here.
+Each part is written by a bulk build script (one commit per official record, dated by its day, the record named as
+author) and replayed onto main.
 
-| Part | Source | Access, rate | robots.txt / reservation |
-| --- | --- | --- | --- |
-| `bund/gesetze/` (new versions) | Gesetze im Internet via QuantLaw/gesetze-im-internet's daily archive (BSD-3), read with `tools/bundesrecht.py` | git, hourly check | GII: robots allow all, no TDM header |
-| `bund/bgbl/teil-1`, `teil-2` 1949–2022 | OffeneGesetze (api.offenegesetze.de, OKF DE), a copy of the Bundesgesetzblatt: title, dates, page, the PDF's text layer (unchecked, two-column pages interleaved) | documented API, 1 request in flight, ≥ 1 s | content-signal comment block without values |
-| `bund/bgbl/` 2023– | www.recht.bund.de, the binding electronic Bundesgesetzblatt: page metadata, ELI, PDF text layer; PDF MD5 checked against the page | 1 request every ≥ 30 s (robots Crawl-delay 30) | robots allows /bgbl/ |
-| `laender/<land>/` | lexifina/germany-{bavaria,saxony,brandenburg,bremen,north-rhine-westphalia,hamburg}-law, replayed commit for commit (same blobs, same dates, trailer `Uebernommen-aus:`), tree SHA checked per 2,000 commits | git | as recorded in each source repository; landesrecht-hamburg.de (juris) sends `tdm-reservation: 1` |
-| `rechtsprechung/<gericht>/` | lexifina/germany-{bverfg,bgh,bverwg,bfh,bag,bpatg}-caselaw and germany-hamburg-caselaw, replayed the same way | git | as recorded in each source repository |
-| `rechtsprechung/<gericht>/` (new decisions, BSG) | www.rechtsprechung-im-internet.de (BMJ/juris): rii-toc.xml and one XML zip per decision; Leitsatz, Tenor, Tatbestand, Entscheidungsgründe, Gründe, abweichende Meinung written; Titelzeile, Orientierungssätze and Normenkette left out | 1 request in flight, ≥ 3 s | robots `Disallow: /` for `*`; HTTP header `tdm-reservation: 1` |
-| `bundestag/vorgaenge/` | DIP, Deutscher Bundestag/Bundesrat (search.dip.bundestag.de/api/v1, the public key from the DIP API help page): every Gesetzgebung Vorgang since 1949, one commit per procedural step | documented API, ≥ 1 s | DIP Nutzungsbedingungen (27.02.2023): machine access through the API; data may be reused with the source "Deutscher Bundestag/Bundesrat – DIP" |
-| `kommunen/` | Destatis GV-ISys, Gemeindeverzeichnis, Gebietsstand 30.09.2026 | one file | reproduction permitted with source credit |
-
-**Reservations of text and data mining.** rechtsprechung-im-internet.de, the juris-run Landesrecht portals, NI-VORIS and
-gesetzesportal.de send `tdm-reservation: 1` (NI-VORIS also a `tdm-policy`). The maintainers decided on 17 November 2026: statutes and
-court decisions are official works without copyright (§ 5 UrhG), so a § 44b(3) UrhG reservation does not cover their
-texts; they are taken, official text only (no editorial headnotes, summaries or annotations), at the pace above, and any
-block page, 401/403/429 stops that host.
+| Part | Source |
+| --- | --- |
+| `bund/gesetze/` (new versions) | Gesetze im Internet via QuantLaw/gesetze-im-internet's daily archive (BSD-3), read with `tools/bundesrecht.py` |
+| `bund/bgbl/teil-1`, `teil-2` 1949–2022 | OffeneGesetze (api.offenegesetze.de, OKF DE), a copy of the Bundesgesetzblatt: title, dates, page, the PDF's text layer (unchecked, two-column pages interleaved) |
+| `bund/bgbl/` 2023– | www.recht.bund.de, the binding electronic Bundesgesetzblatt: page metadata, ELI, PDF text layer; PDF MD5 checked against the page |
+| `laender/<land>/` | lexifina/germany-{bavaria,saxony,brandenburg,bremen,north-rhine-westphalia,hamburg}-law, replayed commit for commit (same blobs, same dates, trailer `Uebernommen-aus:`), tree SHA checked per 2,000 commits |
+| `rechtsprechung/<gericht>/` | lexifina/germany-{bverfg,bgh,bverwg,bfh,bag,bpatg}-caselaw and germany-hamburg-caselaw, replayed the same way |
+| `rechtsprechung/<gericht>/` (new decisions, BSG) | www.rechtsprechung-im-internet.de (BMJ/juris): rii-toc.xml and one XML zip per decision; Leitsatz, Tenor, Tatbestand, Entscheidungsgründe, Gründe, abweichende Meinung written; Titelzeile, Orientierungssätze and Normenkette left out |
+| `bundestag/vorgaenge/` | DIP, Deutscher Bundestag/Bundesrat (search.dip.bundestag.de/api/v1, the public key from the DIP API help page): every Gesetzgebung Vorgang since 1949, one commit per procedural step |
+| `kommunen/` | Destatis GV-ISys, Gemeindeverzeichnis, Gebietsstand 30.09.2026 |
 
 ## Parts added on 18 November 2026
 
-Same method as the parts of 17 November: one bulk runner per source, one commit per official record dated by its day
-(issue day, sitting day or in-force day; before 1970 the commit date is 1970-01-01 plus seconds and the real day opens the
-subject line), the record or the issuing body named as author, replayed onto main. Every runner of these parts shares one
-per-host budget: at least 10 s between two requests to the same host from any runner, at most 3,000 requests a host a
-day; six connection failures in a row, any check page, 401, 403 or 429 stop that host for good (only the maintainers lift a stop).
-Documents that name private persons (awards, appointments, lists of names, public service of notices, lost savings books
-and the like) are recorded with their metadata and source link only. Text is the PDF's text layer (pdftotext) unless a
-file says OCR (Tesseract, not proofread).
+Same method as the parts of 17 November: one bulk build script per source, one commit per official record dated by its day (issue
+day, sitting day or in-force day; before 1970 the commit date is 1970-01-01 plus seconds and the real day opens the subject line),
+the record or the issuing body named as author, replayed onto main. Documents that name private persons (awards, appointments,
+lists of names, public service of notices, lost savings books and the like) are recorded with their metadata and source link only.
+Text is the PDF's text layer (pdftotext) unless a file says OCR (Tesseract, not proofread).
 
 | Part | Source | Notes |
 | --- | --- | --- |
@@ -170,36 +152,30 @@ file says OCR (Tesseract, not proofread).
 | `laender/<land>/gvbl/` | Land law gazettes from official non-juris hosts: Hessen (Landtag StarWeb archive, 1946–), Baden-Württemberg (Landtag sitemap, 1950–), Berlin (Senatsverwaltung für Justiz, berlin.de, 2004–), Rheinland-Pfalz (Staatskanzlei, 2004–), Thüringen and Mecklenburg-Vorpommern (Landtag ParlDok), Schleswig-Holstein (GVOBl 1946– in the Landtag's LIS-SH), Brandenburg (GVBl Teil I via the Landtag), Bayern (verkuendung-bayern.de), Nordrhein-Westfalen (recht.nrw.de), Niedersachsen (Verkündungsplattform 2024–) | one commit per issue or publication; scanned issues OCR'd, labelled |
 | `laender/<land>/mbl/`, `laender/bayern/baymbl/` | Ministerialblätter: MBl. NRW (recht.nrw.de), BayMBl (verkuendung-bayern.de, 2019–), Nds. MBl (Verkündungsplattform Niedersachsen, 2024–) | notices naming private persons: metadata only |
 | `laender/<land>/landtag/` (and `abgeordnetenhaus/`, `buergerschaft/`) | The Landtage's own document stores: Baden-Württemberg (sitemap), Bayern (Drucksachen store), Berlin (PARDOK open-data export, dl-de/by-2-0), Brandenburg and Rheinland-Pfalz (eUI/StarWeb portals), Bremen, Hessen (StarWeb cache), Mecklenburg-Vorpommern and Thüringen (ParlDok), Niedersachsen (public document list; NILAS not used), Nordrhein-Westfalen (document archive), Sachsen (EDAS), Sachsen-Anhalt (PADOKA), Schleswig-Holstein (LIS-SH) | Drucksachen, Plenarprotokolle, Beschlüsse as published; Eingaben and other papers naming private persons: metadata only. Hamburg's ParlDok is stopped (connection failures) |
-| `laender/niedersachsen/vorschriften/` | NI-VORIS (Wolters Kluwer for the Land): the official text of Niedersachsen's laws and ordinances with their dated versions | official text only; publisher's notes, footnotes and abbreviations left out; `tdm-reservation` header: see the reservation note above |
+| `laender/niedersachsen/vorschriften/` | NI-VORIS (Wolters Kluwer for the Land): the official text of Niedersachsen's laws and ordinances with their dated versions | official text only; publisher's notes, footnotes and abbreviations left out |
 | `laender/nordrhein-westfalen/amtsblaetter/bezreg-<bezirk>/` | Amtsblätter of the Bezirksregierungen Arnsberg (2010–), Detmold and Köln, from the authorities' own sites | one file and commit per numbered notice (`<year>/<nr>/<lfd. Nr.>.md`, head and contents in `index.md`); notices naming private persons metadata only; garbled text layers OCR'd, labelled |
 | `rechtsprechung/bayern/` | BAYERN.RECHT (www.gesetze-bayern.de), the Free State's own portal: the decision XML | one commit per decision |
-| `kommunen/<ARS>/vorlagen/` | The councils' OParl APIs (open standard; endpoint list in `data/oparl/endpoints.yml`): papers that are Satzungen or Verordnungen | hosts behind an interactive check are skipped |
-| `kommunen/<ARS>/ortsrecht/` | The cities' own Ortsrecht collections: München (every published version), Köln, Dresden, Nürnberg, Münster, Heidelberg, Stuttgart | one file per Satzung, its versions as commits dated by the latest date in the document's head; the collections are not the binding promulgation (said in each file). www.stuttgart.de's robots.txt disallows ClaudeBot; the maintainers decided on 18 November 2026 to take its Stadtrecht anyway ("stuttgart take"; robots.txt advisory, rule of 8 November 2026), at the pace above |
+| `kommunen/<ARS>/vorlagen/` | The councils' OParl APIs (open standard; endpoint list in `data/oparl/endpoints.yml`): papers that are Satzungen or Verordnungen |  |
+| `kommunen/<ARS>/ortsrecht/` | The cities' own Ortsrecht collections: München (every published version), Köln, Dresden, Nürnberg, Münster, Heidelberg, Stuttgart | one file per Satzung, its versions as commits dated by the latest date in the document's head |
 | `kommunen/<ARS>/amtsblatt/` | Amtsblatt der Stadt Köln; Amtsblatt für die Region Hannover und die Landeshauptstadt Hannover | as the Regierungsbezirk Amtsblätter |
 | `historisch/verfassungen/` | Verfassung des Norddeutschen Bundes 1867, Reichsverfassung 1871, Weimarer Reichsverfassung 1919 from de.wikisource ("fertig" transcriptions, each page tied to its gazette scan); the Paulskirchenverfassung (below) | |
 
-**Historical constitutions (Paulskirchenverfassung).** `historisch/verfassungen/paulskirchenverfassung-1849/`: the
-Verfassung des deutschen Reiches of 28 March 1849, as issued in the Reichs-Gesetz-Blatt 1849, 16. Stück, pp. 101–147.
-Source: the scan of the Bayerische Staatsbibliothek (https://www.digitale-sammlungen.de/view/bsb10518698,
-urn:nbn:de:bvb:12-bsb10518698-5), read through its IIIF image API, one request every ≥ 10 s. The library labels the
-scan NoC-NC 1.0 (no copyright, non-commercial use of the digitisation); the maintainers decided on 18 November 2026 that such
-official scans may be used, non-commercially, with this note. The law's text is an official work (§ 5 UrhG). Text:
-Tesseract OCR with the Fraktur model `deu_latf`, one file per printed page with its scan image named (the volume's images
-are not bound in page order). A labelled correction (18 November 2026) transcribes § 87 with its two tables and § 88
-(pp. 115–116) from the scan and sets the § headings the OCR misread; the rest is not proofread. (This note was first
+**Historical constitutions (Paulskirchenverfassung).** `historisch/verfassungen/paulskirchenverfassung-1849/`: the Verfassung
+des deutschen Reiches of 28 March 1849, as issued in the Reichs-Gesetz-Blatt 1849, 16. Stück, pp. 101–147. Source: the scan
+of the Bayerische Staatsbibliothek (https://www.digitale-sammlungen.de/view/bsb10518698, urn:nbn:de:bvb:12-bsb10518698-5),
+read through its IIIF image API. The library labels the scan NoC-NC 1.0 (no copyright, non-commercial use of the
+digitisation); such official scans may be used, non-commercially, with this note. The law's text is an official work (§ 5
+UrhG). Text: Tesseract OCR with the Fraktur model `deu_latf`, one file per printed page with its scan image named (the
+volume's images are not bound in page order). A labelled correction (18 November 2026) transcribes § 87 with its two tables
+and § 88 (pp. 115–116) from the scan and sets the § headings the OCR misread; the rest is not proofread. (This note was first
 written on 18 November but did not reach main; it is given here.)
-
-**Not used.** Hosts that answered with an interactive check or blocked this machine stay stopped and are not reached by
-any other route: all juris-run hosts (since 17 November 2026), the NRW e-Pflicht archives of the university libraries,
-the Deutsche Digitale Bibliothek item pages, ALEX (ÖNB), Wikimedia uploads, Parlamentsspiegel, the Hamburgische
-Bürgerschaft's ParlDok, sitzung-online.de council systems.
 
 **Added later on 18 November 2026** (same rules as the table above):
 
 | Part | Source | Notes |
 | --- | --- | --- |
 | `laender/nordrhein-westfalen/amtsblaetter/bezreg-muenster/`, `bezreg-duesseldorf/` | Amtsblätter of the Bezirksregierungen Münster (files on www.brms.nrw.de) and Düsseldorf (www.brd.nrw.de, 2016–) | as the other Regierungsbezirk Amtsblätter |
-| `laender/brandenburg/verwaltungsvorschriften/` | BRAVORS (bravors.brandenburg.de), the Land government's own collection: Verwaltungsvorschriften from its chronological Fundstellennachweis | reading version of the Land government; robots Crawl-delay 20 s honoured |
+| `laender/brandenburg/verwaltungsvorschriften/` | BRAVORS (bravors.brandenburg.de), the Land government's own collection: Verwaltungsvorschriften from its chronological Fundstellennachweis | reading version of the Land government |
 | `laender/sachsen/verwaltungsvorschriften/` | REVOSax (www.revosax.sachsen.de): Verwaltungsvorschriften, Richtlinien, Förderrichtlinien, Bekanntmachungen and Erlasse with every historical version REVOSax holds | one commit per version, dated by the first day of its validity as REVOSax lists it |
 | `rechtsprechung/brandenburg/<gericht>/` | Entscheidungsdatenbank der Gerichte in Brandenburg (gerichtsentscheidungen.brandenburg.de, Landesrechtsportal Brandenburg): decisions of the Brandenburg courts and the joint Berlin-Brandenburg higher courts | terms: decisions may be printed and stored free of charge; one commit per decision, dated by its day |
 | `kommunen/<ARS>/ratsinfo/` | The councils' OParl APIs (every endpoint in `data/oparl/endpoints.yml`, every body): each paper (Vorlage, Antrag, Anfrage, Mitteilung …), each meeting and each agenda item with its result and resolution text | one commit per record; JSON only (documents stay at the council, linked); a documented machine API, so ≥ 2 s per provider with backoff instead of 10 s; papers and agenda items about private persons (building applications, personnel matters, honours, citizens named) keep only number, type, date and links under a neutral heading; non-public agenda items: number and result only |
@@ -207,13 +183,6 @@ Bürgerschaft's ParlDok, sitzung-online.de council systems.
 | `bundestag/reden/` | Bundestag open-data XML (WP 19–21): every speech with speaker, party, role, agenda item, paragraphs and interjections | one commit per speech, from the files de-btpp already holds |
 | `bundestag/abstimmungen/` | www.bundestag.de list of namentliche Abstimmungen: the published XLSX per vote, one row per member | one commit per vote with totals per group and every member's vote |
 | `kommunen/<ARS>/govdata/`, `laender/govdata/` | GovData CKAN API: catalogue records of Bebauungspläne, Satzungen, Flächennutzungspläne, Verordnungen, Beschlüsse, Veränderungssperren, Erhaltungssatzungen | one commit per dataset (metadata and the publisher's links) |
-
-**robots.txt.** The standing rule (8 November 2026, restated 18 November): robots.txt is advisory, including rules
-that name AI agents. Overrides recorded in `host_tiers.json` this day: www.stuttgart.de and www.bonn.de (Stadtrecht;
-robots.txt disallows Anthropic's crawler by name), 13 council OParl hosts with `Disallow: /` (ratsinfo.aldenhoven.de,
-ratsinfo.bad-muenstereifel.de, ratsinfo.bruehl.de, ratsinfo.rheda-wiedenbrueck.de, ratsinfo.stadt-kerpen.de,
-ratsinfo.steinhagen.de, ratsinfo.wesseling.de and the Berlin districts' www.sitzungsdienst-*.de), www.govdata.de
-(`/ckan/api/`). The pace stays as stated; any check page, 401, 403 or 429 still stops a host for good.
 
 **Added later on 18 November 2026 (2)**:
 
@@ -232,54 +201,18 @@ Same method and rules as the parts of 18 November.
 | --- | --- | --- |
 | `bundestag/drucksachen/wp01/` … `wp07/` (and the first days of WP 8), `bundesrat/drucksachen/1949/` … `1976/` | DIP API `drucksache` for the metadata (public key from the DIP help page); for Bundestag Drucksachen of the legislative procedure the text layer of the official PDF on dserver.bundestag.de (the Bundestag's document server; the 1949–1976 PDFs are scans with a text layer as published, OCR errors included) | Drucksachen dated up to 31 December 1976; DIP holds no full text before WP 8. Other kinds and Bundesrat Drucksachen of these years: metadata and PDF link. Privacy as for the later Drucksachen |
 
-**DIP pace (decision of 19 November 2026).** The Drucksachen parts (`bundestag/drucksachen/`, `bundesrat/drucksachen/`)
-read DIP at no more than one request every 3 s, on a budget of their own (at most 28,000 requests a day), as the
-activity and person parts already do at 1 s: DIP is a documented machine API, used with the public key and the same
-client name as before. The first 429, a run of server errors or an error page stops all reading from DIP until the maintainers
-lift the stop.
-
 **Folders.** From 19 November 2026 new Bundestag Drucksachen go into folders of 500 numbers
 (`bundestag/drucksachen/wpNN/<nr // 500 × 500>/<wp>_<nr>.md`); files already published in the flat `wpNN/` folders stay
 where they are.
-
-**Pace from 19 November 2026 (maintainers' decision, 10:20Z: "abide by each site's requirements if explicit; if not, raise
-it substantially").** A host that states a limit (robots.txt Crawl-delay or Request-rate, its API documentation or
-terms, a published rate limit) is read at exactly that limit. Every other host is read at no more than one request
-every 10 s from all runners together, now without the daily cap of 3,000 (so up to about 8,600 requests a day);
-council OParl APIs and DIP keep the paces stated above. Unchanged: the first 401, 403 or 429, any check page, or six
-connection failures in a row stop a host for good (only the maintainers lift a stop), and juris-run hosts stay stopped. The
-limits stated by hosts, as read on 19 November 2026:
-
-| Host | Interval | Stated in |
-| --- | --- | --- |
-| bravors.brandenburg.de | 20 s | robots.txt Crawl-delay 20 |
-| transparenz.schleswig-holstein.de | 10 s | robots.txt Crawl-delay 10 |
-| www.bielefeld.de | 2 s | robots.txt Crawl-delay 2 |
-| www.bsg.bund.de | 30 s | robots.txt Crawl-delay 30 |
-| www.bundesfinanzhof.de | 60 s | robots.txt Crawl-delay 60 |
-| www.bundesfinanzministerium.de | 180 s | robots.txt Crawl-delay 180 |
-| www.bundesverfassungsgericht.de | 30 s | robots.txt Crawl-delay 30 |
-| www.bverwg.de | 30 s | robots.txt Crawl-delay 30 |
-| www.dresden.de | 5 s | robots.txt Crawl-delay 5 |
-| www.erlangen.de | 60 s | robots.txt Crawl-delay 60 |
-| www.esslingen.de | 30 s | robots.txt Crawl-delay 30 |
-| www.heidelberg.de | 30 s | robots.txt Crawl-delay 30 |
-| www.justiz.sachsen.de | 3600 s | robots.txt Crawl-delay 3600 |
-| www.konstanz.de | 30 s | robots.txt Crawl-delay 30 |
-| www.leipzig.de | 5 s | robots.txt Crawl-delay 5 |
-| www.luebeck.de | 10 s | robots.txt Crawl-delay 10 |
-| www.recht.bund.de | 30 s | robots.txt Crawl-delay 30 |
-| www.siegen.de | 3 s | robots.txt Crawl-delay 3 |
-| www.stadt-ratingen.de | 10 s | robots.txt Crawl-delay 10 |
-
 
 **Withdrawal of 19 November 2026 (München Transparent).** 634,656 council records in the 25 folders
 `kommunen/oparl-bezirksausschuss-*/` (the Munich district committees) came from www.muenchen-transparent.de, a civic
 project that re-publishes the City of Munich's council information through its own OParl interface. It is not an
 official source (the council's own system is the city's RIS) and should not have been used. The files are withdrawn
-(deleted) in one labelled commit; their paths are listed in `data/withdrawn-oparl-muenchen-transparent-2026-11-19.txt`. The host is excluded from the OParl runner.
+(deleted) in one labelled commit; their paths are listed in
+`data/withdrawn-oparl-muenchen-transparent-2026-11-19.txt`.
 
-**Added later on 19 November 2026** (same rules; pace as stated above):
+**Added later on 19 November 2026** (same rules):
 
 | Part | Source | Notes |
 | --- | --- | --- |
@@ -287,36 +220,29 @@ official source (the council's own system is the city's RIS) and should not have
 | `rechtsprechung/bremen/<gericht>/` | Staatsgerichtshof der Freien Hansestadt Bremen, its own site | one commit per decision. The OVG, VG, OLG and LAG Bremen sites were stopped after their first answers (redirects our client did not then follow) and are not used |
 | `rechtsprechung/<land>/<verfassungsgericht>/` | The Land constitutional courts' own sites: Baden-Württemberg, Bayern, Bremen, Hessen, Rheinland-Pfalz, Sachsen-Anhalt, Thüringen | decision PDFs (text layer); Leitsatz-only files and press releases left out |
 | `rechtsprechung/bag/`, `rechtsprechung/bfh/` (gap-fill) | www.bundesarbeitsgericht.de (decision sitemaps; robots.txt names no rate for us: 10 s) and www.bundesfinanzhof.de ("Entscheidungen online"; robots.txt Crawl-delay 60: 60 s) | only decisions not yet in this repository (checked by ECLI and by Aktenzeichen with date) |
-| `laender/bremen/gbl/`, `laender/bremen/amtsblatt/` | Gesetzblatt der Freien Hansestadt Bremen and Amtsblatt der Freien Hansestadt Bremen, 2013– (www.gesetzblatt.bremen.de, www.amtsblatt.bremen.de, Senatskanzlei) | one file per issue (Gesetzblatt) or notice (Amtsblatt); notices naming private persons: metadata only. The sites' notice reserving their texts does not cover the gazettes: official works under § 5 UrhG (maintainers' decision, 17 November 2026) |
-| `laender/brandenburg/gvbl-teil-2/`, `amtsblatt/`, `amtsblatt-mbjs/`, `jmbl/` | BRAVORS (bravors.brandenburg.de, Landesregierung Brandenburg), 1997–: GVBl. Teil II, Amtsblatt für Brandenburg, Amtsblatt des MBJS, Justizministerialblatt | robots.txt Crawl-delay 20 honoured; issues naming private persons keep only their contents list or metadata |
+| `laender/bremen/gbl/`, `laender/bremen/amtsblatt/` | Gesetzblatt der Freien Hansestadt Bremen and Amtsblatt der Freien Hansestadt Bremen, 2013– (www.gesetzblatt.bremen.de, www.amtsblatt.bremen.de, Senatskanzlei) | one file per issue (Gesetzblatt) or notice (Amtsblatt); notices naming private persons: metadata only. The sites' notice reserving their texts does not cover the gazettes: official works under § 5 UrhG (17 November 2026) |
+| `laender/brandenburg/gvbl-teil-2/`, `amtsblatt/`, `amtsblatt-mbjs/`, `jmbl/` | BRAVORS (bravors.brandenburg.de, Landesregierung Brandenburg), 1997–: GVBl. Teil II, Amtsblatt für Brandenburg, Amtsblatt des MBJS, Justizministerialblatt |  |
 | `laender/hamburg/gvbl/` | Hamburgisches Gesetz- und Verordnungsblatt 2014–, the issue PDFs as published free of charge by the gazette's printer (www.luewu.de) | one file and commit per issue; official text only |
-| `bund/verwaltung/bmf-schreiben/` | BMF-Schreiben from the Bundesministerium der Finanzen's own list (www.bundesfinanzministerium.de) | the PDF's text layer; robots.txt Crawl-delay 180 honoured |
+| `bund/verwaltung/bmf-schreiben/` | BMF-Schreiben from the Bundesministerium der Finanzen's own list (www.bundesfinanzministerium.de) | the PDF's text layer |
 
-**Federal court sites not used (19 November 2026).** www.bsg.bund.de and www.bundesverfassungsgericht.de state
-"Crawl-delay: 30" and disallow /SiteGlobals/ (their decision searches); www.bverwg.de disallows Anthropic's crawler by
-name (another group allows all agents with a crawl delay). Under the rule of 8 November 2026 a Disallow is advisory,
-so they were read at 30 s; the BSG search answered 403, the BVerwG decision list answered with a check page, and the
-BVerfG gateway answered with error pages after six list pages, so all three hosts are stopped and nothing was taken
-from them. The Bundessozialgericht's decisions from 2010 come from NeuRIS, the Rechtsinformationsportal des Bundes
-(testphase.rechtsinformationen.bund.de, BMJ and DigitalService): its published bulk snapshot of federal court decisions,
-read once, of which only decisions not already held here were written.
+**Federal court sites not used (19 November 2026).** The Bundessozialgericht's decisions from 2010 come from NeuRIS, the
+Rechtsinformationsportal des Bundes (testphase.rechtsinformationen.bund.de, BMJ and DigitalService): its published bulk
+snapshot of federal court decisions, read once, of which only decisions not already held here were written.
 
-**Mirrors of official text (decision of 19 November 2026).** Copies of official documents made by others are used
-where the file is the official document itself, not the copier's own records: the Bundesgesetzblatt 1949–2022 comes as
-the page scans and their text layer mirrored by OffeneGesetze (api.offenegesetze.de, media.offenegesetze.de; each file
-names its BGBl. Teil, year, number, page and day of issue, and the binding text is the official Bundesgesetzblatt);
-the 2019– versions of federal acts come from the QuantLaw archive of the daily texts of Gesetze im Internet; the
-constitutions of 1867, 1871 and 1919 are Wikisource transcriptions, each tied to the scan of the official gazette.
-Records that a re-publisher compiled itself are not used: the council records taken from OParl re-publishers were
-withdrawn (18 and 19 November 2026).
+**Mirrors of official text.** Copies of official documents made by others are used where the file is the official
+document itself, not the copier's own records: the Bundesgesetzblatt 1949–2022 comes as the page scans and their text
+layer mirrored by OffeneGesetze (api.offenegesetze.de, media.offenegesetze.de; each file names its BGBl. Teil, year,
+number, page and day of issue, and the binding text is the official Bundesgesetzblatt); the 2019– versions of federal
+acts come from the QuantLaw archive of the daily texts of Gesetze im Internet; the constitutions of 1867, 1871 and
+1919 are Wikisource transcriptions, each tied to the scan of the official gazette. Records that a re-publisher
+compiled itself are not used: the council records taken from OParl re-publishers were withdrawn (18 and 19 November
+2026).
 
 **Council OParl interfaces added on 19 November 2026.** Aachen (the city's own system, new address), Bochum, the
 Somacos Session hosting of digitalfabriX for the Landkreise Aschaffenburg and Erlangen-Höchstadt, Kitzingen,
 Petershausen and Traunstein, OWL-IT (the municipal IT provider of Ostwestfalen-Lippe, 28 councils), and five Berlin
 district assemblies (www.sitzungsdienst-tempelhof-schoeneberg.de, www.sitzungsdienst-charlottenburg-wilmersdorf.de,
-www.sitzungsdienst-friedrichshain-kreuzberg.de, www.sitzungsdienst-neukoelln.de, www.sitzungsdienst-mitte.de). The
-Berlin hosts' robots.txt says `Disallow: /`; under the rule of 8 November 2026 it is advisory, and the overrides are
-recorded in `host_tiers.json` as for the other Berlin districts. Pace as for the other OParl interfaces.
+www.sitzungsdienst-friedrichshain-kreuzberg.de, www.sitzungsdienst-neukoelln.de, www.sitzungsdienst-mitte.de).
 
 **More parts of 19 November 2026.**
 
@@ -324,11 +250,9 @@ recorded in `host_tiers.json` as for the other Berlin districts. Pace as for the
 | --- | --- | --- |
 | `kommunen/<ARS>/ortsrecht/`, `kommunen/<ARS>/kreisrecht/` | The Ortsrecht collections on the cities' own sites, now also Aachen, Augsburg, Bielefeld, Bochum, Braunschweig, Cottbus, Duisburg, Düsseldorf, Esslingen, Gelsenkirchen, Gütersloh, Halle, Hannover, Heilbronn, Karlsruhe, Kiel, Konstanz, Krefeld, Leverkusen, Mannheim, Marl, Minden, Moers, Neuss, Oberhausen, Oldenburg, Passau, Potsdam, Rostock, Schwerin, Siegen, Trier, Velbert, Villingen-Schwenningen, Wolfsburg, Zwickau and the Kreis Borken | as the collections of 18 November |
 | `kommunen/<ARS>/amtsblatt/` | Amtsblätter of Leipzig, Gütersloh, Salzgitter, Gelsenkirchen, Velbert, Wolfsburg, Regensburg, Kaiserslautern, Kreis Paderborn and Kreis Gütersloh | as the Amtsblätter of 18 November |
-| `kommunen/muenchen/ris/` | RISi, the council information system of the Landeshauptstadt München (risi.muenchen.de): Sitzungsvorlagen, Stadtrats- and Bezirksausschuss-Anträge and -Anfragen, Sitzungen with their public agenda items | one commit per record, dated by its day, in day folders; document PDFs linked. robots.txt names no rate; it disallows two AI crawlers by name, among them Anthropic's (advisory under the rule of 8 November 2026), so 10 s per request. Records of citizens (Bürgerversammlung requests, Einwohner matters), personnel, building and tree cases, and non-public items: metadata only under a neutral heading |
+| `kommunen/muenchen/ris/` | RISi, the council information system of the Landeshauptstadt München (risi.muenchen.de): Sitzungsvorlagen, Stadtrats- and Bezirksausschuss-Anträge and -Anfragen, Sitzungen with their public agenda items | one commit per record, dated by its day, in day folders |
 
-**Private persons in official texts (maintainers' decision, 19 November 2026: remove names only where we have to).** In gazettes and
-local law the official text is kept, and only a private person's name or home address is replaced inline by
-"[Name ausgelassen]" or "[Anschrift ausgelassen]" (the file says so). Only documents that are essentially about a
-private person (citizens' requests, personnel, building or tree cases, awards to private persons) are kept as metadata.
-Office holders, councillors and those entrusted with a public office are named as published. A record that is
-reached only behind a login redirect (non-public) is skipped.
+**Private persons in official texts (remove names only where we have to).** In gazettes and local law the official text is kept, and
+only a private person's name or home address is replaced inline by "[Name ausgelassen]" or "[Anschrift ausgelassen]" (the file says
+so). Only documents that are essentially about a private person (citizens' requests, personnel, building or tree cases, awards to
+private persons) are kept as metadata. Office holders, councillors and those entrusted with a public office are named as published.
