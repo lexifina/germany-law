@@ -1,3 +1,0 @@
-# Art 42
-
-Wird der Wechsel nicht innerhalb der in Artikel 38 bestimmten Frist zur Zahlung vorgelegt, so kann der Schuldner die Wechselsumme bei der zuständigen Behörde auf Gefahr und Kosten des Inhabers hinterlegen.

@@ -1,6 +1,0 @@
-# TOP 17: Verschiedenes
-
-- Sitzung: öffentliche/nichtöffentliche Sitzung der Bezirksvertretung Aachen-Brand (2020-02-05)
-- Körperschaft: Stadt Aachen
-- Öffentlich: ja
-- OParl: http://ratsinfo.aachen.de/public/oparl/agendaItems?id=97245

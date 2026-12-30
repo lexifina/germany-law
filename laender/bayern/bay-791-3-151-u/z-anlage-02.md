@@ -1,2 +1,0 @@
-# Anlage 2 Naturschutzgebietskarte
-Naturschutzgebietskarte

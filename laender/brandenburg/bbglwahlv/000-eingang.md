@@ -1,1 +1,0 @@
-# Brandenburgische Landeswahlverordnung (BbgLWahlV)

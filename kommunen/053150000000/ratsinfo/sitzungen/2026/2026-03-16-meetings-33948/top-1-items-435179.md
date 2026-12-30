@@ -1,6 +1,0 @@
-# TOP 1: Einwohnerfragestunde
-
-- Sitzung: 4.Sitzung der Bezirksvertretung Mülheim (2026-03-16)
-- Körperschaft: Stadt Köln, kreisfreie Stadt
-- Öffentlich: ja
-- OParl: https://buergerinfo.stadt-koeln.de/oparl/bodies/stadtverwaltung_koeln/agendaitems/435179

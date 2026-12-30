@@ -1,3 +1,0 @@
-# Art 8 § 2
-
-Auf die Ergänzung des über eine Hypothek, Grundschuld oder Rentenschuld vor Inkrafttreten dieses Gesetzes erteilten Briefes ist § 57 der Grundbuchordnung in der bisherigen Fassung anzuwenden. Jedoch soll eine nach Inkrafttreten dieses Gesetzes bei dem Recht eingetragene Löschungsvormerkung nach § 1179 des Bürgerlichen Gesetzbuchs auch auf Antrag nicht auf dem Brief vermerkt werden.

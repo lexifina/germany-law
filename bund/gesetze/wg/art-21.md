@@ -1,3 +1,0 @@
-# Art 21
-
-Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Händen hat, bis zum Verfall dem Bezogenen an seinem Wohnort zur Annahme vorgelegt werden.

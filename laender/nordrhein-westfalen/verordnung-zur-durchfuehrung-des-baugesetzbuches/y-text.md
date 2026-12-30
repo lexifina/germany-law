@@ -1,1 +1,0 @@
-Dritter Abschnitt Schlussbestimmungen

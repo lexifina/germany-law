@@ -1,6 +1,0 @@
-# TOP 7.: Verschiedenes
-
-- Sitzung: Rat (60. Sitzung) (2011-10-18)
-- Körperschaft: Stadt Emsdetten
-- Öffentlich: ja
-- OParl: https://emsdetten.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/35204

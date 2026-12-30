@@ -1,3 +1,0 @@
-# Schlussformel
-Weigert
-Ministerialdirektor

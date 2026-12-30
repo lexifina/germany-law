@@ -1,6 +1,0 @@
-# TOP 8.13: Erklärung Herr Gemeinderat Gerhard Weber
-
-- Sitzung: Sitzung des Gemeinderates (2013-07-23)
-- Körperschaft: Gemeinde Petershausen
-- Öffentlich: ja
-- OParl: https://oparl.digitalfabrix.de/bodies/Gemeinde-Petershausen/agendaitems/2404

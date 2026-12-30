@@ -1,1 +1,0 @@
-verordnet die Bayerische Staatsregierung:

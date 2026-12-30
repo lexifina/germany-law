@@ -1,6 +1,0 @@
-# TOP 2.: Anregungen und Bedenken gem. § 24 GO NW
-
-- Sitzung: Hauptausschuss (16. Sitzung) (2014-02-10)
-- Körperschaft: Stadt Brühl
-- Öffentlich: ja
-- OParl: https://ratsinfo.bruehl.de/webservice/oparl/v1.1/body/1/agendaitem/11614

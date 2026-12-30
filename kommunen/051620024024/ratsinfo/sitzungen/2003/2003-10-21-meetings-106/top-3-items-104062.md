@@ -1,6 +1,0 @@
-# TOP 3: Baumkommission
-
-- Sitzung: Baumkommission (2003-10-21)
-- Körperschaft: Stadt Neuss
-- Öffentlich: ja
-- OParl: http://ris-oparl.itk-rheinland.de/Oparl/bodies/0009/agendaitems/104062

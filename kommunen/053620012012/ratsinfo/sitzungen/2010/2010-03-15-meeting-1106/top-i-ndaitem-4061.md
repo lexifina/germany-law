@@ -1,6 +1,0 @@
-# TOP I.: Öffentliche Sitzung
-
-- Sitzung: Integrationsausschuss (1. Sitzung) (2010-03-15)
-- Körperschaft: Stadt Brühl
-- Öffentlich: ja
-- OParl: https://ratsinfo.bruehl.de/webservice/oparl/v1.1/body/1/agendaitem/4061

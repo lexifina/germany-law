@@ -1,4 +1,0 @@
-# Schlußformel
-
-Bundeseisenbahnvermögen
-Der Präsident

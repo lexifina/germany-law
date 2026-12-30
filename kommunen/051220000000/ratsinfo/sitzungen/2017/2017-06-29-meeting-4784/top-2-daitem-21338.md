@@ -1,6 +1,0 @@
-# TOP 2: Protokoll über die 24. Sitzung des Finanzausschusses am 11.05.2017
-
-- Sitzung: Finanzausschuss (2017-06-29)
-- Körperschaft: Klingenstadt Solingen
-- Öffentlich: ja
-- OParl: https://sdnetrim.kdvz-frechen.de/rim4957/webservice/oparl/v1.1/body/1/agendaitem/21338

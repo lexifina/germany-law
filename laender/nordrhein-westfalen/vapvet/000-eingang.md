@@ -1,1 +1,0 @@
-Teil 1 Allgemeines

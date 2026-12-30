@@ -1,6 +1,0 @@
-# TOP 4.: Anfragen an den Magistrat
-
-- Sitzung: Haupt-, Finanz- und Bauausschuss (25. Sitzung) (2025-07-10)
-- Körperschaft: Stadt Schwarzenborn
-- Öffentlich: ja
-- OParl: https://rim.ekom21.de/schwarzenborn/webservice/oparl/v1.1/body/1/agendaitem/2143

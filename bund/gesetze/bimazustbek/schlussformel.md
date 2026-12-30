@@ -1,3 +1,0 @@
-# Schlussformel
-
-Bundesanstalt für Immobilienaufgaben

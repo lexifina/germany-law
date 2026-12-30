@@ -1,8 +1,0 @@
-# TOP 2: Starkregenereignisse im Jahr 2021 in Mönchengladbach
-
-- Sitzung: Bezirksvertretung Süd (2021-09-08)
-- Körperschaft: Stadt Mönchengladbach
-- Öffentlich: ja
-- OParl: http://ris-oparl.itk-rheinland.de/Oparl/bodies/0011/agendaitems/146046
-- Ergebnis: Kenntnisnahme
-- Beratung: http://ris-oparl.itk-rheinland.de/Oparl/bodies/0011/consultations/30770

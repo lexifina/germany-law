@@ -1,3 +1,0 @@
-# Art 56
-
-Bei der Berechnung der in diesem Gesetz vorgesehenen Fristen wird der Tag, an dem sie zu laufen beginnen, nicht mitgezählt.

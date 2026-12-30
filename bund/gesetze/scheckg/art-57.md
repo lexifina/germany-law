@@ -1,3 +1,0 @@
-# Art 57
-
-Weder gesetzliche noch richterliche Respekttage werden anerkannt.

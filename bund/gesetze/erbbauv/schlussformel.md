@@ -1,3 +1,0 @@
-# Schlußformel
-
-Die Reichsregierung

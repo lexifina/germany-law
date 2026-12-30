@@ -1,3 +1,0 @@
-# Anlagen
-Anlagen
-[nicht dargestellt]

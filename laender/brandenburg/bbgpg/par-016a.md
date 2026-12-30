@@ -1,3 +1,0 @@
-# § 16 a Datenverarbeitung zu journalistischen und literarischen Zwecken
-(1) Soweit Unternehmen der Presse und deren Hilfs- oder Beteiligungsunternehmen personenbezogene Daten zu journalistischen oder literarischen Zwecken verarbeiten, ist es den hiermit befassten Personen untersagt, diese personenbezogenen Daten zu anderen Zwecken zu verarbeiten (Datengeheimnis). Bei der Aufnahme ihrer Tätigkeit sind diese Personen auf das Datengeheimnis zu verpflichten. Das Datengeheimnis besteht auch bei Beendigung der Tätigkeit fort.
-(2) Im Übrigen findet § 29 des Brandenburgischen Datenschutzgesetzes Anwendung.

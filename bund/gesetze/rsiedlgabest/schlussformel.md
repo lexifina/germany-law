@@ -1,3 +1,0 @@
-# Schlußformel
-
-Der Reichsarbeitsminister

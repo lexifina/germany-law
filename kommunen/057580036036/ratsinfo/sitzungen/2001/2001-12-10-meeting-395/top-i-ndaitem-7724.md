@@ -1,6 +1,0 @@
-# TOP I.: A. Öffentliche Sitzung
-
-- Sitzung: AGIS (2001-12-10)
-- Körperschaft: Stadt Vlotho
-- Öffentlich: ja
-- OParl: https://vlotho.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/7724

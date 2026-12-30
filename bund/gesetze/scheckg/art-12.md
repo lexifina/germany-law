@@ -1,3 +1,0 @@
-# Art 12
-
-Der Aussteller haftet für die Zahlung des Schecks. Jeder Vermerk, durch den er diese Haftung ausschließt, gilt als nicht geschrieben.

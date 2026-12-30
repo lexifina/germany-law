@@ -1,3 +1,0 @@
-# Schlußformel
-
-Ministerium für Gesundheitswesen

@@ -1,1 +1,0 @@
-# Anlage (nicht mehr belegt)

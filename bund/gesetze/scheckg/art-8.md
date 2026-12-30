@@ -1,3 +1,0 @@
-# Art 8
-
-Der Scheck kann bei einem Dritten, am Wohnort des Bezogenen oder an einem anderen Orte, zahlbar gestellt werden, sofern der Dritte Bankier ist.

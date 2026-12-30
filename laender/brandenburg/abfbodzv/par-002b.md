@@ -1,2 +1,0 @@
-# § 2b Befugnisse der Sonderabfallgesellschaft Brandenburg/Berlin mbH
-Soweit mit dieser Verordnung der Sonderabfallgesellschaft Brandenburg/Berlin mbH Aufgaben nach den §§ 14 und 15 des Brandenburgischen Abfall- und Bodenschutzgesetzes übertragen werden, gelten die Überwachungs- und Anordnungsbefugnisse des Abfallrechts (§§ 47 und 62 des Kreislaufwirtschaftsgesetzes, §§ 23 und 24 des Brandenburgischen Abfall- und Bodenschutzgesetzes) sinngemäß.

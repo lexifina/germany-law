@@ -1,6 +1,0 @@
-# TOP 9.: Anfragen
-
-- Sitzung: Verwaltungsrat des Stadtservicebetriebs Brühl AöR (20. Sitzung) (2019-12-11)
-- Körperschaft: Stadt Brühl
-- Öffentlich: ja
-- OParl: https://ratsinfo.bruehl.de/webservice/oparl/v1.1/body/1/agendaitem/28669

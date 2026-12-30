@@ -1,3 +1,0 @@
-# Schlußformel
-
-Bundesministerium der Justiz

@@ -1,6 +1,0 @@
-# Art 12
-
-(1)
-Zur Wahrnehmung der zentralen Verwaltungsaufgaben der jüdischen Militärseelsorge wird in Berlin ein Militärrabbinat als Bundesamt eingerichtet, das dem Bundesministerium der Verteidigung unmittelbar nachgeordnet ist.
-(2)
-Die Militärrabbiner und Militärrabbinerinnen gehören dem Militärrabbinat an. Sie können ihre Dienste auch in Außenstellen des Militärrabbinats versehen.

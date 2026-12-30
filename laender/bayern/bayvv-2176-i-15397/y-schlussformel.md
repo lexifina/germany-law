@@ -1,3 +1,0 @@
-# Schlussformel
-Brigitta Brunner
-Ministerialdirektorin

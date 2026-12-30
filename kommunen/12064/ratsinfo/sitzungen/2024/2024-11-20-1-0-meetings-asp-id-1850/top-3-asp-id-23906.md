@@ -1,6 +1,0 @@
-# TOP 3: Kreistagsvorlagen
-
-- Sitzung: 3. Sitzung des Werksausschusses des Entsorgungsbetriebes (2024-11-20)
-- Körperschaft: Landkreis Märkisch-Oderland
-- Öffentlich: ja
-- OParl: https://ratsinfo-online.net/landkreis-mol-bi/oparl/1.0/agendaItems.asp?id=23906

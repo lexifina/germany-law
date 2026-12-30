@@ -1,3 +1,0 @@
-# Karten
-Übersichtskarte
-Karte

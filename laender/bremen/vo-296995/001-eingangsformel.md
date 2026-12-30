@@ -1,2 +1,0 @@
-# Eingangsformel
-Aufgrund der §§ 47 und 48 in Verbindung mit § 151 Abs. 3 des Bremischen Wassergesetzes in der Fassung der Bekanntmachung vom 24. Februar 2004 (Brem.GBl. S. 45 - 2180-a-1), zuletzt geändert durch Artikel 1 des Gesetzes vom 27. November 2007 (Brem.GBl. S. 489), und der §§ 19 und 41 des Wasserhaushaltsgesetzes in der Fassung vom 19. August 2002 (BGBl. I S. 3245), zuletzt geändert durch Artikel 2 des Gesetzes vom 10. Mai 2007 (BGBl. I S. 666), wird verordnet:

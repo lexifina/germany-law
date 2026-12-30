@@ -1,6 +1,0 @@
-# TOP 7.: Verschiedenes.
-
-- Sitzung: Gemeinderat (2007-07-24)
-- Körperschaft: Gemeinde Aldenhoven
-- Öffentlich: ja
-- OParl: https://ratsinfo.aldenhoven.de/webservice/oparl/v1.1/body/1/agendaitem/9652

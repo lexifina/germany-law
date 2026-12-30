@@ -1,6 +1,0 @@
-# TOP 4.: Termine 2018
-
-- Sitzung: Ortsbeirat Panrod (2. Sitzung) (2018-04-10)
-- Körperschaft: Gemeinde Aarbergen
-- Öffentlich: ja
-- OParl: https://rim.ekom21.de/aarbergen/webservice/oparl/v1.1/body/1/agendaitem/12077

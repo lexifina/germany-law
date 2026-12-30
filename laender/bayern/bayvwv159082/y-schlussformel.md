@@ -1,3 +1,0 @@
-# Schlussformel
-Kufner
-Ministerialdirigent

@@ -1,2 +1,0 @@
-# Anlage
-Kartenausschnitt städtebaulicher Entwicklungsbereich

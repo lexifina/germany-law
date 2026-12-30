@@ -1,8 +1,0 @@
-# TOP 2: Besetzung des Aufsichtsrates der Stadtmarketing Traunstein GmbH
-
-- Sitzung: Sitzung des Stadtrates (2022-11-24)
-- Körperschaft: Stadt Traunstein
-- Öffentlich: ja
-- OParl: https://oparl.digitalfabrix.de/bodies/Stadt-Traunstein/agendaitems/23642
-- Ergebnis: einstimmig beschlossen
-- Beratung: https://oparl.digitalfabrix.de/bodies/Stadt-Traunstein/consultations/5214

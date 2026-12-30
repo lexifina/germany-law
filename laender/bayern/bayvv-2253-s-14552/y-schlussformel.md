@@ -1,3 +1,0 @@
-# Schlussformel
-Karolina Gernbauer
-Staatsrätin

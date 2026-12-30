@@ -1,3 +1,0 @@
-# Art 95
-
-Das Recht des Ausstellungsortes bestimmt, ob der Inhaber eines gezogenen Wechsels die seiner Ausstellung zugrunde liegende Forderung erwirbt.

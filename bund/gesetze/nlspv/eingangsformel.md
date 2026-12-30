@@ -1,3 +1,0 @@
-# Eingangsformel
-
-Das Bundesministerium des Innern verordnet aufgrund des § 17 Absatz 3 des Luftsicherheitsgesetzes vom 11. Januar 2005 (BGBl. I S. 78), das zuletzt durch Artikel 12 Absatz 16 des Gesetzes vom 22. Oktober 2026 (BGBl. 2026 I Nr. 318) geändert worden ist, in Verbindung mit § 1 Absatz 2 des Zuständigkeitsanpassungsgesetzes vom 16. August 2002 (BGBl. I S. 3165), das durch Artikel 7 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, sowie dem Organisationserlass vom 8. Dezember 2021 (BGBl. I S. 5176) und dem Organisationserlass vom 6. Mai 2025 (BGBl. 2025 I Nr. 131) im Einvernehmen mit dem Bundesministerium für Verkehr:

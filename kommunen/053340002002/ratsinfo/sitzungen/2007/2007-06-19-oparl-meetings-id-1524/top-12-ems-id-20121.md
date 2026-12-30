@@ -1,6 +1,0 @@
-# TOP 12: Mitteilungen der Verwaltung
-
-- Sitzung: öffentliche Sitzung des Umweltausschusses (2007-06-19)
-- Körperschaft: Stadt Aachen
-- Öffentlich: ja
-- OParl: http://ratsinfo.aachen.de/public/oparl/agendaItems?id=20121

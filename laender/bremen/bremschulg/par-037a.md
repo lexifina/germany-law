@@ -1,2 +1,0 @@
-# § 37a Übergang von der Grundschule in weiterführende Bildungsgänge
-Am Ende des Bildungsganges der Grundschule wählen die Erziehungsberechtigten nach Beratung durch die Grundschule den weiteren Bildungsgang für ihr Kind. Nehmen die Erziehungsberechtigten nicht an der Beratung teil, können sie nur dann ein Gymnasium für ihr Kind wählen, wenn dessen Leistungen in Deutsch und Mathematik über dem Regelstandard liegen.

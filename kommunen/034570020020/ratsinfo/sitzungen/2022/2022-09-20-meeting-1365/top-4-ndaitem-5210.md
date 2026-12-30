@@ -1,6 +1,0 @@
-# TOP 4.: Informationen
-
-- Sitzung: Schulausschuss (2. Sitzung) (2022-09-20)
-- Körperschaft: Gemeinde Uplengen
-- Öffentlich: ja
-- OParl: https://uplengen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/5210

@@ -1,5 +1,0 @@
-# Art 22 Inkrafttreten
-
-(1)
-Dieses Gesetz tritt am 1. Januar 1993 in Kraft.
-(2)

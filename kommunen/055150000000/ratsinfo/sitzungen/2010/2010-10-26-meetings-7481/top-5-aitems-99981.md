@@ -1,6 +1,0 @@
-# TOP 5: Anfragen
-
-- Sitzung: Sitzung (2010-10-26)
-- Körperschaft: Stadt Münster
-- Öffentlich: ja
-- OParl: https://oparl.stadt-muenster.de/bodies/0001/agendaitems/99981

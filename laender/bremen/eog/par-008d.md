@@ -1,2 +1,0 @@
-# § 8d Anforderungen an Einleitungen aus Herkunftsbereichen der Abwasserverordnung
-Soweit in den Anhängen zu § 1 Absatz 1 der Abwasserverordnung für die dort bestimmten Herkunftsbereiche Anforderungen für den Ort des Anfalls des Abwassers oder vor seiner Vermischung einschließlich der sie betreffenden allgemeinen Anforderungen festgelegt werden, gelten diese als Mindestanforderungen für das Einleiten entsprechenden Abwassers in öffentliche Abwasseranlagen. § 9 des Bremischen Wassergesetzes gilt entsprechend.

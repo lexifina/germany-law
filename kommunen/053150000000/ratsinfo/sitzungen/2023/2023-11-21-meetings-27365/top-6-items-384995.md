@@ -1,6 +1,0 @@
-# TOP 6: Mitteilungen
-
-- Sitzung: 21. Sitzung des Gesundheitsausschusses (2023-11-21)
-- Körperschaft: Stadt Köln, kreisfreie Stadt
-- Öffentlich: ja
-- OParl: https://buergerinfo.stadt-koeln.de/oparl/bodies/stadtverwaltung_koeln/agendaitems/384995

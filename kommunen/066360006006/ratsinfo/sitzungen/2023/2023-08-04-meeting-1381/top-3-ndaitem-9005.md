@@ -1,6 +1,0 @@
-# TOP 3.: Sonstiges
-
-- Sitzung: Ortsbeirat Reichenbach (13. Sitzung) (2023-08-04)
-- Körperschaft: Stadt Hessisch Lichtenau
-- Öffentlich: ja
-- OParl: https://rim.ekom21.de/hessisch-lichtenau/webservice/oparl/v1.1/body/1/agendaitem/9005

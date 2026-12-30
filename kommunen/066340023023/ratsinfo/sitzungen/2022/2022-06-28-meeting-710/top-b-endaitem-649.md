@@ -1,6 +1,0 @@
-# TOP B): 
-
-- Sitzung: Haupt-, Finanz- und Bauausschuss (7. Sitzung) (2022-06-28)
-- Körperschaft: Stadt Schwarzenborn
-- Öffentlich: ja
-- OParl: https://rim.ekom21.de/schwarzenborn/webservice/oparl/v1.1/body/1/agendaitem/649

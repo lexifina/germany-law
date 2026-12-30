@@ -1,1 +1,0 @@
-Abschnitt I Allgemeine Vorschriften

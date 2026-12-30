@@ -1,6 +1,0 @@
-# TOP 5.: Beschlusskontrolle
-
-- Sitzung: Jugendhilfeausschuss (28. Sitzung) (2019-11-06)
-- Körperschaft: Stadt Wesseling
-- Öffentlich: ja
-- OParl: https://ratsinfo.wesseling.de/webservice/oparl/v1.1/body/1/agendaitem/70052

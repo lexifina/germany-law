@@ -1,3 +1,0 @@
-# (XXXX) Abbildung der Münze
-
-

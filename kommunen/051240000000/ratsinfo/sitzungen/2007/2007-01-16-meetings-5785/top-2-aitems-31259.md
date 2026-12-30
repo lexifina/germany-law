@@ -1,6 +1,0 @@
-# TOP 2: Bezirksvorsteher-Wahlen
-
-- Sitzung: öffentliche/nicht öffentliche Sitzung der Bezirksvertretung Langerfeld-Beyenburg (2007-01-16)
-- Körperschaft: Instance 0001
-- Öffentlich: ja
-- OParl: http://oparl.wuppertal.de/oparl/bodies/0001/agendaitems/31259

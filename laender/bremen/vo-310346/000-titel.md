@@ -1,1 +1,0 @@
-# Verordnung über das Finanz- und Rechnungswesen der Universität Bremen, der Hochschule Bremen, der Hochschule für Künste, der Hochschule Bremerhaven und der Staats- und Universitätsbibliothek vom 18. April 2016

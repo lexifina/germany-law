@@ -1,3 +1,0 @@
-# Art 4
-
-Der Scheck kann nicht angenommen werden. Ein auf den Scheck gesetzter Annahmevermerk gilt als nicht geschrieben.

@@ -1,3 +1,0 @@
-# Art 84
-
-Der Wechsel kann an den Protestbeamten bezahlt werden. Die Befugnis des Protestbeamten zur Annahme der Zahlung kann nicht ausgeschlossen werden.

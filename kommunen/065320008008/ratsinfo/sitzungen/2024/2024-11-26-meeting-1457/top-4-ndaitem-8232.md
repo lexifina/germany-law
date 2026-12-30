@@ -1,6 +1,0 @@
-# TOP 4.: Vorschläge zum Haushalt 2025
-
-- Sitzung: Ortsbeirat Katzenfurt (21. Sitzung/18.WP) (2024-11-26)
-- Körperschaft: Gemeinde Ehringshausen
-- Öffentlich: ja
-- OParl: https://rim.ekom21.de/ehringshausen/webservice/oparl/v1.1/body/1/agendaitem/8232

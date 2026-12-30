@@ -1,3 +1,0 @@
-# Art 7
-
-Ein in den Scheck aufgenommener Zinsvermerk gilt als nicht geschrieben.

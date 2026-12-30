@@ -1,3 +1,0 @@
-# Schlussformel
-
-Verwaltungs-Berufsgenossenschaft (VBG)

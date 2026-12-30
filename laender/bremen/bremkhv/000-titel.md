@@ -1,1 +1,0 @@
-# Verordnung zur Verwendung von Gebärdensprache und anderen Kommunikationshilfen im Verwaltungsverfahren nach dem Bremischen Behindertengleichstellungsgesetz (Bremische Kommunikationshilfenverordnung - BremKHV) vom 14. April 2020

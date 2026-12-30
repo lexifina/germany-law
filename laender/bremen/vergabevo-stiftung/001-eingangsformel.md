@@ -1,2 +1,0 @@
-# Eingangsformel
-Auf Grund des § 3 Absatz 3 und § 7 des Bremischen Hochschulzulassungsgesetzes vom 16. Mai 2000 (Brem.GBl. S. 145 - 221-h-2), das zuletzt durch Artikel 3 des Gesetzes vom 30. Juni 2010 (Brem.GBl. S. 375) geändert worden ist, in Verbindung mit Artikel 12 des Staatsvertrages über die Errichtung einer gemeinsamen Einrichtung für Hochschulzulassung vom 5. Juni 2008 (Brem.GBl. 2009 S. 15) wird verordnet:

@@ -1,6 +1,0 @@
-# TOP 14.: Anfragen
-
-- Sitzung: Stadtverordnetenversammlung der Stadt Homberg (Ohm) (2. Sitzung) (2026-06-02)
-- Körperschaft: Stadt Homberg (Ohm)
-- Öffentlich: ja
-- OParl: https://rim.ekom21.de/homberg-ohm/webservice/oparl/v1.1/body/1/agendaitem/9993

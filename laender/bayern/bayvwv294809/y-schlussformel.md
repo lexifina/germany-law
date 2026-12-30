@@ -1,3 +1,0 @@
-# Schlussformel
-Ruth Nowak
-Ministerialdirektorin

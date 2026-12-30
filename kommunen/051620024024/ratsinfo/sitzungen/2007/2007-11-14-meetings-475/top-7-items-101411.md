@@ -1,6 +1,0 @@
-# TOP 7: Planung eines Steinkohlekraftwerkes in Düsseldorf (RAT261007-05772.doc)
-
-- Sitzung: Ausschuss für Umwelt und Grünflächen (2007-11-14)
-- Körperschaft: Stadt Neuss
-- Öffentlich: ja
-- OParl: http://ris-oparl.itk-rheinland.de/Oparl/bodies/0009/agendaitems/101411

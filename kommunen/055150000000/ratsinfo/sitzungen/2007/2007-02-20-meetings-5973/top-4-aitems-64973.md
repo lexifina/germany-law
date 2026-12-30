@@ -1,6 +1,0 @@
-# TOP 4: Haushaltssteuerung und Finanzcontrolling
-
-- Sitzung: 17. Sitzung (2007-02-20)
-- Körperschaft: Stadt Münster
-- Öffentlich: ja
-- OParl: https://oparl.stadt-muenster.de/bodies/0001/agendaitems/64973

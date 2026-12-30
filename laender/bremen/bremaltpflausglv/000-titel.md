@@ -1,1 +1,0 @@
-# Verordnung über die Erhebung von Ausgleichsbeträgen zur Finanzierung der Ausbildungsvergütungen in der Altenpflegeausbildung (Bremische Altenpflegeausgleichsverordnung - BremAltPflAusglV) vom 28. Juni 2016

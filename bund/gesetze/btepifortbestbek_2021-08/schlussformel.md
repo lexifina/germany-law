@@ -1,3 +1,0 @@
-# Schlussformel
-
-Bundesministerium für Gesundheit

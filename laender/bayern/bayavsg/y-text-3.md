@@ -1,1 +1,0 @@
-erlässt die Bayerische Staatsregierung,

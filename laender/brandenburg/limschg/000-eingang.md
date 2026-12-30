@@ -1,1 +1,0 @@
-# Landesimmissionsschutzgesetz (LImschG)

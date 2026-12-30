@@ -1,3 +1,0 @@
-# Art 94
-
-Die Fristen für die Ausübung der Rückgriffsrechte werden für alle Wechselverpflichteten durch das Recht des Ortes bestimmt, an dem der Wechsel ausgestellt worden ist.

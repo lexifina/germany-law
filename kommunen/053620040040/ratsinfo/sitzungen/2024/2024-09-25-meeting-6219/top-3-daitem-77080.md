@@ -1,6 +1,0 @@
-# TOP 3.: Presseveröffentlichungen
-
-- Sitzung: Jugendhilfeausschuss (18. Sitzung) (2024-09-25)
-- Körperschaft: Stadt Wesseling
-- Öffentlich: ja
-- OParl: https://ratsinfo.wesseling.de/webservice/oparl/v1.1/body/1/agendaitem/77080

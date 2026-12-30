@@ -1,1 +1,0 @@
-# Gesetz zum Landesbetrieb Straßenwesen

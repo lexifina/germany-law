@@ -1,3 +1,0 @@
-– Frauenhäusern,
-– Fachberatungsstellen (Notrufe),
-– Interventionsstellen.

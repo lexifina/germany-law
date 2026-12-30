@@ -1,2 +1,0 @@
-# Eingangsformel
-Auf Grund des § 16 des Bremischen Ausführungsgesetzes zum Kreislaufwirtschafts- und Abfallgesetz in der Fassung der Bekanntmachung vom 23. November 1998 (Brem.GBl. S. 289 - 2129-e-1), das zuletzt durch Artikel 3 des Gesetzes vom 27. August 2002 (Brem.GBl. S. 385) geändert worden ist, und des § 36 Abs. 2 Satz 1 des Gesetzes über Ordnungswidrigkeiten in der Fassung der Bekanntmachung vom 19. Februar 1987 (BGBl. I S. 602) das zuletzt durch Artikel 4 des Gesetzes vom 5. Mai 2004 (BGBl. I S. 718) geändert worden ist, verordnet der Senat:

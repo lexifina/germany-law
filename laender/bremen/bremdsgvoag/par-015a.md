@@ -1,3 +1,0 @@
-# § 15a Zuverlässigkeitsprüfungen bei Veranstaltungen von öffentlichen Stellen
-(1–5) (aufgehoben)
-(6) Wird die Zustimmung gegenüber der Veranstalterin widerrufen, sind die im Rahmen der Zuverlässigkeitsüberprüfung erhobenen und aus dem Abgleich gewonnenen Daten und Erkenntnisse unverzüglich zu löschen. Nach Abschluss der jeweiligen Zuverlässigkeitsüberprüfung haben die Veranstalterin und der Polizeivollzugsdienst alle zum Zwecke der Zuverlässigkeitsüberprüfung verarbeiteten Daten zu Dokumentationszwecken bis zum Ende des Jahres, das dem Jahr der Entscheidung folgt, zu speichern. Eine längere Speicherung ist zulässig, soweit und solange sie auf Grund eines bereits anhängigen oder zu erwartenden Rechtsstreits erforderlich ist.

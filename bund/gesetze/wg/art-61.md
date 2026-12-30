@@ -1,3 +1,0 @@
-# Art 61
-
-Weist der Inhaber die Ehrenzahlung zurück, so verliert er den Rückgriff gegen diejenigen, die frei geworden wären.

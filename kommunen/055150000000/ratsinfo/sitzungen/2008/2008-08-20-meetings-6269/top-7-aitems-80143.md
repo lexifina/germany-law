@@ -1,6 +1,0 @@
-# TOP 7: Verkehr
-
-- Sitzung: 34. Sitzung (2008-08-20)
-- Körperschaft: Stadt Münster
-- Öffentlich: ja
-- OParl: https://oparl.stadt-muenster.de/bodies/0001/agendaitems/80143

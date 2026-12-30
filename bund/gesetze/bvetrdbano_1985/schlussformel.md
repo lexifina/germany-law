@@ -1,3 +1,0 @@
-# Schlußformel
-
-Deutsche Bundesbahn

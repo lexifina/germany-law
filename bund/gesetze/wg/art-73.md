@@ -1,3 +1,0 @@
-# Art 73
-
-Bei der Berechnung der gesetzlichen oder im Wechsel bestimmten Fristen wird der Tag, von dem sie zu laufen beginnen, nicht mitgezählt.

@@ -1,6 +1,0 @@
-# TOP 2.: Bericht der Verwaltung über die Durchführung der Beschlüsse der Sitzung vom 17.02.2005 -öffentlicher Teil-
-
-- Sitzung: Bauverwaltungsausschuss (2005-05-24)
-- Körperschaft: Gemeinde Aldenhoven
-- Öffentlich: ja
-- OParl: https://ratsinfo.aldenhoven.de/webservice/oparl/v1.1/body/1/agendaitem/7651

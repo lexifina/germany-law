@@ -1,3 +1,0 @@
-# Schlussformel
-Martin Wunsch
-Ministerialdirektor

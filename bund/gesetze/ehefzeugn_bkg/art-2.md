@@ -1,6 +1,0 @@
-# Art 2
-
-(1)
-Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates durch Rechtsverordnung Vorschriften über die in die Formblätter aufzunehmenden Angaben zu erlassen.
-(2)
-Die zur Durchführung dieses Gesetzes erforderlichen allgemeinen Verwaltungsvorschriften erläßt das Bundesministerium des Innern, für Bau und Heimat im Benehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz und mit Zustimmung des Bundesrates.

@@ -1,6 +1,0 @@
-# TOP 6: Fristgerecht eingegangene Anträge
-
-- Sitzung: 7. Sitzung (2026-09-03)
-- Körperschaft: Stadt Münster
-- Öffentlich: ja
-- OParl: https://oparl.stadt-muenster.de/bodies/0001/agendaitems/286226

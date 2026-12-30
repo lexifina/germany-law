@@ -132,7 +132,7 @@ The work was not reviewed line by line by a lawyer. Only the Bundesgesetzblatt i
 ## Parts added on 17 November 2026
 
 Each part is written by a bulk runner (one commit per official record, dated by its day, the record named as author)
-and replayed onto main. Rates are the ones used; robots.txt is treated as advisory (Alan, 2026-11-08) and noted here.
+and replayed onto main. Rates are the ones used; robots.txt is treated as advisory (maintainers' decision, 2026-11-08) and noted here.
 
 | Part | Source | Access, rate | robots.txt / reservation |
 | --- | --- | --- | --- |
@@ -146,7 +146,7 @@ and replayed onto main. Rates are the ones used; robots.txt is treated as adviso
 | `kommunen/` | Destatis GV-ISys, Gemeindeverzeichnis, Gebietsstand 30.09.2026 | one file | reproduction permitted with source credit |
 
 **Reservations of text and data mining.** rechtsprechung-im-internet.de, the juris-run Landesrecht portals, NI-VORIS and
-gesetzesportal.de send `tdm-reservation: 1` (NI-VORIS also a `tdm-policy`). Alan decided on 17 November 2026: statutes and
+gesetzesportal.de send `tdm-reservation: 1` (NI-VORIS also a `tdm-policy`). The maintainers decided on 17 November 2026: statutes and
 court decisions are official works without copyright (§ 5 UrhG), so a § 44b(3) UrhG reservation does not cover their
 texts; they are taken, official text only (no editorial headnotes, summaries or annotations), at the pace above, and any
 block page, 401/403/429 stops that host.
@@ -157,7 +157,7 @@ Same method as the parts of 17 November: one bulk runner per source, one commit 
 (issue day, sitting day or in-force day; before 1970 the commit date is 1970-01-01 plus seconds and the real day opens the
 subject line), the record or the issuing body named as author, replayed onto main. Every runner of these parts shares one
 per-host budget: at least 10 s between two requests to the same host from any runner, at most 3,000 requests a host a
-day; six connection failures in a row, any check page, 401, 403 or 429 stop that host for good (only Alan lifts a stop).
+day; six connection failures in a row, any check page, 401, 403 or 429 stop that host for good (only the maintainers lift a stop).
 Documents that name private persons (awards, appointments, lists of names, public service of notices, lost savings books
 and the like) are recorded with their metadata and source link only. Text is the PDF's text layer (pdftotext) unless a
 file says OCR (Tesseract, not proofread).
@@ -174,7 +174,7 @@ file says OCR (Tesseract, not proofread).
 | `laender/nordrhein-westfalen/amtsblaetter/bezreg-<bezirk>/` | Amtsblätter of the Bezirksregierungen Arnsberg (2010–), Detmold and Köln, from the authorities' own sites | one file and commit per numbered notice (`<year>/<nr>/<lfd. Nr.>.md`, head and contents in `index.md`); notices naming private persons metadata only; garbled text layers OCR'd, labelled |
 | `rechtsprechung/bayern/` | BAYERN.RECHT (www.gesetze-bayern.de), the Free State's own portal: the decision XML | one commit per decision |
 | `kommunen/<ARS>/vorlagen/` | The councils' OParl APIs (open standard; endpoint list in `data/oparl/endpoints.yml`): papers that are Satzungen or Verordnungen | hosts behind an interactive check are skipped |
-| `kommunen/<ARS>/ortsrecht/` | The cities' own Ortsrecht collections: München (every published version), Köln, Dresden, Nürnberg, Münster, Heidelberg, Stuttgart | one file per Satzung, its versions as commits dated by the latest date in the document's head; the collections are not the binding promulgation (said in each file). www.stuttgart.de's robots.txt disallows ClaudeBot; Alan decided on 18 November 2026 to take its Stadtrecht anyway ("stuttgart take"; robots.txt advisory, rule of 8 November 2026), at the pace above |
+| `kommunen/<ARS>/ortsrecht/` | The cities' own Ortsrecht collections: München (every published version), Köln, Dresden, Nürnberg, Münster, Heidelberg, Stuttgart | one file per Satzung, its versions as commits dated by the latest date in the document's head; the collections are not the binding promulgation (said in each file). www.stuttgart.de's robots.txt disallows ClaudeBot; the maintainers decided on 18 November 2026 to take its Stadtrecht anyway ("stuttgart take"; robots.txt advisory, rule of 8 November 2026), at the pace above |
 | `kommunen/<ARS>/amtsblatt/` | Amtsblatt der Stadt Köln; Amtsblatt für die Region Hannover und die Landeshauptstadt Hannover | as the Regierungsbezirk Amtsblätter |
 | `historisch/verfassungen/` | Verfassung des Norddeutschen Bundes 1867, Reichsverfassung 1871, Weimarer Reichsverfassung 1919 from de.wikisource ("fertig" transcriptions, each page tied to its gazette scan); the Paulskirchenverfassung (below) | |
 
@@ -182,7 +182,7 @@ file says OCR (Tesseract, not proofread).
 Verfassung des deutschen Reiches of 28 March 1849, as issued in the Reichs-Gesetz-Blatt 1849, 16. Stück, pp. 101–147.
 Source: the scan of the Bayerische Staatsbibliothek (https://www.digitale-sammlungen.de/view/bsb10518698,
 urn:nbn:de:bvb:12-bsb10518698-5), read through its IIIF image API, one request every ≥ 10 s. The library labels the
-scan NoC-NC 1.0 (no copyright, non-commercial use of the digitisation); Alan decided on 18 November 2026 that such
+scan NoC-NC 1.0 (no copyright, non-commercial use of the digitisation); the maintainers decided on 18 November 2026 that such
 official scans may be used, non-commercially, with this note. The law's text is an official work (§ 5 UrhG). Text:
 Tesseract OCR with the Fraktur model `deu_latf`, one file per printed page with its scan image named (the volume's images
 are not bound in page order). A labelled correction (18 November 2026) transcribes § 87 with its two tables and § 88
@@ -208,7 +208,7 @@ Bürgerschaft's ParlDok, sitzung-online.de council systems.
 | `bundestag/abstimmungen/` | www.bundestag.de list of namentliche Abstimmungen: the published XLSX per vote, one row per member | one commit per vote with totals per group and every member's vote |
 | `kommunen/<ARS>/govdata/`, `laender/govdata/` | GovData CKAN API: catalogue records of Bebauungspläne, Satzungen, Flächennutzungspläne, Verordnungen, Beschlüsse, Veränderungssperren, Erhaltungssatzungen | one commit per dataset (metadata and the publisher's links) |
 
-**robots.txt.** Alan's standing rule (8 November 2026, restated 18 November): robots.txt is advisory, including rules
+**robots.txt.** The standing rule (8 November 2026, restated 18 November): robots.txt is advisory, including rules
 that name AI agents. Overrides recorded in `host_tiers.json` this day: www.stuttgart.de and www.bonn.de (Stadtrecht;
 robots.txt disallows Anthropic's crawler by name), 13 council OParl hosts with `Disallow: /` (ratsinfo.aldenhoven.de,
 ratsinfo.bad-muenstereifel.de, ratsinfo.bruehl.de, ratsinfo.rheda-wiedenbrueck.de, ratsinfo.stadt-kerpen.de,
@@ -235,19 +235,19 @@ Same method and rules as the parts of 18 November.
 **DIP pace (decision of 19 November 2026).** The Drucksachen parts (`bundestag/drucksachen/`, `bundesrat/drucksachen/`)
 read DIP at no more than one request every 3 s, on a budget of their own (at most 28,000 requests a day), as the
 activity and person parts already do at 1 s: DIP is a documented machine API, used with the public key and the same
-client name as before. The first 429, a run of server errors or an error page stops all reading from DIP until Alan
-lifts the stop.
+client name as before. The first 429, a run of server errors or an error page stops all reading from DIP until the maintainers
+lift the stop.
 
 **Folders.** From 19 November 2026 new Bundestag Drucksachen go into folders of 500 numbers
 (`bundestag/drucksachen/wpNN/<nr // 500 × 500>/<wp>_<nr>.md`); files already published in the flat `wpNN/` folders stay
 where they are.
 
-**Pace from 19 November 2026 (Alan's decision, 10:20Z: "abide by each site's requirements if explicit; if not, raise
+**Pace from 19 November 2026 (maintainers' decision, 10:20Z: "abide by each site's requirements if explicit; if not, raise
 it substantially").** A host that states a limit (robots.txt Crawl-delay or Request-rate, its API documentation or
 terms, a published rate limit) is read at exactly that limit. Every other host is read at no more than one request
 every 10 s from all runners together, now without the daily cap of 3,000 (so up to about 8,600 requests a day);
 council OParl APIs and DIP keep the paces stated above. Unchanged: the first 401, 403 or 429, any check page, or six
-connection failures in a row stop a host for good (only Alan lifts a stop), and juris-run hosts stay stopped. The
+connection failures in a row stop a host for good (only the maintainers lift a stop), and juris-run hosts stay stopped. The
 limits stated by hosts, as read on 19 November 2026:
 
 | Host | Interval | Stated in |
@@ -287,14 +287,14 @@ official source (the council's own system is the city's RIS) and should not have
 | `rechtsprechung/bremen/<gericht>/` | Staatsgerichtshof der Freien Hansestadt Bremen, its own site | one commit per decision. The OVG, VG, OLG and LAG Bremen sites were stopped after their first answers (redirects our client did not then follow) and are not used |
 | `rechtsprechung/<land>/<verfassungsgericht>/` | The Land constitutional courts' own sites: Baden-Württemberg, Bayern, Bremen, Hessen, Rheinland-Pfalz, Sachsen-Anhalt, Thüringen | decision PDFs (text layer); Leitsatz-only files and press releases left out |
 | `rechtsprechung/bag/`, `rechtsprechung/bfh/` (gap-fill) | www.bundesarbeitsgericht.de (decision sitemaps; robots.txt names no rate for us: 10 s) and www.bundesfinanzhof.de ("Entscheidungen online"; robots.txt Crawl-delay 60: 60 s) | only decisions not yet in this repository (checked by ECLI and by Aktenzeichen with date) |
-| `laender/bremen/gbl/`, `laender/bremen/amtsblatt/` | Gesetzblatt der Freien Hansestadt Bremen and Amtsblatt der Freien Hansestadt Bremen, 2013– (www.gesetzblatt.bremen.de, www.amtsblatt.bremen.de, Senatskanzlei) | one file per issue (Gesetzblatt) or notice (Amtsblatt); notices naming private persons: metadata only. The sites' notice reserving their texts does not cover the gazettes: official works under § 5 UrhG (Alan, 17 November 2026) |
+| `laender/bremen/gbl/`, `laender/bremen/amtsblatt/` | Gesetzblatt der Freien Hansestadt Bremen and Amtsblatt der Freien Hansestadt Bremen, 2013– (www.gesetzblatt.bremen.de, www.amtsblatt.bremen.de, Senatskanzlei) | one file per issue (Gesetzblatt) or notice (Amtsblatt); notices naming private persons: metadata only. The sites' notice reserving their texts does not cover the gazettes: official works under § 5 UrhG (maintainers' decision, 17 November 2026) |
 | `laender/brandenburg/gvbl-teil-2/`, `amtsblatt/`, `amtsblatt-mbjs/`, `jmbl/` | BRAVORS (bravors.brandenburg.de, Landesregierung Brandenburg), 1997–: GVBl. Teil II, Amtsblatt für Brandenburg, Amtsblatt des MBJS, Justizministerialblatt | robots.txt Crawl-delay 20 honoured; issues naming private persons keep only their contents list or metadata |
 | `laender/hamburg/gvbl/` | Hamburgisches Gesetz- und Verordnungsblatt 2014–, the issue PDFs as published free of charge by the gazette's printer (www.luewu.de) | one file and commit per issue; official text only |
 | `bund/verwaltung/bmf-schreiben/` | BMF-Schreiben from the Bundesministerium der Finanzen's own list (www.bundesfinanzministerium.de) | the PDF's text layer; robots.txt Crawl-delay 180 honoured |
 
 **Federal court sites not used (19 November 2026).** www.bsg.bund.de and www.bundesverfassungsgericht.de state
 "Crawl-delay: 30" and disallow /SiteGlobals/ (their decision searches); www.bverwg.de disallows Anthropic's crawler by
-name (another group allows all agents with a crawl delay). Under Alan's rule of 8 November 2026 a Disallow is advisory,
+name (another group allows all agents with a crawl delay). Under the rule of 8 November 2026 a Disallow is advisory,
 so they were read at 30 s; the BSG search answered 403, the BVerwG decision list answered with a check page, and the
 BVerfG gateway answered with error pages after six list pages, so all three hosts are stopped and nothing was taken
 from them. The Bundessozialgericht's decisions from 2010 come from NeuRIS, the Rechtsinformationsportal des Bundes
@@ -315,7 +315,7 @@ Somacos Session hosting of digitalfabriX for the Landkreise Aschaffenburg and Er
 Petershausen and Traunstein, OWL-IT (the municipal IT provider of Ostwestfalen-Lippe, 28 councils), and five Berlin
 district assemblies (www.sitzungsdienst-tempelhof-schoeneberg.de, www.sitzungsdienst-charlottenburg-wilmersdorf.de,
 www.sitzungsdienst-friedrichshain-kreuzberg.de, www.sitzungsdienst-neukoelln.de, www.sitzungsdienst-mitte.de). The
-Berlin hosts' robots.txt says `Disallow: /`; under Alan's rule of 8 November 2026 it is advisory, and the overrides are
+Berlin hosts' robots.txt says `Disallow: /`; under the rule of 8 November 2026 it is advisory, and the overrides are
 recorded in `host_tiers.json` as for the other Berlin districts. Pace as for the other OParl interfaces.
 
 **More parts of 19 November 2026.**
@@ -324,9 +324,9 @@ recorded in `host_tiers.json` as for the other Berlin districts. Pace as for the
 | --- | --- | --- |
 | `kommunen/<ARS>/ortsrecht/`, `kommunen/<ARS>/kreisrecht/` | The Ortsrecht collections on the cities' own sites, now also Aachen, Augsburg, Bielefeld, Bochum, Braunschweig, Cottbus, Duisburg, Düsseldorf, Esslingen, Gelsenkirchen, Gütersloh, Halle, Hannover, Heilbronn, Karlsruhe, Kiel, Konstanz, Krefeld, Leverkusen, Mannheim, Marl, Minden, Moers, Neuss, Oberhausen, Oldenburg, Passau, Potsdam, Rostock, Schwerin, Siegen, Trier, Velbert, Villingen-Schwenningen, Wolfsburg, Zwickau and the Kreis Borken | as the collections of 18 November |
 | `kommunen/<ARS>/amtsblatt/` | Amtsblätter of Leipzig, Gütersloh, Salzgitter, Gelsenkirchen, Velbert, Wolfsburg, Regensburg, Kaiserslautern, Kreis Paderborn and Kreis Gütersloh | as the Amtsblätter of 18 November |
-| `kommunen/muenchen/ris/` | RISi, the council information system of the Landeshauptstadt München (risi.muenchen.de): Sitzungsvorlagen, Stadtrats- and Bezirksausschuss-Anträge and -Anfragen, Sitzungen with their public agenda items | one commit per record, dated by its day, in day folders; document PDFs linked. robots.txt names no rate; it disallows two AI crawlers by name, among them Anthropic's (advisory under Alan's rule of 8 November 2026), so 10 s per request. Records of citizens (Bürgerversammlung requests, Einwohner matters), personnel, building and tree cases, and non-public items: metadata only under a neutral heading |
+| `kommunen/muenchen/ris/` | RISi, the council information system of the Landeshauptstadt München (risi.muenchen.de): Sitzungsvorlagen, Stadtrats- and Bezirksausschuss-Anträge and -Anfragen, Sitzungen with their public agenda items | one commit per record, dated by its day, in day folders; document PDFs linked. robots.txt names no rate; it disallows two AI crawlers by name, among them Anthropic's (advisory under the rule of 8 November 2026), so 10 s per request. Records of citizens (Bürgerversammlung requests, Einwohner matters), personnel, building and tree cases, and non-public items: metadata only under a neutral heading |
 
-**Private persons in official texts (Alan, 19 November 2026: remove names only where we have to).** In gazettes and
+**Private persons in official texts (maintainers' decision, 19 November 2026: remove names only where we have to).** In gazettes and
 local law the official text is kept, and only a private person's name or home address is replaced inline by
 "[Name ausgelassen]" or "[Anschrift ausgelassen]" (the file says so). Only documents that are essentially about a
 private person (citizens' requests, personnel, building or tree cases, awards to private persons) are kept as metadata.
