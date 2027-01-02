@@ -26,7 +26,7 @@
 
 ### Unterabschnitt 2 Ermittlung, Festsetzung, Auszahlung, Rückforderung und Rückzahlung der Zulagen
 
-- [§ 14 Nachweis der Rentenversicherungspflicht und der Höhe der maßgebenden Einnahmen](0014.md)
+- [§ 14 Nachweis der Rentenversicherungspflicht](0014.md)
 - [§ 15 Auszahlung der Zulage](0015.md)
 - [§ 16 Kleinbetragsgrenze für Rückforderungen gegenüber dem Zulageberechtigten](0016.md)
 - [§ 17 Vollstreckung von Bescheiden über Forderungen der zentralen Stelle](0017.md)

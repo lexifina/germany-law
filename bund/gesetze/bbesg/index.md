@@ -100,7 +100,7 @@
 - [§ 53 Auslandszuschlag](0053.md)
 - [§ 54 Mietzuschuss](0054.md)
 - [§ 55 Kaufkraftausgleich](0055.md)
-- [§ 56 Auslandsverwendungszuschlag](0056.md)
+- [§ 56 Auslandsverwendungszuschlag; besondere Auslandsverwendung; Verordnungsermächtigung](0056.md)
 - [§ 57 Auslandsverpflichtungsprämie](0057.md)
 - [§ 58 Zulage für Kanzler an großen Botschaften](0058.md)
 

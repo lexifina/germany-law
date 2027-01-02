@@ -143,7 +143,8 @@ bzgl. der einzelnen Änderungen vgl. Fußnote)
 | 22 | 42 053 |  |
 | 23 | 44 732 |  |
 | 24 | 47 085 |  |
-| 25 |  | 50 493*) |
+| 25 | 49 147 |  |
 | 26 |  | 51 944*) |
+| 27 |  | 53 452*) |
 -----
 *) vorläufiges Durchschnittsentgelt i. S. des § 69 Abs. 2 Satz 1 Nr. 2.

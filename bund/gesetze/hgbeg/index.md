@@ -282,3 +282,7 @@ Transparenzrichtlinie-Umsetzungsgesetz
 ## Sechsundfünfzigster Abschnitt Übergangsvorschrift zum Vierten Bürokratieentlastungsgesetz
 
 - [Art 95](art-95.md)
+
+## Siebenundfünfzigster Abschnitt Übergangsvorschrift zum Gesetz zur Fortentwicklung von Kassenaufzeichnungen, zur Bekämpfung von Steuerhinterziehung, zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen sowie zur Änderung weiterer Gesetze
+
+- [Art 96](art-96.md)

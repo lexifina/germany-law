@@ -93,7 +93,7 @@ Auslandsbesoldung
 | § 53 | Auslandszuschlag |
 | § 54 | Mietzuschuss |
 | § 55 | Kaufkraftausgleich |
-| § 56 | Auslandsverwendungszuschlag |
+| § 56 | Auslandsverwendungszuschlag; besondere Auslandsverwendung; Verordnungsermächtigung |
 | § 57 | Auslandsverpflichtungsprämie |
 | § 58 | Zulage für Kanzler an großen Botschaften |
 Abschnitt 6

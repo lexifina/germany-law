@@ -91,3 +91,4 @@
 ## - Schlussbestimmungen
 
 - [§ 21 Übergangsregelung](0021.md)
+- [§ 22 Zeitlich begrenzte Fassungen einzelner Verordnungsvorschriften](0022.md)

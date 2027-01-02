@@ -6,7 +6,7 @@
 - [§ 1 Gegenstand der Verordnung](0001.md)
 - [§ 2 Begriffsbestimmungen](0002.md)
 
-## Teil 2 Maßnahmen nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, § 3 des Artikel 10-Gesetzes, § 72 Absatz 1, 2 und 4 des Zollfahndungsdienstgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 40 Absatz 1 des Bundespolizeigesetzes oder nach Landesrecht
+## Teil 2 Maßnahmen nach § 100a Absatz 1 Satz 1 der Strafprozessordnung, § 22 des Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 77 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, § 35 des BND-Gesetzes, § 72 Absatz 1, 2 und 4 des Zollkriminalitätsbekämpfungsgesetzes, § 51 Absatz 1 des Bundeskriminalamtgesetzes, § 40 Absatz 1 des Bundespolizeigesetzes oder nach Landesrecht
 
 
 ### Abschnitt 1 Kreis der Verpflichteten, Grundsätze
@@ -50,7 +50,7 @@
 - [§ 24 Anforderungen an Aufzeichnungsanschlüsse](0024.md)
 - [§ 25 (weggefallen)](0025.md)
 
-## Teil 3 Maßnahmen nach den §§ 5 und 8 des Artikel 10-Gesetzes und den §§ 19, 24 und 26 des BND-Gesetzes
+## Teil 3 Maßnahmen nach § 32 des BND-Gesetzes
 
 - [§ 26 Kreis der Verpflichteten](0026.md)
 - [§ 27 Grundsätze, technische und organisatorische Umsetzung von Anordnungen, Verschwiegenheit](0027.md)

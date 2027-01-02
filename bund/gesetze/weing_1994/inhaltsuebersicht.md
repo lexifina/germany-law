@@ -11,7 +11,7 @@
 | 2.AbschnittGenehmigungssystem für Rebpflanzungen, Anbauregelungen |
 | § 4 | Rebanlagen |
 | § 5 | Anerkennung der für Qualitätswein, Prädikatswein, Qualitätslikörwein b.A., Qualitätsperlwein b.A. und Sekt b.A. geeigneten Rebflächen |
-| § 6 | Wiederbepflanzungen |
+| § 6 | Wiederbepflanzungen; Verordnungsermächtigung |
 | § 6a | Umwandlung bestehender Pflanzrechte |
 | § 7 | Festsetzung eines Prozentsatzes für Neuanpflanzungen |
 | § 7a | Genehmigungsfähigkeit |

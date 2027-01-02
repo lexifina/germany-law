@@ -1,4 +1,4 @@
-# Gesetz gegen den Handel mit illegal eingeschlagenem Holz
+# Gesetz zur Durchführung der Verordnung (EG) Nr. 2173/2005 zur Einrichtung eines FLEGT-Genehmigungssystems für Holzeinfuhren in die Europäische Gemeinschaft
 
 - [Eingangsformel](eingangsformel.md)
 - [§ 1 Anwendungsbereich und Aufgabenübertragung](0001.md)
@@ -10,4 +10,5 @@
 - [§ 7 Bußgeldvorschriften](0007.md)
 - [§ 8 Strafvorschriften](0008.md)
 - [§ 9 Einziehung](0009.md)
+- [§ 9a Weitere Anwendung von Vorschriften](0009a.md)
 - [§ 10 Inkrafttreten](0010.md)

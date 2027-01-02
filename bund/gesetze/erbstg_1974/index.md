@@ -49,6 +49,7 @@
 - [§ 28 Stundung](0028.md)
 - [§ 28a Verschonungsbedarfsprüfung](0028a.md)
 - [§ 29 Erlöschen der Steuer in besonderen Fällen](0029.md)
+- [§ 30 Anzeige des Erwerbs](0030.md)
 - [§ 31 Steuererklärung](0031.md)
 - [§ 32 Bekanntgabe des Steuerbescheides an Vertreter](0032.md)
 - [§ 33 Anzeigepflicht der Vermögensverwahrer,

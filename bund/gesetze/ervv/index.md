@@ -38,3 +38,9 @@
 
 - [§ 16 Übermittlung der Anträge an das Gericht](0016.md)
 - [§ 17 Übermittlung der Genehmigungsbeschlüsse und Rechtskraftzeugnisse an den Notar](0017.md)
+
+## Kapitel 7 Elektronischer Notar-Verwaltungs-Austausch
+
+- [§ 18 Allgemeine Vorschriften](0018.md)
+- [§ 19 Übermittlung an die Behörde](0019.md)
+- [§ 20 Übermittlung an den Notar](0020.md)

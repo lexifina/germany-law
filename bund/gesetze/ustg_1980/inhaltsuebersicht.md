@@ -14,7 +14,7 @@
 |  | § 3c | Ort der Lieferung beim Fernverkauf |
 |  | § 3d | Ort des innergemeinschaftlichen Erwerbs |
 |  | § 3e | Ort der Lieferungen und Restaurationsleistungen während einer Beförderung an Bord eines Schiffs, in einem Luftfahrzeug oder in einer Eisenbahn |
-|  | § 3f | (weggefallen) |
+|  | § 3f | Ausnahmeregelung für den Ort bei Telekommunikations-, Rundfunk-, Fernsehdienstleistungen und elektronisch erbrachten sonstigen Leistungen sowie innergemeinschaftlichen Fernverkäufen |
 |  | § 3g | Ort der Lieferung von Gas, Elektrizität, Wärme oder Kälte |
 | II. | Steuerbefreiungen und Steuervergütungen |
 |  | § 4 | Steuerbefreiungen bei Lieferungen und sonstigen Leistungen |

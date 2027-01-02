@@ -155,6 +155,10 @@ Safe Harbour für vereinfachte Berechnungen
 Unterabschnitt 3
 Safe-Harbour-Regelung bei anerkannter nationaler Ergänzungssteuer
 | § 81 | Safe-Harbour bei anerkannter nationaler Ergänzungssteuer |
+Unterabschnitt 4
+Besondere Safe-Harbour-Regelungen
+| § 81a | Side-by-Side-Safe-Harbour |
+| § 81b | UPE-Safe-Harbour |
 Teil 9
 Übergangsregelungen
 Abschnitt 1

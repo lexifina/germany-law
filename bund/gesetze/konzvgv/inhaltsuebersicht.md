@@ -53,8 +53,10 @@ Abschnitt 3
 Ausführung der Konzession
 | § 33 | Vergabe von Unteraufträgen |
 Abschnitt 4
+Besondere Vorschriften für energieverbrauchsrelevante Konzessionen
+| § 33a | Energieverbrauchsrelevante Konzessionen |
+Abschnitt 5
 Übergangs- und Schlussbestimmungen
-| § 34 | Übergangsbestimmung für die elektronische Kommunikation und elektronische Übermittlung von Teilnahmeanträgen und Angeboten |
+| § 34 | Übergangsbestimmung |
 | § 35 | Elektronische Kommunikation durch Auslandsdienststellen |
 | § 36 | Fristberechnung |
-| § 37 | Anwendungsbestimmungen aus Anlass der Einführung von eForms |

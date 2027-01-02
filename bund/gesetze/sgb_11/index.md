@@ -5,21 +5,23 @@
 ## Erstes Kapitel Allgemeine Vorschriften
 
 - [§ 1 Soziale Pflegeversicherung](0001.md)
-- [§ 2 Selbstbestimmung](0002.md)
-- [§ 3 Vorrang der häuslichen Pflege](0003.md)
-- [§ 4 Art und Umfang der Leistungen](0004.md)
+- [§ 2 Vorrang der häuslichen Pflege und Art und Umfang der Leistungen](0002.md)
+- [§ 3 Selbstbestimmung und Rechte der Pflegebedürftigen](0003.md)
+- [§ 4 Eigenverantwortung der Pflegebedürftigen](0004.md)
 - [§ 5 Prävention in Pflegeeinrichtungen und in der häuslichen Pflege, Vorrang von Prävention und medizinischer Rehabilitation](0005.md)
-- [§ 6 Eigenverantwortung](0006.md)
-- [§ 7 Aufklärung, Auskunft](0007.md)
-- [§ 7a Pflegeberatung](0007a.md)
-- [§ 7b Pflicht zum Beratungsangebot und Beratungsgutscheine](0007b.md)
-- [§ 7c Pflegestützpunkte, Verordnungsermächtigung](0007c.md)
+- [§ 6 Rechte und Pflichten der Pflegeeinrichtungen](0006.md)
+- [§ 7 Aufgaben der Pflegekassen](0007.md)
+- [§ 7a Pflege-Cockpit](0007a.md)
+- [§ 7b Aufklärung und Auskunft durch die Pflegekassen](0007b.md)
+- [§ 7c Pflegebegleitung](0007c.md)
+- [§ 7d Angebotsstruktur und Finanzierung der Pflegebegleitung](0007d.md)
+- [§ 7e Pflegestützpunkte; Verordnungsermächtigung](0007e.md)
 - [§ 8 Gemeinsame Verantwortung](0008.md)
-- [§ 8a Gemeinsame Empfehlungen zur pflegerischen Versorgung](0008a.md)
+- [§ 8a Gemeinsame Empfehlungen zur pflegerischen Versorgung und zu ihrer Sicherstellung](0008a.md)
 - [§ 9 Aufgaben der Länder](0009.md)
-- [§ 10 Berichtspflichten des Bundes und der Länder](0010.md)
-- [§ 11 Rechte und Pflichten der Pflegeeinrichtungen](0011.md)
-- [§ 12 Aufgaben der Pflegekassen](0012.md)
+- [§ 10 Kompetenzzentrum Digitalisierung und Pflege](0010.md)
+- [§ 11 Förderung von Innovation und Digitalisierung](0011.md)
+- [§ 12 Förderung guter Versorgung](0012.md)
 - [§ 13 Verhältnis der Leistungen der Pflegeversicherung zu anderen Sozialleistungen](0013.md)
 
 ## Zweites Kapitel Leistungsberechtigter Personenkreis, Verfahren zur Feststellung der Pflegebedürftigkeit und Berichtspflichten, Begriff der Pflegeperson
@@ -35,6 +37,7 @@
 - [§ 18c Entscheidung über den Antrag, Fristen](0018c.md)
 - [§ 18d Berichtspflichten und Statistik zum Verfahren zur Feststellung der Pflegebedürftigkeit](0018d.md)
 - [§ 18e Weiterentwicklung des Verfahrens zur Pflegebegutachtung durch Modellvorhaben, Studien und wissenschaftliche Expertisen](0018e.md)
+- [§ 18f Beirat zur Weiterentwicklung des Pflegebedürftigkeitsbegriffs, des Begutachtungsinstrumentes und des Verfahrens zur Pflegebegutachtung](0018f.md)
 - [§ 19 Begriff der Pflegeperson](0019.md)
 
 ## Drittes Kapitel Versicherungspflichtiger
@@ -70,6 +73,7 @@ Personenkreis
 - [§ 34 Ruhen der Leistungsansprüche](0034.md)
 - [§ 35 Erlöschen der Leistungsansprüche](0035.md)
 - [§ 35a Teilnahme an einem Persönlichen Budget nach § 29 des Neunten Buches](0035a.md)
+- [§ 35b Abtretung bei Kostenerstattung](0035b.md)
 
 ### Dritter Abschnitt Leistungen
 
@@ -79,11 +83,13 @@ Personenkreis
 - [§ 36 Pflegesachleistung](0036.md)
 - [§ 37 Pflegegeld für selbst beschaffte Pflegehilfen](0037.md)
 - [§ 38 Kombination von Geldleistung und Sachleistung (Kombinationsleistung)](0038.md)
-- [§ 39 Verhinderungspflege](0039.md)
-- [§ 39a Ergänzende Unterstützung bei Nutzung von digitalen Pflegeanwendungen](0039a.md)
+- [§ 39 Überbrückungsbetrag](0039.md)
+- [§ 39a Pflegesachleistungen in pflegerischen Akutsituationen](0039a.md)
+- [§ 39b Verhinderungspflege](0039b.md)
 - [§ 40 Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen](0040.md)
 - [§ 40a Digitale Pflegeanwendungen](0040a.md)
 - [§ 40b Leistungsanspruch beim Einsatz digitaler Pflegeanwendungen](0040b.md)
+- [§ 40c Ergänzende Unterstützung bei Nutzung von digitalen Pflegeanwendungen](0040c.md)
 
 #### Zweiter Titel Teilstationäre Pflege und
 Kurzzeitpflege
@@ -91,7 +97,7 @@ Kurzzeitpflege
 - [§ 41 Tagespflege und Nachtpflege](0041.md)
 - [§ 42 Kurzzeitpflege](0042.md)
 
-#### Dritter Titel Gemeinsamer Jahresbetrag für Verhinderungspflege und Kurzzeitpflege
+#### Dritter Titel (weggefallen)
 
 - [§ 42a Gemeinsamer Jahresbetrag](0042a.md)
 
@@ -167,6 +173,7 @@ Verbandsaufgaben
 
 - [§ 53c Medizinische Dienste, Medizinischer Dienst Bund, Übergangsregelung](0053c.md)
 - [§ 53d Aufgaben des Medizinischen Dienstes Bund](0053d.md)
+- [§ 53e Datenbank des Medizinischen Dienstes Bund zu den Ergebnissen von Begutachtungen und Qualitätsprüfungen](0053e.md)
 
 ## Sechstes Kapitel Finanzierung
 
@@ -223,6 +230,7 @@ Pflegeeinrichtungen
 - [§ 73a Beeinträchtigungen bei Versorgungsverträgen](0073a.md)
 - [§ 74 Kündigung von Versorgungsverträgen](0074.md)
 - [§ 75 Rahmenverträge, Bundesempfehlungen und -vereinbarungen über die pflegerische Versorgung](0075.md)
+- [§ 75a Praktische Erprobung innovativer Konzepte](0075a.md)
 - [§ 76 Schiedsstelle](0076.md)
 
 ### Dritter Abschnitt Beziehungen zu sonstigen
@@ -262,6 +270,7 @@ Pflegeleistungen
 - [§ 87b (weggefallen)](0087b.md)
 - [§ 88 Zusatzleistungen](0088.md)
 - [§ 88a Wirtschaftlich tragfähige Vergütung für Kurzzeitpflege](0088a.md)
+- [§ 88b Erstattung von Vorhaltekosten bei Akut-Kurzzeitpflege](0088b.md)
 
 ### Dritter Abschnitt Vergütung der ambulanten
 Pflegeleistungen
@@ -347,6 +356,7 @@ zum Schutz der Pflegebedürftigen
 - [§ 113b Qualitätsausschuss](0113b.md)
 - [§ 113c Personalbemessung in vollstationären Pflegeeinrichtungen](0113c.md)
 - [§ 113d Geschäftsstelle zur Begleitung und Unterstützung der fachlich fundierten Personal- und Organisationsentwicklung von Pflegeeinrichtungen](0113d.md)
+- [§ 113e Transformationsstellenanteile in vollstationären Pflegeeinrichtungen](0113e.md)
 - [§ 114 Qualitätsprüfungen](0114.md)
 - [§ 114a Durchführung der Qualitätsprüfungen](0114a.md)
 - [§ 114b Erhebung und Übermittlung von indikatorenbezogenen Daten zur vergleichenden Messung und Darstellung von Ergebnisqualität in vollstationären Pflegeeinrichtungen](0114b.md)
@@ -369,9 +379,9 @@ zum Schutz der Pflegebedürftigen
 - [§ 122 Kooperationsprojekt zu Erleichterungen in der Praxis bei der Beantragung von Leistungen der Pflegeversicherung](0122.md)
 - [§ 123 Gemeinsame Modellvorhaben für Unterstützungsmaßnahmen und -strukturen vor Ort und im Quartier](0123.md)
 - [§ 124 Wissenschaftliche Begleitung und Auswertung der gemeinsamen Modellvorhaben für Unterstützungsmaßnahmen und -strukturen vor Ort und im Quartier](0124.md)
-- [§ 125 Modellvorhaben zur Einbindung der Pflegeeinrichtungen in die Telematikinfrastruktur](0125.md)
+- [§ 125 (weggefallen)](0125.md)
 - [§ 125a Modellvorhaben zur Erprobung von Telepflege](0125a.md)
-- [§ 125b Kompetenzzentrum Digitalisierung und Pflege](0125b.md)
+- [§ 125b (weggefallen)](0125b.md)
 - [§ 125c Modellvorhaben zur Erprobung digitaler Verhandlungen der Pflegevergütung](0125c.md)
 - [§ 125d Modellvorhaben zur Erprobung der Flexibilisierung der Leistungserbringung stationärer Pflegeeinrichtungen](0125d.md)
 
@@ -398,12 +408,14 @@ zum Schutz der Pflegebedürftigen
 ## Sechzehntes Kapitel Überleitungs- und Übergangsrecht
 
 
-### Erster Abschnitt Regelungen zur Rechtsanwendung im Übergangszeitraum, zur Überleitung in die Pflegegrade, zum Besitzstandsschutz für Leistungen der Pflegeversicherung sowie Übergangsregelungen im Begutachtungsverfahren im Rahmen der Einführung des neuen Pflegebedürftigkeitsbegriffs
+### Erster Abschnitt Regelungen zur Rechtsanwendung im Übergangszeitraum, zur Überleitung in die Pflegegrade, zum Besitzstandsschutz für Leistungen der Pflegeversicherung und Übergangsregelungen im Begutachtungsverfahren im Rahmen der Einführung des neuen Pflegebedürftigkeitsbegriffs sowie weitere Übergangsregelungen im Begutachtungsverfahren
 
 - [§ 140 Anzuwendendes Recht und Überleitung in die Pflegegrade](0140.md)
 - [§ 141 Besitzstandsschutz und Übergangsrecht zur sozialen Sicherung von Pflegepersonen](0141.md)
 - [§ 142 Übergangsregelungen im Begutachtungsverfahren](0142.md)
 - [§ 142a Übergangsregelung für eine telefonische Begutachtung](0142a.md)
+- [§ 142b Übergangsregelung zur Anpassung der Schwellenwerte zum 1. Januar 2027](0142b.md)
+- [§ 142c Übergangsregelung zu den Inhalten des Gutachtens nach § 18b Absatz 1 Satz 1 Nummer 3](0142c.md)
 - [§ 143 Sonderanpassungsrecht für die Allgemeinen Versicherungsbedingungen und die technischen Berechnungsgrundlagen privater Pflegeversicherungsverträge](0143.md)
 
 ### Zweiter Abschnitt Sonstige Überleitungs-, Übergangs- und Besitzstandsschutzregelungen

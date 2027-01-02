@@ -36,7 +36,8 @@
 - [§ 15 Einsatz virtueller Agenten bei der Aufklärung im Internet](0015.md)
 - [§ 16 Einsichtnahme in Systeme der Informations- und Kommunikationstechnik; Asservatenauswertung](0016.md)
 - [§ 17 Auslesen technischer Spuren informationstechnischer Angriffe fremder Mächte](0017.md)
-- [§ 18 Überwachung der Telekommunikation sowie des Brief- und Postverkehrs](0018.md)
+- [§ 18 Überwachung von Brief-, Post- und Telekommunikationsverkehren](0018.md)
+- [§ 18a Besondere Pflichten der Anbieter von Brief-, Post- und Telekommunikationsdiensten; Verordnungsermächtigung](0018a.md)
 
 #### Unterabschnitt 3 Besondere Auskunftsverlangen
 

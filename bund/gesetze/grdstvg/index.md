@@ -34,8 +34,8 @@ Betriebes
 - [§ 22](0022.md)
 - [§ 23](0023.md)
 - [§ 24](0024.md)
-- [§ 25](0025.md)
-- [§ 26](0026.md)
+- [§ 25 Elektronisches Verfahren](0025.md)
+- [§ 26 Elektronische Übermittlung; Verordnungsermächtigungen](0026.md)
 
 ## VIERTER ABSCHNITT Siedlungsrechtliche Vorschriften
 

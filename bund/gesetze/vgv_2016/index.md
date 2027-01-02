@@ -136,7 +136,7 @@
 
 ## Abschnitt 7 Übergangs- und Schlussbestimmungen
 
-- [§ 81 Übergangsbestimmungen](0081.md)
+- [§ 81 Übergangsbestimmung](0081.md)
 - [§ 82 Fristenberechnung](0082.md)
 - [§ 83 (weggefallen)](0083.md)
 - [Anlage 1 (zu § 31 Absatz 2)Technische Anforderungen, Begriffsbestimmungen](anlage-1.md)

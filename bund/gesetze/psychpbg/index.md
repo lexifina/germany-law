@@ -10,4 +10,4 @@
 - [§ 8 Anwendung des Rechtsanwaltsvergütungsgesetzes](0008.md)
 - [§ 9 Erlöschen des Anspruchs](0009.md)
 - [§ 10 Öffnungsklausel; Verordnungsermächtigung](0010.md)
-- [§ 11 Übergangsregelung](0011.md)
+- [§ 11 Angabe von Beiordnungen](0011.md)

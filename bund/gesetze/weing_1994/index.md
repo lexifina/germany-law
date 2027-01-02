@@ -15,7 +15,7 @@
 
 - [§ 4 Rebanlagen](0004.md)
 - [§ 5 Anerkennung der für Qualitätswein, Prädikatswein, Qualitätslikörwein b. A., Qualitätsperlwein b.A. und Sekt b.A. geeigneten Rebflächen](0005.md)
-- [§ 6 Wiederbepflanzungen](0006.md)
+- [§ 6 Wiederbepflanzungen; Verordnungsermächtigung](0006.md)
 - [§ 6a Umwandlung bestehender Pflanzungsrechte](0006a.md)
 - [§ 7 Festsetzung eines Prozentsatzes für Neuanpflanzungen](0007.md)
 - [§ 7a Genehmigungsfähigkeit](0007a.md)

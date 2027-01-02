@@ -5,7 +5,7 @@
 ## Erster Abschnitt Art der baulichen Nutzung
 
 - [§ 1 Allgemeine Vorschriften für Bauflächen und Baugebiete](0001.md)
-- [§ 2 Kleinsiedlungsgebiete](0002.md)
+- [§ 2 (weggefallen)](0002.md)
 - [§ 3 Reine Wohngebiete](0003.md)
 - [§ 4 Allgemeine Wohngebiete](0004.md)
 - [§ 4a Gebiete zur Erhaltung und Entwicklung der Wohnnutzung (besondere Wohngebiete)](0004a.md)
@@ -30,7 +30,9 @@
 - [§ 17 Orientierungswerte für die Bestimmung des Maßes der baulichen Nutzung](0017.md)
 - [§ 18 Höhe baulicher Anlagen](0018.md)
 - [§ 19 Grundflächenzahl, zulässige Grundfläche](0019.md)
+- [§ 19a Versiegelungsfaktor](0019a.md)
 - [§ 20 Vollgeschosse, Geschossflächenzahl, Geschossfläche](0020.md)
+- [§ 20a Verkaufsflächenzahl; Verkaufsfläche](0020a.md)
 - [§ 21 Baumassenzahl, Baumasse](0021.md)
 - [§ 21a Stellplätze, Garagen und Gemeinschaftsanlagen](0021a.md)
 
@@ -53,6 +55,7 @@
 - [§ 25e Überleitungsvorschrift aus Anlass des Gesetzes zur Mobilisierung von Bauland](0025e.md)
 - [§ 25f Überleitungsvorschrift aus Anlass des Gesetzes zur sofortigen Verbesserung der Rahmenbedingungen für die erneuerbaren Energien im Städtebaurecht](0025f.md)
 - [§ 25g Überleitungsvorschrift aus Anlass des Gesetzes zur Stärkung der Digitalisierung im Bauleitplanverfahren und zur Änderung weiterer Vorschriften](0025g.md)
+- [§ 25h Überleitungsvorschrift aus Anlass des Gesetzes zur Modernisierung des Städtebau- und Raumordnungsrechts](0025h.md)
 - [§ 26 (Berlin-Klausel)](0026.md)
 - [§ 26a Überleitungsregelungen aus Anlass der Herstellung der Einheit Deutschlands](0026a.md)
 - [§ 27 (Inkrafttreten)](0027.md)

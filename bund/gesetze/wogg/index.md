@@ -60,7 +60,6 @@
 - [§ 28 Unwirksamkeit des Bewilligungsbescheides und Wegfall des Wohngeldanspruchs](0028.md)
 - [§ 29 Haftung, Aufrechnung, Verrechnung und vorläufige Zahlungseinstellung](0029.md)
 - [§ 30 Rücküberweisung und Erstattung im Todesfall](0030.md)
-- [§ 30a Bagatellgrenze bei Rückforderungen](0030a.md)
 - [§ 31 Rücknahme eines rechtswidrigen nicht begünstigenden Wohngeldbescheides](0031.md)
 
 ## Teil 5 Kostentragung und Datenabgleich
@@ -93,6 +92,7 @@
 - [§ 44 Übergangsregelung bei Fortschreibung des Wohngeldes](0044.md)
 - [§ 45 Übergangsregelung aus Anlass des Gesetzes zur Regelung des Sozialen Entschädigungsrechts](0045.md)
 - [§ 46 Übergangsregelung zu § 33](0046.md)
-- [Anlage 1 (zu § 12 Absatz 1)](anlage-1.md)
+- [§ 47 Übergangsregelung aus Anlass des Gesetzes zur Stabilisierung des Rentenniveaus und zur vollständigen Gleichstellung der Kindererziehungszeiten](0047.md)
+- [Anlage 1 (zu § 12 Absatz 1)Höchstbetrag, Klimakomponente und Gesamtbetrag](anlage-1.md)
 - [Anlage 2 (zu § 19 Absatz 1)](anlage-2.md)
 - [Anlage 3 (zu § 19 Absatz 2)](anlage-3.md)

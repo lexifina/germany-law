@@ -19,6 +19,7 @@ Geltungsbereich
 - [§ 3d Ort des innergemeinschaftlichen Erwerbs](0003d.md)
 - [§ 3e Ort der Lieferungen und Restaurationsleistungen während einer Beförderung an Bord eines Schiffs, in einem Luftfahrzeug oder in einer Eisenbahn](0003e.md)
 - [§ 3f (weggefallen)](0003f.md)
+- [§ 3f Ausnahmeregelung für den Ort bei Telekommunikations-, Rundfunk-, Fernsehdienstleistungen und elektronisch erbrachten sonstigen Leistungen sowie innergemeinschaftlichen Fernverkäufen](0003f-2.md)
 - [§ 3g Ort der Lieferung von Gas, Elektrizität, Wärme oder Kälte](0003g.md)
 
 ## Zweiter Abschnitt Steuerbefreiungen und

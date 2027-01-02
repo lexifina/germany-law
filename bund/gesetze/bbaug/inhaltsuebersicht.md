@@ -10,36 +10,35 @@ Allgemeine Vorschriften
 | § 1 | Aufgabe, Begriff und Grundsätze der Bauleitplanung |
 | § 1a | Ergänzende Vorschriften zum Umweltschutz |
 | § 2 | Aufstellung der Bauleitpläne |
-| § 2a | Begründung zum Bauleitplanentwurf, Umweltbericht |
-| § 3 | Beteiligung der Öffentlichkeit |
+| § 2a | Begründung zum Bauleitplan; Umweltprüfung |
+| § 3 | Beteiligung der Öffentlichkeit; Einbindung vor Erstellung des Entwurfs |
 | § 4 | Beteiligung der Behörden |
-| § 4a | Gemeinsame Vorschriften zur Beteiligung |
-| § 4b | Einschaltung eines Dritten |
+| § 4a | Gemeinsame Vorschriften zur Beteiligung; Präklusion |
+| § 4b | Beschleunigung des Bauleitplanverfahrens |
 | § 4c | Überwachung |
+| § 4d | Beschränkungen zum Schutz von Belangen der Landes- und Bündnisverteidigung und kritischer Infrastrukturen |
 Zweiter Abschnitt
-Vorbereitender Bauleitplan
-(Flächennutzungsplan)
+Flächennutzungsplan
 | § 5 | Inhalt des Flächennutzungsplans |
 | § 6 | Genehmigung des Flächennutzungsplans |
-| § 6a | Zusammenfassende Erklärung zum Flächennutzungsplan; Einstellen in das Internet |
+| § 6a | Wirksamwerden des Flächennutzungsplans; zusammenfassende Erklärung |
 | § 7 | Anpassung an den Flächennutzungsplan |
 Dritter Abschnitt
-Verbindlicher Bauleitplan
-(Bebauungsplan)
+Bebauungsplan
 | § 8 | Zweck des Bebauungsplans |
 | § 9 | Inhalt des Bebauungsplans |
-| § 9a | Verordnungsermächtigung |
-| § 10 | Beschluss, Genehmigung und Inkrafttreten des Bebauungsplans |
-| § 10a | Zusammenfassende Erklärung zum Bebauungsplan; Einstellen in das Internet |
+| § 9a | Verordnungsermächtigungen |
+| § 10 | Beschluss und Genehmigung des Bebauungsplans |
+| § 10a | Inkrafttreten des Bebauungsplans; zusammenfassende Erklärung |
 Vierter Abschnitt
 Zusammenarbeit mit Privaten;
 vereinfachtes Verfahren
 | § 11 | Städtebaulicher Vertrag |
-| § 12 | Vorhaben- und Erschließungsplan |
+| § 12 | Vorhabenbezogener Bebauungsplan |
 | § 13 | Vereinfachtes Verfahren |
 | § 13a | Bebauungspläne der Innenentwicklung |
 Zweiter Teil
-Sicherung der Bauleitplanung
+Sicherung der Bauleitplanung und der geordneten städtebaulichen Entwicklung
 Erster Abschnitt
 Veränderungssperre und
 Zurückstellung von Baugesuchen
@@ -57,13 +56,15 @@ Gebiete mit Fremdenverkehrsfunktionen
 | § 22 | Sicherung von Gebieten mit Fremdenverkehrsfunktionen |
 | § 23 | (weggefallen) |
 Dritter Abschnitt
-Gesetzliche Vorkaufsrechte der Gemeinde
+Gesetzliche Vorkaufs- und Erwerbsrechte der Gemeinde
 | § 24 | Allgemeines Vorkaufsrecht |
 | § 25 | Besonderes Vorkaufsrecht |
 | § 26 | Ausschluss des Vorkaufsrechts |
 | § 27 | Abwendung des Vorkaufsrechts |
 | § 27a | Ausübung des Vorkaufsrechts zugunsten Dritter |
 | § 28 | Verfahren und Entschädigung |
+| § 28a | Erwerbsrecht |
+| § 28b | Mitteilungspflicht bei Gesellschaften mit Grundeigentum |
 Dritter Teil
 Regelung der baulichen und
 sonstigen Nutzung; Entschädigung
@@ -79,7 +80,7 @@ Zulässigkeit von Vorhaben
 | § 36 | Einvernehmen der Gemeinde und Zustimmung der höheren Verwaltungsbehörde |
 | § 36a | Zustimmung der Gemeinde |
 | § 37 | Bauliche Maßnahmen des Bundes und der Länder |
-| § 37a | Außenbereichsvorhaben zur Herstellung oder Lagerung von Produkten zur Landesverteidigung |
+| § 37a | Vorhaben zur Herstellung oder Lagerung von Produkten zur Landesverteidigung |
 | § 38 | Bauliche Maßnahmen von überörtlicher Bedeutung auf Grund von Planfeststellungsverfahren; öffentlich zugängliche Abfallbeseitigungsanlagen |
 Zweiter Abschnitt
 Entschädigung
@@ -107,6 +108,7 @@ Umlegung
 | § 56 | Verteilungsmaßstab |
 | § 57 | Verteilung nach Werten |
 | § 58 | Verteilung nach Flächen |
+| § 58a | Sozialer Flächenbeitrag in Gebieten mit einem angespannten Wohnungsmarkt |
 | § 59 | Zuteilung und Abfindung |
 | § 60 | Abfindung und Ausgleich für bauliche Anlagen, Anpflanzungen und sonstige Einrichtungen |
 | § 61 | Aufhebung, Änderung und Begründung von Rechten |
@@ -205,6 +207,11 @@ Maßnahmen für den Naturschutz
 | § 135a | Pflichten des Vorhabenträgers; Durchführung durch die Gemeinde; Kostenerstattung |
 | § 135b | Verteilungsmaßstäbe für die Abrechnung |
 | § 135c | Satzungsrecht |
+| § 135d | Ersatzgeld |
+Achter Teil
+Besondere Regelungen für städtische Ökosystemgebiete im Sinne des Artikels 8
+der Verordnung (EU) 2024/1991
+| § 135e | Wiederherstellungssatzung |
 Zweites Kapitel
 Besonderes Städtebaurecht
 Erster Teil
@@ -275,18 +282,18 @@ Fünfter Teil
 Private Initiativen
 | § 171f | Private Initiativen zur Stadtentwicklung, Landesrecht |
 Sechster Teil
-Erhaltungssatzung
-und städtebauliche Gebote
+Erhaltungssatzung sowie städtebauliche Konzepte und Gebote
 Erster Abschnitt
 Erhaltungssatzung
-| § 172 | Erhaltung baulicher Anlagen und der Eigenart von Gebieten (Erhaltungssatzung) |
+| § 172 | Erhaltung baulicher Anlagen und der Eigenart von Gebieten (Erhaltungssatzung); Verordnungsermächtigung |
 | § 173 | Genehmigung, Übernahmeanspruch |
 | § 174 | Ausnahmen |
 Zweiter Abschnitt
-Städtebauliche Gebote
+Städtebauliche Konzepte und Gebote
 | § 175 | Allgemeines |
+| § 175a | Städtebauliches Entwicklungskonzept zur Stärkung der Innenentwicklung |
 | § 176 | Baugebot |
-| § 176a | Städtebauliches Entwicklungskonzept zur Stärkung der Innenentwicklung |
+| § 176a | (weggefallen) |
 | § 177 | Modernisierungs- und Instandsetzungsgebot |
 | § 178 | Pflanzgebot |
 | § 179 | Rückbau- und Entsiegelungsgebot |
@@ -342,12 +349,14 @@ Dritter Abschnitt
 Verwaltungsverfahren
 | § 207 | Von Amts wegen bestellter Vertreter |
 | § 208 | Anordnungen zur Erforschung des Sachverhalts |
-| § 209 | Vorarbeiten auf Grundstücken |
+| § 209 | Vorarbeiten; Betreten von Grundstücken und Gebäuden; Einschränkung eines Grundrechts |
 | § 210 | Wiedereinsetzung |
 | § 211 | Belehrung über Rechtsbehelfe |
 | § 212 | Vorverfahren |
 | § 212a | Entfall der aufschiebenden Wirkung |
-| § 213 | Ordnungswidrigkeiten |
+| § 213 | Bußgeldvorschriften |
+| § 213a | Elektronische Übermittlung bei Beteiligung von Notaren |
+| § 213b | Verordnungsermächtigung zur elektronischen Übermittlung |
 Vierter Abschnitt
 Planerhaltung
 | § 214 | Beachtlichkeit der Verletzung von Vorschriften über die Aufstellung des Flächennutzungsplans und der Satzungen; ergänzendes Verfahren |
@@ -378,19 +387,14 @@ Viertes Kapitel
 Überleitungs- und Schlussvorschriften
 Erster Teil
 Überleitungsvorschriften
-| § 233 | Allgemeine Überleitungsvorschriften |
-| § 234 | Überleitungsvorschriften für das Vorkaufsrecht |
-| § 235 | Überleitungsvorschriften für städtebauliche Sanierungs- und Entwicklungsmaßnahmen |
-| § 236 | Überleitungsvorschriften für das Baugebot und die Erhaltung baulicher Anlagen |
-| § 237 | (weggefallen) |
-| § 238 | Überleitungsvorschrift für Entschädigungen |
-| § 239 | Überleitungsvorschrift für die Grenzregelung |
-| § 240 | (weggefallen) |
-| § 241 | (weggefallen) |
-| § 242 | Überleitungsvorschriften für die Erschließung |
-| § 243 | Überleitungsvorschriften für das Maßnahmengesetz zum Baugesetzbuch und das Bundesnaturschutzgesetz |
-| § 244 | Überleitungsvorschriften für das Europarechtsanpassungsgesetz Bau |
-| § 245 | Überleitungsvorschriften für den Stadtumbau, die Soziale Stadt und die Förderung städtebaulicher Maßnahmen |
+| § 233 | Allgemeine Überleitungsvorschriften für die Bauleitplanung, das Vorkaufs- und Erwerbsrecht und Sanierungs- und Entwicklungsmaßnahmen |
+| § 234 | Überleitungsvorschriften für Anlagen zur Kinderbetreuung und für bestimmte Nebenanlagen |
+| § 235 | Überleitungsvorschriften für bauliche Anlagen zur Tierhaltung im Außenbereich |
+| § 236 | Überleitungsvorschriften für Windenergieanlagen |
+| § 237 | Überleitungsvorschriften für die Erschließung; Verordnungsermächtigung |
+| § 238 | Überleitungsvorschriften für Gebiete mit Fremdenverkehrsfunktionen sowie für Sanierungs- und Erhaltungssatzungen |
+| § 239 | Überleitungsvorschriften aus Anlass des Gesetzes zur Modernisierung des Städtebau- und Raumordnungsrechts |
+| §§ 240 bis 245 | (weggefallen) |
 | § 245a | Überleitungsvorschriften und Vorschriften im Zusammenhang mit dem Gesetz zur Stärkung der Innenentwicklung in den Städten und Gemeinden und weiteren Fortentwicklung des Städtebaurechts |
 | § 245b | Überleitungsvorschriften für Vorhaben im Außenbereich |
 | § 245c | Überleitungsvorschrift aus Anlass des Gesetzes zur Umsetzung der Richtlinie 2014/52/EU im Städtebaurecht und zur Stärkung des neuen Zusammenlebens in der Stadt |
@@ -400,7 +404,7 @@ Erster Teil
 Zweiter Teil
 Schlussvorschriften
 | § 246 | Sonderregelungen für einzelne Länder; Sonderregelungen für Flüchtlingsunterkünfte |
-| § 246a | Überschwemmungsgebiete, überschwemmungsgefährdete Gebiete |
+| § 246a | Sonderregelungen für Vorhaben zur Versorgung mit Telekommunikationsdiensten |
 | § 246b | Sonderregelungen für Anlagen für gesundheitliche Zwecke im Zuge der COVID-19-Pandemie |
 | § 246c | Abweichungen vom Baugesetzbuch für den Wiederaufbau im Katastrophenfall; Verordnungsermächtigung |
 | § 246d | Sonderregelungen für Biogasanlagen |
@@ -412,6 +416,7 @@ Schlussvorschriften
 | § 249b | Verordnungsermächtigungen zum Ausbau der erneuerbaren Energien in Abbaubereichen des Braunkohletagebaus |
 | § 249c | Beschleunigungsgebiete für die Windenergie an Land |
 | § 250 | Bildung von Wohnungseigentum in Gebieten mit angespannten Wohnungsmärkten |
-| Anlage 1 | (zu § 2 Absatz 4 und den §§ 2a und 4c) |
-| Anlage 2 | (zu § 13a Absatz 1 Satz 2 Nummer 2) |
-| Anlage 3 | (zu § 249c Absatz 3 Satz 3) |
+| Anlage 1 (zu § 2a Absatz 2 und § 4c) |
+| Anlage 2 (zu § 2a Absatz 3) |
+| Anlage 3 (zu § 13a Absatz 1 Satz 2 Nummer 2) |
+| Anlage 4 (zu § 249c Absatz 3 Satz 3) |

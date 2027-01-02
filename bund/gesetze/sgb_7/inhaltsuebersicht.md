@@ -154,7 +154,7 @@
 | § 91 | Neufestsetzung nach Schul- oder Berufsausbildung |
 |  |  |  |  |  | Vierter Unterabschnitt |
 |  |  |  |  |  |  | Besondere Vorschriften für die bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation versicherten Seeleute und ihre Hinterbliebenen |
-| § 92 | Jahresarbeitsverdienst für Seeleute |
+| § 92 | Jahresarbeitsverdienst für selbständige Küstenschiffer und Küstenfischer |
 |  |  |  |  |  | Fünfter Unterabschnitt |
 |  |  |  |  |  |  | Besondere Vorschriften für die Versicherten der landwirtschaftlichen Unfallversicherung und ihre Hinterbliebenen |
 | § 93 | Jahresarbeitsverdienst für landwirtschaftliche Unternehmer, ihre Ehegatten und Familienangehörigen |

@@ -111,11 +111,12 @@
 ## Abschnitt 8 Befugnisse zur Sicherung des Bundeskriminalamtes und zum behördlichen Eigenschutz
 
 - [§ 67 Befugnisse zur Sicherung des Bundeskriminalamtes](0067.md)
-- [§ 68 Sicherheitsüberprüfung](0068.md)
+- [§ 68 Datenerhebung und Maßnahmen der Vertrauenswürdigkeitsprüfung](0068.md)
 
 ## Abschnitt 8a Befugnisse zur Abwehr von Angriffen auf die Sicherheit in der Informationstechnik
 
-- [§ 68a Befugnisse](0068a.md)
+- [§ 68a Verfahren der Vertrauenswürdigkeitsprüfung](0068a.md)
+- [§ 68a Befugnisse](0068a-2.md)
 - [§ 68b Untersagung des Betriebs informationstechnischer Systeme](0068b.md)
 - [§ 68c Einschränkung, Unterbindung und Umleitung von Datenverkehr](0068c.md)
 - [§ 68d Auslesen, Löschen und Verändern gefahrgegenständlicher Daten in informationstechnischen Systemen](0068d.md)

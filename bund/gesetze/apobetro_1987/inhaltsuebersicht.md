@@ -14,7 +14,7 @@
 | § 5 | Wissenschaftliche und sonstige Hilfsmittel |
 | § 6 | Allgemeine Vorschriften über die Herstellung und Prüfung |
 | § 7 | Rezepturarzneimittel |
-| § 8 | Defekturarzneimittel |
+| § 8 | Defekturarzneimittel und Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf |
 | § 9 | Herstellung medizinischer Gase mithilfe industrieller Verfahren in Krankenhäusern |
 | § 10 | (weggefallen) |
 | § 11 | Ausgangsstoffe |

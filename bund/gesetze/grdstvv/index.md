@@ -11,3 +11,5 @@
 - [§ 9 Gebühren](0009.md)
 - [§ 10 Verordnungsermächtigung](0010.md)
 - [§ 11 Bestandsschutz](0011.md)
+- [§ 12 Elektronisches Verfahren](0012.md)
+- [§ 13 Elektronische Übermittlung; Verordnungsermächtigungen](0013.md)

@@ -1,6 +1,6 @@
 # Anlage 1 (zu § 1 Absatz 1)Befahrungsabgabenverzeichnis
 
-1. Die Befahrungsabgaben betragen für alle Fahrzeuge mit Ausnahme der in Nummer 2 genannten
+1. Die Befahrungsabgaben betragen für alle Fahrzeuge
   1.1. im Durchgangsverkehr
     bei einer Bruttoraumzahl
     | über | bis | Euro |
@@ -174,41 +174,7 @@
     für jede angefangene Teilstrecke von 10 Kilometern 10 % des Betrages nach Nummer 1.1,
     für jede angefangene Teilstrecke mit Schleusenbenutzung 15 % des Betrages nach Nummer 1.1,
     mindestens jedoch 9 Euro
-2. für Sportfahrzeuge
-  2.1. im Durchgangsverkehr
-    |  | Euro |
-    | bis 10 m | 12,– |
-    | über 10 m bis 12 m | 18,– |
-    | über 12 m bis 16 m | 35,– |
-    | über 16 m bis 20 m | 41,– |
-    | über 20 m | 43,– |
-    | für jeden weiteren angefangenen Meter Länge zusätzlich | 1,– |
-  2.2 im Teilstreckenverkehr bei einer Länge
-    |  | Euro |
-    | bis 10 m | 7,– |
-    | über 10 m bis 12 m | 8,– |
-    | über 12 m bis 16 m | 18,– |
-    | über 16 m bis 20 m | 21,– |
-    | über 20 m | 23,– |
-    | für jeden weiteren Meter Länge zusätzlich | 1,– |
-3. Die Pauschalen nach § 3 Absatz 4 betragen pro Jahr
-  3.1 für Sportfahrzeuge, die ihren ständigen Lager- oder Liegeplatz an der Eider oberhalb der Schleuse Lexfähr haben, bei einer Länge
-    |  | Euro |
-    | bis 10 m | 37,– |
-    | über 10 m bis 12 m | 41,– |
-    | über 12 m bis 16 m | 48,– |
-    | über 16 m bis 20 m | 54,– |
-    | über 20 m | 60,– |
-    | für jeden weiteren angefangenen Meter Länge zusätzlich | 1,– |
-  3.2 für Sportfahrzeuge, die ihren ständigen Lager- oder Liegeplatz an der Obereider, am Audorfer See, im oder unmittelbar am Nord-Ostsee-Kanal zwischen den Schleusen haben, bei einer Länge
-    |  | Euro |
-    | bis 10 m | 35,– |
-    | über 10 m bis 12 m | 37,– |
-    | über 12 m bis 16 m | 44,– |
-    | über 16 m bis 20 m | 50,– |
-    | über 20 m | 58,– |
-    | für jeden weiteren angefangenen Meter Länge zusätzlich | 1,– |
-4. Der Rabatt gemäß § 7 Absatz 2 dieser Verordnung beträgt für Fahrzeuge im Durchgangsverkehr, die innerhalb eines Kalenderjahres durchführen
+2. Der Rabatt gemäß § 7 Absatz 2 dieser Verordnung beträgt für Fahrzeuge im Durchgangsverkehr, die innerhalb eines Kalenderjahres durchführen
   | ab 11 bis 20 Fahrten | 20 % |
   | ab 21 bis 40 Fahrten | 30 % |
   | ab 41 bis 60 Fahrten | 40 % |

@@ -11,9 +11,9 @@
 ## Abschnitt 2 Zuständigkeit und Zusammenarbeit der Behörden
 
 - [§ 5 Zuständige Behörden](0005.md)
-- [§ 6 Gemeinsame Grundstoffüberwachungsstelle des Zollkriminalamtes und des Bundeskriminalamtes beim Bundeskriminalamt](0006.md)
+- [§ 6 Gemeinsame Grundstoffüberwachungsstelle der Generalzolldirektion und des Bundeskriminalamtes beim Bundeskriminalamt](0006.md)
 - [§ 7 Mitwirkung der Bundespolizei](0007.md)
-- [§ 8 Befugnisse der Zollbehörden](0008.md)
+- [§ 8 Befugnisse der Behörden der Zollverwaltung](0008.md)
 - [§ 9 Daten beim Bundesinstitut für Arzneimittel und Medizinprodukte](0009.md)
 - [§ 10 Automatisierter Datenabruf](0010.md)
 - [§ 11 Gegenseitige Unterrichtung](0011.md)
@@ -30,6 +30,7 @@
 - [§ 16 Überwachungsmaßnahmen](0016.md)
 - [§ 17 Probenahmen](0017.md)
 - [§ 18 Duldungs- und Mitwirkungspflichten](0018.md)
+- [§ 18a Sicherstellung](0018a.md)
 
 ## Abschnitt 5 Straf- und Bußgeldvorschriften
 

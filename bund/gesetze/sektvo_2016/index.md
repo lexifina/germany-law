@@ -104,7 +104,7 @@
 
 ## Abschnitt 5 Übergangs- und Schlussbestimmungen
 
-- [§ 64 Übergangsbestimmungen](0064.md)
+- [§ 64 Übergangsbestimmung](0064.md)
 - [§ 65 Fristenberechnung](0065.md)
-- [§ 66 Anwendungsbestimmungen aus Anlass der Einführung von eForms](0066.md)
+- [§ 66 (weggefallen)](0066.md)
 - [Anlage 1 (zu § 28 Absatz 2)Technische Anforderungen, Begriffsbestimmungen](anlage-1.md)

@@ -1,45 +1,45 @@
-# Anlage 1 (zu § 12 Absatz 1)
+# Anlage 1 (zu § 12 Absatz 1)Höchstbetrag, Klimakomponente und Gesamtbetrag
 
-| Anzahl der zu berücksichtigenden Haushaltsmitglieder | Mietenstufe | Höchstbetrag in Euro |
-| 1 | I | 361 |
-| II | 408 |
-| III | 456 |
-| IV | 511 |
-| V | 562 |
-| VI | 615 |
-| VII | 677 |
-| 2 | I | 437 |
-| II | 493 |
-| III | 551 |
-| IV | 619 |
-| V | 680 |
-| VI | 745 |
-| VII | 820 |
-| 3 | I | 521 |
-| II | 587 |
-| III | 657 |
-| IV | 737 |
-| V | 809 |
-| VI | 887 |
-| VII | 975 |
-| 4 | I | 608 |
-| II | 686 |
-| III | 766 |
-| IV | 858 |
-| V | 946 |
-| VI | 1 035 |
-| VII | 1 139 |
-| 5 | I | 694 |
-| II | 782 |
-| III | 875 |
-| IV | 982 |
-| V | 1 080 |
-| VI | 1 183 |
-| VII | 1 302 |
-| Mehrbetrag für jedes weitere zu berücksichtigende Haushaltsmitglied | I | 82 |
-| II | 94 |
-| III | 106 |
-| IV | 119 |
-| V | 129 |
-| VI | 149 |
-| VII | 163 |
+| Anzahl der zu berücksichtigenden Haushaltsmitglieder | Mietenstufe | Höchstbetrag in Euro | Klimakomponente in Euro | Gesamtbetrag aus Höchstbetrag und Klimakomponente in Euro |
+| 1 | I | 361 | 19,20 | 380,20 |
+| II | 408 | 19,20 | 427,20 |
+| III | 456 | 19,20 | 475,20 |
+| IV | 511 | 19,20 | 530,20 |
+| V | 562 | 19,20 | 581,20 |
+| VI | 615 | 19,20 | 634,20 |
+| VII | 677 | 19,20 | 696,20 |
+| 2 | I | 437 | 24,80 | 461,80 |
+| II | 493 | 24,80 | 517,80 |
+| III | 551 | 24,80 | 575,80 |
+| IV | 619 | 24,80 | 643,80 |
+| V | 680 | 24,80 | 704,80 |
+| VI | 745 | 24,80 | 769,80 |
+| VII | 820 | 24,80 | 844,80 |
+| 3 | I | 521 | 29,60 | 550,60 |
+| II | 587 | 29,60 | 616,60 |
+| III | 657 | 29,60 | 686,60 |
+| IV | 737 | 29,60 | 766,60 |
+| V | 809 | 29,60 | 838,60 |
+| VI | 887 | 29,60 | 916,60 |
+| VII | 975 | 29,60 | 1 004,60 |
+| 4 | I | 608 | 34,40 | 642,40 |
+| II | 686 | 34,40 | 720,40 |
+| III | 766 | 34,40 | 800,40 |
+| IV | 858 | 34,40 | 892,40 |
+| V | 946 | 34,40 | 980,40 |
+| VI | 1 035 | 34,40 | 1 069,40 |
+| VII | 1 139 | 34,40 | 1 173,40 |
+| 5 | I | 694 | 39,20 | 733,20 |
+| II | 782 | 39,20 | 821,20 |
+| III | 875 | 39,20 | 914,20 |
+| IV | 982 | 39,20 | 1 021,20 |
+| V | 1 080 | 39,20 | 1 119,20 |
+| VI | 1 183 | 39,20 | 1 222,20 |
+| VII | 1 302 | 39,20 | 1 341,20 |
+| Mehrbetragfür jedes weitere zu berücksichtigende Haushaltsmitglied | I | 82 | 4,80 | 86,80 |
+| II | 94 | 4,80 | 98,80 |
+| III | 106 | 4,80 | 110,80 |
+| IV | 119 | 4,80 | 123,80 |
+| V | 129 | 4,80 | 133,80 |
+| VI | 149 | 4,80 | 153,80 |
+| VII | 163 | 4,80 | 167,80 |

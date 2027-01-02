@@ -179,7 +179,7 @@ Seefahrt
 
 #### Vierter Unterabschnitt Besondere Vorschriften für die bei der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation versicherten Seeleute und ihre Hinterbliebenen
 
-- [§ 92 Jahresarbeitsverdienst für Seeleute](0092.md)
+- [§ 92 Jahresarbeitsverdienst für selbständige Küstenschiffer und Küstenfischer](0092.md)
 
 #### Fünfter Unterabschnitt Besondere Vorschriften für die Versicherten der landwirtschaftlichen Unfallversicherung und ihre Hinterbliebenen
 

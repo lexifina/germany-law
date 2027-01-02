@@ -88,7 +88,7 @@
 | § 14b | Steuerung von vertraglichen Abschaltvereinbarungen, Verordnungsermächtigung |
 | § 14c | Marktgestützte Beschaffung von Flexibilitätsdienstleistungen im Elektrizitätsverteilernetz; Festlegungskompetenz |
 | § 14d | Planung und besondere Bedeutung des Verteilernetzausbaus; Festlegungskompetenz; Verordnungsermächtigung |
-| § 14e | Gemeinsame Internetplattform; Festlegungskompetenz |
+| § 14e | Gemeinsame Internetplattform der Betreiber von Elektrizitätsverteilernetzen; Festlegungskompetenz |
 | § 14f | Infrastrukturgebieteplan im Elektrizitätsverteilernetz |
 | § 15 | Aufgaben der Betreiber von Fernleitungsnetzen |
 | § 15a | Netzentwicklungsplan Gas und Wasserstoff; Koordinierungsstelle; Verordnungsermächtigung; Festlegungskompetenz |
@@ -102,17 +102,20 @@
 | Abschnitt 2 |
 | Netzanschluss |
 | § 17 | Netzanschluss, Verordnungsermächtigung; Festlegungskompetenz |
-| § 17a | (weggefallen) |
-| § 17b | (weggefallen) |
-| § 17c | (weggefallen) |
-| § 17d | Umsetzung der Netzentwicklungspläne und des Flächenentwicklungsplans |
-| § 17e | Entschädigung bei Störungen oder Verzögerung der Anbindung von Offshore-Anlagen |
-| § 17f | Belastungsausgleich |
-| § 17g | Haftung für Sachschäden an Windenergieanlagen auf See |
-| § 17h | Abschluss von Versicherungen |
-| § 17i | Ermittlung der umlagefähigen Netzkosten von Offshore-Anbindungsleitungen |
-| § 17j | Verordnungsermächtigung |
-| § 17k | Erstattung von Entschädigungszahlungen bei Störungen oder Verzögerungen der Errichtung internationaler Offshore-Anbindungsleitungen |
+| § 17a | Netzanschluss an das Übertragungsnetz |
+| § 17b | Priorisierung von Netzanschlussbegehren und Freihaltung von Netzanschlusskapazität im Elektrizitätsversorgungsnetz |
+| § 17c | Transparenz über verfügbare Netzanschlusskapazitäten in Elektrizitätsversorgungsnetzen |
+| § 17d | Informationspflichten bei Netzanschlussbegehren im Elektrizitätsversorgungsnetz |
+| § 17e | Elektronische Übermittlung von Netzanschlussbegehren; digitale Netzanschlussportale für Netzanschlüsse im Elektrizitätsverteilernetz |
+| § 17f | Reservierung und Freigabe von Netzanschlusskapazität im Elektrizitätsverteilernetz |
+| § 17g | Umsetzung der Netzentwicklungspläne und des Flächenentwicklungsplans |
+| § 17h | Entschädigung bei Störungen oder Verzögerung der Anbindung von Offshore-Anlagen |
+| § 17i | Belastungsausgleich |
+| § 17j | Haftung für Sachschäden an Windenergieanlagen auf See |
+| § 17k | Abschluss von Versicherungen |
+| § 17l | Ermittlung der umlagefähigen Netzkosten von Offshore-Anbindungsleitungen |
+| § 17m | Verordnungsermächtigung |
+| § 17n | Erstattung von Entschädigungszahlungen bei Störungen oder Verzögerungen der Errichtung internationaler Offshore-Anbindungsleitungen |
 | § 18 | Allgemeine Anschlusspflicht |
 | § 19 | Technische Vorschriften |
 | § 19a | Umstellung der Gasqualität; Verordnungsermächtigung und Subdelegation |

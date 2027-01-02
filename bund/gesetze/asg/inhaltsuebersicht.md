@@ -6,7 +6,7 @@
 |  |  |  | Maßnahmen der Sicherstellung von Arbeitsleistungen | § 2 |
 |  |  |  | Voraussetzungen für die Sicherstellung von Arbeitsleistungen | § 3 |
 |  |  |  | Anwendungsbereich | § 4 |
-|  |  |  | Befreiungen | § 5 |
+|  |  |  | Befreiungen, Verordnungsermächtigung | § 5 |
 |  |  |  | Abgrenzung zum Wehrdienst und anderen Dienstleistungen | § 6 |
 | Zweiter Abschnitt: |  |
 |  | Beschränkung der Beendigung eines Arbeitsverhältnisses im Verteidigungsfall und in Spannungszeiten |  |

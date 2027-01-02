@@ -6,6 +6,6 @@
 4. Art, Gültigkeit und Nummer des Ausweisdokuments bei natürlichen Personen,
 5. Umsatzsteuer-Identifikationsnummer des Antragstellers, soweit vorhanden,
 6. Geschäftszweck bei juristischen Personen oder Personengesellschaften,
-7. zuständiges Hauptzollamt, soweit vorhanden,
-8. Unternehmensnummer und Registrierkennzeichen bei dem zuständigen Hauptzollamt, soweit vorhanden, und
+7. zuständige Zolldirektion, soweit vorhanden,
+8. Unternehmensnummer und Registrierkennzeichen bei der zuständigen Zolldirektion, soweit vorhanden, und
 9. Angaben über Maßnahmen zur Geldwäscheprävention im Unternehmen des Antragstellers.

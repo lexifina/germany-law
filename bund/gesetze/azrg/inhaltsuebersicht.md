@@ -35,9 +35,8 @@
 |  | § 15 | Datenübermittlung an Ausländerbehörden, das Bundesamt für Migration und Flüchtlinge, Polizeibehörden, Staatsanwaltschaften, Vollzugseinrichtungen, Luftsicherheitsbehörden, atomrechtliche Genehmigungs- und Aufsichtsbehörden, oberste Bundes- und Landesbehörden sowie das Bundesamt für Justiz |
 |  | § 15a | Automatisierte Datenübermittlung |
 |  | § 16 | Datenübermittlung an Gerichte |
-|  | § 17 | Datenübermittlung an das Zollkriminalamt |
+|  | § 17 | Datenübermittlung an die Generalzolldirektion |
 |  | § 17a | Datenübermittlung an die Zentralstelle für Finanztransaktionsuntersuchungen |
-|  | § 17b | Datenübermittlung an die Zentralstelle für Sanktionsdurchsetzung |
 |  | § 18 | Datenübermittlung an die Bundesagentur für Arbeit und die Behörden der Zollverwaltung |
 |  | § 18a | Datenübermittlung an die Träger der Sozialhilfe und die für die Durchführung des Asylbewerberleistungsgesetzes zuständigen Stellen |
 |  | § 18b | Datenübermittlung an die Bundesagentur für Arbeit und die für die Durchführung der Grundsicherung für Arbeitsuchende zuständigen Stellen |

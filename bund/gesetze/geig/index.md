@@ -15,13 +15,13 @@
 
 ## Abschnitt 3 Zu errichtende Gebäude
 
-- [§ 6 Zu errichtende Wohngebäude mit mehr als fünf Stellplätzen](0006.md)
-- [§ 7 Zu errichtende Nichtwohngebäude mit mehr als sechs Stellplätzen](0007.md)
+- [§ 6 Zu errichtende Wohngebäude mit mehr als drei Stellplätzen](0006.md)
+- [§ 7 Zu errichtende Nichtwohngebäude mit mehr als fünf Stellplätzen](0007.md)
 
 ## Abschnitt 4 Bestehende Gebäude
 
-- [§ 8 Größere Renovierung bestehender Wohngebäude mit mehr als zehn Stellplätzen](0008.md)
-- [§ 9 Größere Renovierung bestehender Nichtwohngebäude mit mehr als zehn Stellplätzen](0009.md)
+- [§ 8 Größere Renovierung bestehender Wohngebäude mit mehr als drei Stellplätzen](0008.md)
+- [§ 9 Größere Renovierung bestehender Nichtwohngebäude mit mehr als fünf Stellplätzen](0009.md)
 - [§ 10 Bestehende Nichtwohngebäude mit mehr als 20 Stellplätzen](0010.md)
 
 ## Abschnitt 5 Gemischt genutzte Gebäude, Lade- und Leitungsinfrastruktur im Quartier, Unternehmererklärung und Ausnahmen

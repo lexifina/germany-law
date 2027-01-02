@@ -1,6 +1,6 @@
-# Anlage 10 (zu § 86)Energieeffizienzklassen von Wohngebäuden
+# Anlage 10 (zu § 86 Absatz 1)Energieeffizienzklassen von Wohngebäuden
 
-| Energieeffizienzklasse | Endenergie[Kilowattstunden proQuadratmeter Gebäudenutzfläche und Jahr] |
+| Energieeffizienzklasse | Endenergie[Kilowattstunden proQuadratmeter Gebäudenutzfläche nach DIN/TS 18599: 2025-10, die beheizt oder gekühlt wird, und Jahr] |
 | A+ | ≤ 30 |
 | A | ≤ 50 |
 | B | ≤ 75 |

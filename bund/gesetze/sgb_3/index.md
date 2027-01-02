@@ -675,7 +675,7 @@ und zeitweilige Aufgaben
 - [§ 420 Versicherungsfreiheit von Teilnehmerinnen und Teilnehmern des Programms Soziale Teilhabe am Arbeitsmarkt](0420.md)
 - [§ 421 Förderung der Teilnahme an Sprachkursen](0421.md)
 - [§ 421a Arbeiten in Maßnahmen des Arbeitsmarktprogramms Flüchtlingsintegrationsmaßnahmen](0421a.md)
-- [§ 421b Erprobung einer zentralen Servicestelle für anerkennungssuchende Fachkräfte im Ausland](0421b.md)
+- [§ 421b (weggefallen)](0421b.md)
 - [§ 421c Vorübergehende Sonderregelung im Zusammenhang mit Kurzarbeit](0421c.md)
 - [§ 421d Vorübergehende Sonderregelungen zum Arbeitslosengeld](0421d.md)
 - [§ 421e Vorübergehende Sonderregelungen im Zusammenhang mit dem Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union](0421e.md)

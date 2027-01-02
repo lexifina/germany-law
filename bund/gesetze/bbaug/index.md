@@ -13,36 +13,37 @@
 - [§ 1 Aufgabe, Begriff und Grundsätze der Bauleitplanung](0001.md)
 - [§ 1a Ergänzende Vorschriften zum Umweltschutz](0001a.md)
 - [§ 2 Aufstellung der Bauleitpläne](0002.md)
-- [§ 2a Begründung zum Bauleitplanentwurf, Umweltbericht](0002a.md)
-- [§ 3 Beteiligung der Öffentlichkeit](0003.md)
+- [§ 2a Begründung zum Bauleitplan; Umweltprüfung](0002a.md)
+- [§ 3 Beteiligung der Öffentlichkeit; Einbindung vor Erstellung des Entwurfs](0003.md)
 - [§ 4 Beteiligung der Behörden](0004.md)
-- [§ 4a Gemeinsame Vorschriften zur Beteiligung](0004a.md)
-- [§ 4b Einschaltung eines Dritten](0004b.md)
+- [§ 4a Gemeinsame Vorschriften zur Beteiligung; Präklusion](0004a.md)
+- [§ 4b Beschleunigung des Bauleitplanverfahrens](0004b.md)
 - [§ 4c Überwachung](0004c.md)
+- [§ 4d Beschränkungen zum Schutz von Belangen der Landes- und Bündnisverteidigung und kritischer Infrastrukturen](0004d.md)
 
-#### Zweiter Abschnitt Vorbereitender Bauleitplan (Flächennutzungsplan)
+#### Zweiter Abschnitt Flächennutzungsplan
 
 - [§ 5 Inhalt des Flächennutzungsplans](0005.md)
 - [§ 6 Genehmigung des Flächennutzungsplans](0006.md)
-- [§ 6a Zusammenfassende Erklärung zum Flächennutzungsplan; Einstellen in das Internet](0006a.md)
+- [§ 6a Wirksamwerden des Flächennutzungsplans; zusammenfassende Erklärung](0006a.md)
 - [§ 7 Anpassung an den Flächennutzungsplan](0007.md)
 
-#### Dritter Abschnitt Verbindlicher Bauleitplan (Bebauungsplan)
+#### Dritter Abschnitt Bebauungsplan
 
 - [§ 8 Zweck des Bebauungsplans](0008.md)
 - [§ 9 Inhalt des Bebauungsplans](0009.md)
-- [§ 9a Verordnungsermächtigung](0009a.md)
-- [§ 10 Beschluss, Genehmigung und Inkrafttreten des Bebauungsplans](0010.md)
-- [§ 10a Zusammenfassende Erklärung zum Bebauungsplan; Einstellen in das Internet](0010a.md)
+- [§ 9a Verordnungsermächtigungen](0009a.md)
+- [§ 10 Beschluss und Genehmigung des Bebauungsplans](0010.md)
+- [§ 10a Inkrafttreten des Bebauungsplans; zusammenfassende Erklärung](0010a.md)
 
 #### Vierter Abschnitt Zusammenarbeit mit Privaten; vereinfachtes Verfahren
 
 - [§ 11 Städtebaulicher Vertrag](0011.md)
-- [§ 12 Vorhaben- und Erschließungsplan](0012.md)
+- [§ 12 Vorhabenbezogener Bebauungsplan](0012.md)
 - [§ 13 Vereinfachtes Verfahren](0013.md)
 - [§ 13a Bebauungspläne der Innenentwicklung](0013a.md)
 
-### Zweiter Teil Sicherung der Bauleitplanung
+### Zweiter Teil Sicherung der Bauleitplanung und der geordneten städtebaulichen Entwicklung
 
 
 #### Erster Abschnitt Veränderungssperre und Zurückstellung von Baugesuchen
@@ -61,7 +62,7 @@
 - [§ 22 Sicherung von Gebieten mit Fremdenverkehrsfunktionen](0022.md)
 - [§ 23 (weggefallen)](0023.md)
 
-#### Dritter Abschnitt Gesetzliche Vorkaufsrechte der Gemeinde
+#### Dritter Abschnitt Gesetzliche Vorkaufs- und Erwerbsrechte der Gemeinde
 
 - [§ 24 Allgemeines Vorkaufsrecht](0024.md)
 - [§ 25 Besonderes Vorkaufsrecht](0025.md)
@@ -69,6 +70,8 @@
 - [§ 27 Abwendung des Vorkaufsrechts](0027.md)
 - [§ 27a Ausübung des Vorkaufsrechts zugunsten Dritter](0027a.md)
 - [§ 28 Verfahren und Entschädigung](0028.md)
+- [§ 28a Erwerbsrecht](0028a.md)
+- [§ 28b Mitteilungspflicht bei Gesellschaften mit Grundeigentum](0028b.md)
 
 ### Dritter Teil Regelung der baulichen und sonstigen Nutzung; Entschädigung
 
@@ -85,7 +88,7 @@
 - [§ 36 Einvernehmen der Gemeinde und Zustimmung der höheren Verwaltungsbehörde](0036.md)
 - [§ 36a Zustimmung der Gemeinde](0036a.md)
 - [§ 37 Bauliche Maßnahmen des Bundes und der Länder](0037.md)
-- [§ 37a Außenbereichsvorhaben zur Herstellung oder Lagerung von Produkten zur Landesverteidigung](0037a.md)
+- [§ 37a Vorhaben zur Herstellung oder Lagerung von Produkten zur Landesverteidigung](0037a.md)
 - [§ 38 Bauliche Maßnahmen von überörtlicher Bedeutung auf Grund von Planfeststellungsverfahren; öffentlich zugängliche Abfallbeseitigungsanlagen](0038.md)
 
 #### Zweiter Abschnitt Entschädigung
@@ -116,6 +119,7 @@
 - [§ 56 Verteilungsmaßstab](0056.md)
 - [§ 57 Verteilung nach Werten](0057.md)
 - [§ 58 Verteilung nach Flächen](0058.md)
+- [§ 58a Sozialer Flächenbeitrag in Gebieten mit einem angespannten Wohnungsmarkt](0058a.md)
 - [§ 59 Zuteilung und Abfindung](0059.md)
 - [§ 60 Abfindung und Ausgleich für bauliche Anlagen, Anpflanzungen und sonstige Einrichtungen](0060.md)
 - [§ 61 Aufhebung, Änderung und Begründung von Rechten](0061.md)
@@ -223,6 +227,11 @@
 - [§ 135a Pflichten des Vorhabenträgers; Durchführung durch die Gemeinde; Kostenerstattung](0135a.md)
 - [§ 135b Verteilungsmaßstäbe für die Abrechnung](0135b.md)
 - [§ 135c Satzungsrecht](0135c.md)
+- [§ 135d Ersatzgeld](0135d.md)
+
+### Achter Teil Besondere Regelungen für städtische Ökosystemgebiete im Sinne des Artikels 8 der Verordnung (EU) 2024/1991
+
+- [§ 135e Wiederherstellungssatzung](0135e.md)
 
 ## Zweites Kapitel Besonderes Städtebaurecht
 
@@ -305,20 +314,21 @@
 
 - [§ 171f Private Initiativen zur Stadtentwicklung, Landesrecht](0171f.md)
 
-### Sechster Teil Erhaltungssatzung und städtebauliche Gebote
+### Sechster Teil Erhaltungssatzung sowie städtebauliche Konzepte und Gebote
 
 
 #### Erster Abschnitt Erhaltungssatzung
 
-- [§ 172 Erhaltung baulicher Anlagen und der Eigenart von Gebieten (Erhaltungssatzung)](0172.md)
+- [§ 172 Erhaltung baulicher Anlagen und der Eigenart von Gebieten (Erhaltungssatzung); Verordnungsermächtigung](0172.md)
 - [§ 173 Genehmigung, Übernahmeanspruch](0173.md)
 - [§ 174 Ausnahmen](0174.md)
 
-#### Zweiter Abschnitt Städtebauliche Gebote
+#### Zweiter Abschnitt Städtebauliche Konzepte und Gebote
 
 - [§ 175 Allgemeines](0175.md)
+- [§ 175a Städtebauliches Entwicklungskonzept zur Stärkung der Innenentwicklung](0175a.md)
 - [§ 176 Baugebot](0176.md)
-- [§ 176a Städtebauliches Entwicklungskonzept zur Stärkung der Innenentwicklung](0176a.md)
+- [§ 176a (weggefallen)](0176a.md)
 - [§ 177 Modernisierungs- und Instandsetzungsgebot](0177.md)
 - [§ 178 Pflanzgebot](0178.md)
 - [§ 179 Rückbau- und Entsiegelungsgebot](0179.md)
@@ -380,12 +390,14 @@
 
 - [§ 207 Von Amts wegen bestellter Vertreter](0207.md)
 - [§ 208 Anordnungen zur Erforschung des Sachverhalts](0208.md)
-- [§ 209 Vorarbeiten auf Grundstücken](0209.md)
+- [§ 209 Vorarbeiten; Betreten von Grundstücken und Gebäuden; Einschränkung eines Grundrechts](0209.md)
 - [§ 210 Wiedereinsetzung](0210.md)
 - [§ 211 Belehrung über Rechtsbehelfe](0211.md)
 - [§ 212 Vorverfahren](0212.md)
 - [§ 212a Entfall der aufschiebenden Wirkung](0212a.md)
-- [§ 213 Ordnungswidrigkeiten](0213.md)
+- [§ 213 Bußgeldvorschriften](0213.md)
+- [§ 213a Elektronische Übermittlung bei Beteiligung von Notaren](0213a.md)
+- [§ 213b Verordnungsermächtigung zur elektronischen Übermittlung](0213b.md)
 
 #### Vierter Abschnitt Planerhaltung
 
@@ -419,30 +431,30 @@
 
 ### Erster Teil Überleitungsvorschriften
 
-- [§ 233 Allgemeine Überleitungsvorschriften](0233.md)
-- [§ 234 Überleitungsvorschriften für das Vorkaufsrecht](0234.md)
-- [§ 235 Überleitungsvorschriften für städtebauliche Sanierungs- und Entwicklungsmaßnahmen](0235.md)
-- [§ 236 Überleitungsvorschriften für das Baugebot und die Erhaltung baulicher Anlagen](0236.md)
-- [§ 237 (weggefallen)](0237.md)
-- [§ 238 Überleitungsvorschrift für Entschädigungen](0238.md)
-- [§ 239 Überleitungsvorschrift für die Grenzregelung](0239.md)
+- [§ 233 Allgemeine Überleitungsvorschriften für die Bauleitplanung, das Vorkaufs- und Erwerbsrecht und Sanierungs- und Entwicklungsmaßnahmen](0233.md)
+- [§ 234 Überleitungsvorschriften für Anlagen zur Kinderbetreuung und für bestimmte Nebenanlagen](0234.md)
+- [§ 235 Überleitungsvorschriften für bauliche Anlagen zur Tierhaltung im Außenbereich](0235.md)
+- [§ 236 Überleitungsvorschriften für Windenergieanlagen](0236.md)
+- [§ 237 Überleitungsvorschriften für die Erschließung; Verordnungsermächtigung](0237.md)
+- [§ 238 Überleitungsvorschriften für Gebiete mit Fremdenverkehrsfunktionen sowie für Sanierungs- und Erhaltungssatzungen](0238.md)
+- [§ 239 Überleitungsvorschriften aus Anlass des Gesetzes zur Modernisierung des Städtebau- und Raumordnungsrechts](0239.md)
 - [§ 240 (weggefallen)](0240.md)
 - [§ 241 (weggefallen)](0241.md)
-- [§ 242 Überleitungsvorschriften für die Erschließung](0242.md)
-- [§ 243 Überleitungsvorschriften für das Maßnahmengesetz zum Baugesetzbuch und das Bundesnaturschutzgesetz](0243.md)
-- [§ 244 Überleitungsvorschriften für das Europarechtsanpassungsgesetz Bau](0244.md)
-- [§ 245 Überleitungsvorschriften für den Stadtumbau, die Soziale Stadt und die Förderung städtebaulicher Maßnahmen](0245.md)
-- [§ 245a Überleitungsvorschriften und Vorschriften im Zusammenhang mit dem Gesetz zur Stärkung der Innenentwicklung in den Städten und Gemeinden und weiteren Fortentwicklung des Städtebaurechts](0245a.md)
-- [§ 245b Überleitungsvorschriften für Vorhaben im Außenbereich](0245b.md)
-- [§ 245c Überleitungsvorschrift aus Anlass des Gesetzes zur Umsetzung der Richtlinie 2014/52/EU im Städtebaurecht und zur Stärkung des neuen Zusammenlebens in der Stadt](0245c.md)
-- [§ 245d Überleitungsvorschrift aus Anlass des Gesetzes zur Mobilisierung von Bauland](0245d.md)
-- [§ 245e Überleitungsvorschriften aus Anlass des Gesetzes zur Erhöhung und Beschleunigung des Ausbaus von Windenergieanlagen an Land](0245e.md)
-- [§ 245f Überleitungsvorschriften aus Anlass des Gesetzes zur Stärkung der Digitalisierung im Bauleitplanverfahren und zur Änderung weiterer Vorschriften sowie aus Anlass der Einführung des § 249c; Evaluierung](0245f.md)
+- [§ 242 (weggefallen)](0242.md)
+- [§ 243 (weggefallen)](0243.md)
+- [§ 244 (weggefallen)](0244.md)
+- [§ 245 (weggefallen)](0245.md)
+- [§ 245a (weggefallen)](0245a.md)
+- [§ 245b (weggefallen)](0245b.md)
+- [§ 245c (weggefallen)](0245c.md)
+- [§ 245d (weggefallen)](0245d.md)
+- [§ 245e (weggefallen)](0245e.md)
+- [§ 245f (weggefallen)](0245f.md)
 
 ### Zweiter Teil Schlussvorschriften
 
 - [§ 246 Sonderregelungen für einzelne Länder; Sonderregelungen für Flüchtlingsunterkünfte](0246.md)
-- [§ 246a Überschwemmungsgebiete, überschwemmungsgefährdete Gebiete](0246a.md)
+- [§ 246a Sonderregelungen für Vorhaben zur Versorgung mit Telekommunikationsdiensten](0246a.md)
 - [§ 246b Sonderregelungen für Anlagen für gesundheitliche Zwecke im Zuge der COVID-19-Pandemie](0246b.md)
 - [§ 246c Abweichungen vom Baugesetzbuch für den Wiederaufbau im Katastrophenfall; Verordnungsermächtigung](0246c.md)
 - [§ 246d Sonderregelungen für Biogasanlagen](0246d.md)
@@ -454,6 +466,7 @@
 - [§ 249b Verordnungsermächtigungen zum Ausbau der erneuerbaren Energien in Abbaubereichen des Braunkohletagebaus](0249b.md)
 - [§ 249c Beschleunigungsgebiete für die Windenergie an Land](0249c.md)
 - [§ 250 Bildung von Wohnungseigentum in Gebieten mit angespannten Wohnungsmärkten](0250.md)
-- [Anlage 1 (zu § 2 Absatz 4 und den §§ 2a und 4c)](anlage-1.md)
-- [Anlage 2 (zu § 13a Absatz 1 Satz 2 Nummer 2)](anlage-2.md)
-- [Anlage 3 (zu § 249c Absatz 3 Satz 3) Darstellung von geeigneten Regeln für wirksame Minderungsmaßnahmen durch die Gemeinde](anlage-3.md)
+- [Anlage 1 (zu § 2a Absatz 2 und § 4c)](anlage-1.md)
+- [Anlage 2 (zu § 2a Absatz 3)](anlage-2.md)
+- [Anlage 3 (zu § 13a Absatz 1 Satz 2 Nummer 2)](anlage-3.md)
+- [Anlage 4 (zu § 249c Absatz 3 Satz 3) Darstellung von geeigneten Regeln für wirksame Minderungsmaßnahmen durch die Gemeinde](anlage-4.md)

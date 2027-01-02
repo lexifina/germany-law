@@ -464,7 +464,7 @@ Rückforderung von Leistungen
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 24 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 § 30
 Übermittlungspflicht
-Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Hauptzollämtern diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
+Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Zolldirektionen diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 § 31
 Anpassung des Sozialkassenbeitrages
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.

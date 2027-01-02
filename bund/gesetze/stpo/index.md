@@ -89,7 +89,7 @@
 ### Sechster Abschnitt Zeugen
 
 - [§ 48 Zeugenpflichten; Ladung](0048.md)
-- [§ 48a Besonders schutzbedürftige Zeugen; Beschleunigungsgebot](0048a.md)
+- [§ 48a Besonders schutzbedürftige Zeugen; Hinweis auf psychosoziale Prozessbegleitung; Beschleunigungsgebot](0048a.md)
 - [§ 49 Vernehmung des Bundespräsidenten](0049.md)
 - [§ 50 Vernehmung von Abgeordneten und Mitgliedern einer Regierung](0050.md)
 - [§ 51 Folgen des Ausbleibens eines Zeugen](0051.md)

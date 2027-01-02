@@ -200,7 +200,7 @@ besonderen Fällen
 Schlußvorschriften
 
 - [§ 111 Änderung von Vorschriften](0111.md)
-- [§ 112 Übergangsregelungen; Verordnungsermächtigung](0112.md)
+- [§ 112 Übergangsregelungen](0112.md)
 - [§ 113 Berichterstattung](0113.md)
 - [§ 114 (weggefallen)](0114.md)
 - [§ 115 (weggefallen)](0115.md)

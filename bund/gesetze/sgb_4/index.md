@@ -203,7 +203,7 @@
 - [§ 82 Rücklage](0082.md)
 - [§ 82a Verwaltungsvermögen](0082a.md)
 - [§ 83 Anlegung der Mittel](0083.md)
-- [§ 84 Beleihung von Grundstücken](0084.md)
+- [§ 84 (weggefallen)](0084.md)
 - [§ 85 Genehmigungs- und anzeigepflichtige Vermögensanlagen](0085.md)
 - [§ 86 Ausnahmegenehmigung](0086.md)
 
@@ -230,7 +230,7 @@
 - [§ 95 Gemeinsame Grundsätze Technik](0095.md)
 - [§ 95a Ausfüllhilfe zum elektronischen Datenaustausch mit Sozialversicherungsträgern](0095a.md)
 - [§ 95b Systemprüfung](0095b.md)
-- [§ 95c Datenaustausch zwischen den Sozialversicherungsträgern](0095c.md)
+- [§ 95c Datenübermittlung zwischen den Sozialversicherungsträgern](0095c.md)
 
 ### Zweiter Titel Verarbeitung der Daten der Arbeitgeber durch die Sozialversicherungsträger
 
@@ -264,7 +264,7 @@
 - [§ 108a Verfahren zur elektronischen Abfrage und Übermittlung von Entgeltbescheinigungsdaten für Elterngeld](0108a.md)
 - [§ 108b Unbedenklichkeitsbescheinigungen der Einzugsstellen](0108b.md)
 - [§ 109 Meldung der Arbeitsunfähigkeitszeiten an den Arbeitgeber](0109.md)
-- [§ 109a Abruf von Arbeitsunfähigkeitsdaten und Daten zur stationären Krankenhausbehandlung durch die Bundesagentur für Arbeit](0109a.md)
+- [§ 109a Abruf von Arbeitsunfähigkeitsdaten und Daten zur stationären Krankenhausbehandlung durch die Bundesagentur für Arbeit und die Jobcenter](0109a.md)
 - [§ 110 Meldungen der Arbeitgeber an gemeinsame Einrichtungen im Sinne des § 4 Absatz 2 des Tarifvertragsgesetzes](0110.md)
 
 ## Neunter Abschnitt Aufbewahrung von Unterlagen

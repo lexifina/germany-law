@@ -10,15 +10,14 @@
 - [§ 3 Voraussetzungen für die Sicherstellung von
 Arbeitsleistungen](0003.md)
 - [§ 4 Anwendungsbereich](0004.md)
-- [§ 5 Befreiungen](0005.md)
+- [§ 5 Befreiungen, Verordnungsermächtigung](0005.md)
 - [§ 6 Abgrenzung zum Wehrdienst und anderen Dienstleistungen](0006.md)
 
 ## Zweiter Abschnitt Beschränkung der Beendigung
 eines Arbeitsverhältnisses im Verteidigungsfall und in
 Spannungszeiten
 
-- [§ 7 Zustimmungsbedürftigkeit der Beendigung eines
-Arbeitsverhältnisses](0007.md)
+- [§ 7 Zustimmungsbedürftigkeit der Beendigung eines Arbeitsverhältnisses](0007.md)
 - [§ 8 Ausnahmen von der Zustimmungsbedürftigkeit](0008.md)
 - [§ 9 Zustimmungsverfahren](0009.md)
 

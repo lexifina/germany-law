@@ -23,4 +23,5 @@
 - [§ 13 Erlass von Rechtsverordnungen](0013.md)
 - [§ 14 Bußgeldvorschriften](0014.md)
 - [§ 15 Anwendungsvorschriften](0015.md)
+- [§ 16 Zeitlich begrenzte Fassungen einzelner Gesetzesvorschriften](0016.md)
 - [Anlage (weggefallen)](anlage.md)

@@ -54,7 +54,7 @@
 - [§ 28 Anrechnung mechanisch betriebener Lüftungsanlagen](0028.md)
 - [§ 29 Berechnung des Jahres-Primärenergiebedarfs und des Transmissionswärmeverlustes bei aneinandergereihter Bebauung von Wohngebäuden](0029.md)
 - [§ 30 Zonenweise Berücksichtigung von Energiebedarfsanteilen bei einem zu errichtenden Nichtwohngebäude](0030.md)
-- [§ 31 Vereinfachtes Nachweisverfahren für ein zu errichtendes Wohngebäude](0031.md)
+- [§ 31 Vereinfachtes Nachweisverfahren für zu errichtende Wohngebäude und Nichtwohngebäude](0031.md)
 - [§ 32 Vereinfachtes Berechnungsverfahren für ein zu errichtendes Nichtwohngebäude](0032.md)
 - [§ 33 Andere Berechnungsverfahren](0033.md)
 
@@ -72,8 +72,8 @@
 
 ### Abschnitt 2 Besondere Renovierungsanforderungen an bestehende Nichtwohngebäude
 
-- [§ 40 (weggefallen)](0040.md)
-- [§ 41 (weggefallen)](0041.md)
+- [§ 40 Renovierungsanforderungen an bestehende Nichtwohngebäude](0040.md)
+- [§ 41 Nachweis zur Gesamtenergieeffizienz von Nichtwohngebäuden](0041.md)
 
 ### Abschnitt 3 Modernisierung der Wärmeversorgung in Gebäuden
 
@@ -153,14 +153,17 @@
 
 - [§ 79 Grundsätze des Energieausweises](0079.md)
 - [§ 80 Ausstellung und Verwendung von Energieausweisen](0080.md)
-- [§ 81 Energiebedarfsausweis](0081.md)
-- [§ 82 Energieverbrauchsausweis](0082.md)
+- [§ 81 Energieausweis auf der Grundlage einer energetischen Bilanzierung](0081.md)
+- [§ 82 Energieausweis auf der Grundlage des erfassten Endenergieverbrauchs](0082.md)
 - [§ 83 Ermittlung und Bereitstellung von Daten](0083.md)
 - [§ 84 Empfehlungen für die Verbesserung der Energieeffizienz](0084.md)
 - [§ 85 Angaben im Energieausweis](0085.md)
-- [§ 86 Energieeffizienzklasse eines Wohngebäudes](0086.md)
+- [§ 86 Energieeffizienzklassen](0086.md)
 - [§ 87 Pflichtangaben in einer Immobilienanzeige](0087.md)
 - [§ 88 Ausstellungsberechtigung für Energieausweise](0088.md)
+- [§ 88a Verordnungsermächtigung zur Prüfungsordnung Qualifikationsprüfung Energieberatung; Subdelegation](0088a.md)
+- [§ 88b Lebenszyklus-Treibhausgasemissionen, Bericht](0088b.md)
+- [§ 88c Ausstellungsberechtigung für den Bericht zur Treibhausgas-Bilanz im Lebenszyklus](0088c.md)
 
 ## Teil 6 Finanzielle Förderung der Nutzung erneuerbarer Energien für die Erzeugung von Wärme oder Kälte und von Energieeffizienzmaßnahmen
 
@@ -183,11 +186,11 @@
 - [§ 102 Befreiungen](0102.md)
 - [§ 103 Innovationsklausel](0103.md)
 
-## Teil 8 Besondere Gebäude, Bußgeldvorschriften, Anschluss- und Benutzungszwang
+## Teil 8 Besondere Gebäude, Solarenergie, Bußgeldvorschriften, Anschluss- und Benutzungszwang
 
 - [§ 104 Kleine Gebäude und Gebäude aus Raumzellen](0104.md)
 - [§ 105 Baudenkmäler und sonstige besonders erhaltenswerte Bausubstanz](0105.md)
-- [§ 106 Gemischt genutzte Gebäude](0106.md)
+- [§ 106 Solarenergie in Gebäuden](0106.md)
 - [§ 107 Wärmeversorgung im Quartier](0107.md)
 - [§ 108 Bußgeldvorschriften](0108.md)
 - [§ 109 Anschluss- und Benutzungszwang](0109.md)
@@ -198,15 +201,16 @@
 - [§ 111 Allgemeine Übergangsvorschriften](0111.md)
 - [§ 112 Übergangsvorschriften für Energieausweise](0112.md)
 - [§ 113 Übergangsvorschriften für Aussteller von Energieausweisen](0113.md)
-- [§ 114 Übergangsvorschrift über die vorläufige Wahrnehmung von Vollzugsaufgaben der Länder durch das Deutsche Institut für Bautechnik](0114.md)
+- [§ 114 (weggefallen)](0114.md)
 - [Anlage 1 (zu § 15 Absatz 1)Technische Ausführung des Referenzgebäudes (Wohngebäude)](anlage-1.md)
 - [Anlage 2 (zu § 18 Absatz 1)Technische Ausführung des Referenzgebäudes (Nichtwohngebäude)](anlage-2.md)
 - [Anlage 3 (zu § 19)Höchstwerte der mittleren Wärmedurchgangskoeffizienten der wärmeübertragenden Umfassungsfläche (Nichtwohngebäude)](anlage-3.md)
 - [Anlage 4 (zu § 22 Absatz 1)Primärenergiefaktoren](anlage-4.md)
-- [Anlage 5 (zu § 31 Absatz 1)Vereinfachtes Nachweisverfahren für ein zu errichtendes Wohngebäude](anlage-5.md)
+- [Anlage 5 (weggefallen)](anlage-5.md)
 - [Anlage 6 (zu § 32 Absatz 3)Zu verwendendes Nutzungsprofil für die Berechnungen des Jahres-Primärenergiebedarfs beim vereinfachten Berechnungsverfahren für ein zu errichtendes Nichtwohngebäude](anlage-6.md)
 - [Anlage 7 (zu § 36)Höchstwerte der Wärmedurchgangskoeffizienten von Außenbauteilen bei Änderung an bestehenden Gebäuden](anlage-7.md)
 - [Anlage 8 (zu den §§ 69 und 70)Anforderungen an die Wärmedämmung von Rohrleitungen und Armaturen](anlage-8.md)
-- [Anlage 9 (zu § 85 Absatz 6)Umrechnung in Treibhausgasemissionen](anlage-9.md)
-- [Anlage 10 (zu § 86)Energieeffizienzklassen von Wohngebäuden](anlage-10.md)
+- [Anlage 9 (zu § 85 Absatz 2)Umrechnung in Treibhausgasemissionen](anlage-9.md)
+- [Anlage 10 (zu § 86 Absatz 1)Energieeffizienzklassen von Wohngebäuden](anlage-10.md)
+- [Anlage 10a (zu § 86 Absatz 3)Energieeffizienzklassen von Nichtwohngebäuden](anlage-10a.md)
 - [Anlage 11 (zu § 88 Absatz 2 Nummer 2)Anforderungen an die Inhalte der Schulung für die Berechtigung zur Ausstellung von Energieausweisen](anlage-11.md)

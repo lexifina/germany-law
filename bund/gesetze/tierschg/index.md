@@ -17,6 +17,7 @@
 - [§ 4a](0004a.md)
 - [§ 4b](0004b.md)
 - [§ 4c](0004c.md)
+- [§ 4d](0004d.md)
 
 ## Vierter Abschnitt Eingriffe an Tieren
 

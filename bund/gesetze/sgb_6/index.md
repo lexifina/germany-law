@@ -873,7 +873,7 @@ vor dem 1. Januar 1979](0312.md)
 #### Siebter Unterabschnitt Leistungen an
 Berechtigte im Ausland
 
-- [§ 317 Grundsatz](0317.md)
+- [§ 317 (weggefallen)](0317.md)
 - [§ 318 (weggefallen)](0318.md)
 - [§ 319 Zusatzleistungen](0319.md)
 

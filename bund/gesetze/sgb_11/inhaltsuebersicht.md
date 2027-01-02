@@ -3,21 +3,23 @@
 | Erstes Kapitel |
 | Allgemeine Vorschriften |
 | § 1 | Soziale Pflegeversicherung |
-| § 2 | Selbstbestimmung |
-| § 3 | Vorrang der häuslichen Pflege |
-| § 4 | Art und Umfang der Leistungen |
+| § 2 | Vorrang der häuslichen Pflege und Art und Umfang der Leistungen |
+| § 3 | Selbstbestimmung und Rechte der Pflegebedürftigen |
+| § 4 | Eigenverantwortung der Pflegebedürftigen |
 | § 5 | Prävention in Pflegeeinrichtungen und in der häuslichen Pflege, Vorrang von Prävention und medizinischer Rehabilitation |
-| § 6 | Eigenverantwortung |
-| § 7 | Aufklärung, Auskunft |
-| § 7a | Pflegeberatung |
-| § 7b | Personalbemessung in vollstationären Pflegeeinrichtungen |
-| § 7c | Pflegestützpunkte, Verordnungsermächtigung |
+| § 6 | Rechte und Pflichten der Pflegeeinrichtungen |
+| § 7 | Aufgaben der Pflegekassen |
+| § 7a | Pflege-Cockpit |
+| § 7b | Aufklärung und Auskunft durch die Pflegekassen |
+| § 7c | Pflegebegleitung |
+| § 7d | Angebotsstruktur und Finanzierung der Pflegebegleitung |
+| § 7e | Pflegestützpunkte; Verordnungsermächtigung |
 | § 8 | Gemeinsame Verantwortung |
-| § 8a | Gemeinsame Empfehlungen zur pflegerischen Versorgung |
+| § 8a | Gemeinsame Empfehlungen zur pflegerischen Versorgung und zu ihrer Sicherstellung |
 | § 9 | Aufgaben der Länder |
-| § 10 | Berichtspflichten des Bundes und der Länder |
-| § 11 | Rechte und Pflichten der Pflegeeinrichtungen |
-| § 12 | Aufgaben der Pflegekassen |
+| § 10 | Kompetenzzentrum Digitalisierung und Pflege |
+| § 11 | Förderung von Innovation und Digitalisierung |
+| § 12 | Förderung guter Versorgung |
 | § 13 | Verhältnis der Leistungen der Pflegeversicherung zu anderen Sozialleistungen |
 |  |  |
 | Zweites Kapitel |
@@ -33,6 +35,7 @@
 | § 18c | Entscheidung über den Antrag, Fristen |
 | § 18d | Berichtspflichten und Statistik zum Verfahren zur Feststellung der Pflegebedürftigkeit |
 | § 18e | Weiterentwicklung des Verfahrens zur Pflegebegutachtung durch Modellvorhaben, Studien und wissenschaftliche Expertisen |
+| § 18f | Beirat zur Weiterentwicklung des Pflegebedürftigkeitsbegriffs, des Begutachtungsinstrumentes und des Verfahrens zur Pflegebegutachtung |
 | § 19 | Begriff der Pflegeperson |
 |  |  |
 | Drittes Kapitel |
@@ -67,6 +70,7 @@
 | § 34 | Ruhen der Leistungsansprüche |
 | § 35 | Erlöschen der Leistungsansprüche |
 | § 35a | Teilnahme an einem Persönlichen Budget nach § 29 des Neunten Buches |
+| § 35b | Abtretung bei Kostenerstattung |
 |  |  |
 | Dritter Abschnitt |
 | Leistungen |
@@ -77,11 +81,13 @@
 | § 37 | Pflegegeld für selbst beschaffte Pflegehilfen |
 | § 38 | Kombination von Geldleistung und Sachleistung (Kombinationsleistung) |
 | § 38a | (weggefallen) |
-| § 39 | Verhinderungspflege |
-| § 39a | Ergänzende Unterstützung bei Nutzung von digitalen Pflegeanwendungen |
+| § 39 | Überbrückungsbetrag |
+| § 39a | Pflegesachleistungen in pflegerischen Akutsituationen |
+| § 39b | Verhinderungspflege |
 | § 40 | Pflegehilfsmittel und wohnumfeldverbessernde Maßnahmen |
 | § 40a | Digitale Pflegeanwendungen |
 | § 40b | Leistungsanspruch beim Einsatz digitaler Pflegeanwendungen |
+| § 40c | Ergänzende Unterstützung bei Nutzung von digitalen Pflegeanwendungen |
 |  |  |
 | Zweiter Titel |
 | Teilstationäre Pflege und Kurzzeitpflege |
@@ -89,8 +95,8 @@
 | § 42 | Kurzzeitpflege |
 |  |  |
 | Dritter Titel |
-| Gemeinsamer Jahresbetrag für Verhinderungspflege und Kurzzeitpflege |
-| § 42a | Gemeinsamer Jahresbetrag |
+| (weggefallen) |
+| § 42a | (weggefallen) |
 | Vierter Titel |
 | Pflegerische Versorgung bei Vorsorge- oder Rehabilitationsmaßnahmen der Pflegeperson |
 | § 42b | Versorgung Pflegebedürftiger bei Inanspruchnahme von Vorsorge- oder Rehabilitationsleistungen durch die Pflegeperson |
@@ -164,7 +170,7 @@
 | Medizinische Dienste, Medizinischer Dienst Bund |
 | § 53c | Medizinische Dienste, Medizinischer Dienst Bund, Übergangsregelung |
 | § 53d | Aufgaben des Medizinischen Dienstes Bund |
-|  |  |
+| § 53e | Datenbank des Medizinischen Dienstes Bund zu den Ergebnissen von Begutachtungen und Qualitätsprüfungen |
 |  |  |
 | Sechstes Kapitel |
 | Finanzierung |
@@ -219,6 +225,7 @@
 | § 73a | Beeinträchtigungen bei Versorgungsverträgen |
 | § 74 | Kündigung von Versorgungsverträgen |
 | § 75 | Rahmenverträge, Bundesempfehlungen und -vereinbarungen über die pflegerische Versorgung |
+| § 75a | Praktische Erprobung innovativer Konzepte |
 | § 76 | Schiedsstelle |
 |  |  |
 | Dritter Abschnitt |
@@ -256,6 +263,7 @@
 | § 87b | (weggefallen) |
 | § 88 | Zusatzleistungen |
 | § 88a | Wirtschaftlich tragfähige Vergütung für Kurzzeitpflege |
+| § 88b | Erstattung von Vorhaltekosten bei Akut-Kurzzeitpflege |
 |  |  |
 | Dritter Abschnitt |
 | Vergütung der ambulanten Pflegeleistungen |
@@ -341,6 +349,7 @@
 | § 113b | Qualitätsausschuss |
 | § 113c | Personalbemessung in vollstationären Pflegeeinrichtungen |
 | § 113d | Geschäftsstelle zur Begleitung und Unterstützung der fachlich fundierten Personal- und Organisationsentwicklung von Pflegeeinrichtungen |
+| § 113e | Transformationsstellenanteile in vollstationären Pflegeeinrichtungen |
 | § 114 | Qualitätsprüfungen |
 | § 114a | Durchführung der Qualitätsprüfungen |
 | § 114b | Erhebung und Übermittlung von indikatorenbezogenen Daten zur vergleichenden Messung und Darstellung von Ergebnisqualität in vollstationären Pflegeeinrichtungen |
@@ -364,9 +373,9 @@
 | § 122 | Kooperationsprojekt zu Erleichterungen in der Praxis bei der Beantragung von Leistungen der Pflegeversicherung |
 | § 123 | Gemeinsame Modellvorhaben für Unterstützungsmaßnahmen und -strukturen vor Ort und im Quartier |
 | § 124 | Wissenschaftliche Begleitung und Auswertung der gemeinsamen Modellvorhaben für Unterstützungsmaßnahmen und -strukturen vor Ort und im Quartier |
-| § 125 | Modellvorhaben zur Einbindung der Pflegeeinrichtungen in die Telematikinfrastruktur |
+| § 125 | (weggefallen) |
 | § 125a | Modellvorhaben zur Erprobung von Telepflege |
-| § 125b | Kompetenzzentrum Digitalisierung und Pflege |
+| § 125b | (weggefallen) |
 | § 125c | Modellvorhaben zur Erprobung digitaler Verhandlungen der Pflegevergütung |
 | § 125d | Modellvorhaben zur Erprobung der Flexibilisierung der Leistungserbringung stationärer Pflegeeinrichtungen |
 |  |
@@ -396,11 +405,13 @@
 | Überleitungs- und Übergangsrecht |
 |  |  |
 | Erster Abschnitt |
-| Regelungen zur Rechtsanwendung im Übergangszeitraum, zur Überleitung in die Pflegegrade, zum Besitzstandsschutz für Leistungen der Pflegeversicherung sowie Übergangsregelungen im Begutachtungsverfahren im Rahmen der Einführung des neuen Pflegebedürftigkeitsbegriffs |
+| Regelungen zur Rechtsanwendung im Übergangszeitraum, zur Überleitung in die Pflegegrade, zum Besitzstandsschutz für Leistungen der Pflegeversicherung und Übergangsregelungen im Begutachtungsverfahren im Rahmen der Einführung des neuen Pflegebedürftigkeitsbegriffs sowie weitere Übergangsregelungen im Begutachtungsverfahren |
 | § 140 | Anzuwendendes Recht und Überleitung in die Pflegegrade |
 | § 141 | Besitzstandsschutz und Übergangsrecht zur sozialen Sicherung von Pflegepersonen |
 | § 142 | Übergangsregelungen im Begutachtungsverfahren |
 | § 142a | Übergangsregelung für eine telefonische Begutachtung |
+| § 142b | Übergangsregelung zur Anpassung der Schwellenwerte zum 1. Januar 2027 |
+| § 142c | Übergangsregelung zu den Inhalten des Gutachtens nach § 18b Absatz 1 Satz 1 Nummer 3 |
 | § 143 | Sonderanpassungsrecht für die Allgemeinen Versicherungsbedingungen und die technischen Berechnungsgrundlagen privater Pflegeversicherungsverträge |
 |  |  |
 | Zweiter Abschnitt |

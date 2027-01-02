@@ -18,7 +18,7 @@ Apotheken
 - [§ 5 Wissenschaftliche und sonstige Hilfsmittel](0005.md)
 - [§ 6 Allgemeine Vorschriften über die Herstellung und Prüfung](0006.md)
 - [§ 7 Rezepturarzneimittel](0007.md)
-- [§ 8 Defekturarzneimittel](0008.md)
+- [§ 8 Defekturarzneimittel und Arzneimittel für den Praxis-, Stations- oder Rettungsdienstbedarf](0008.md)
 - [§ 9 Herstellung medizinischer Gase mithilfe industrieller Verfahren in Krankenhäusern](0009.md)
 - [§ 10 (weggefallen)](0010.md)
 - [§ 11 Ausgangsstoffe](0011.md)

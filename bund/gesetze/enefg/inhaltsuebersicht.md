@@ -2,40 +2,42 @@
 
 Abschnitt 1
 Allgemeine Vorschriften
-| § 1 | Zweck des Gesetzes, Berichtspflicht |
-| § 2 | Anwendungsbereich |
-| § 3 | Begriffsbestimmungen |
-| § 4 | Energieeffizienzziele |
+| § 1 | Zweck des Gesetzes |
+| § 2 | Begriffsbestimmungen |
+| § 3 | (weggefallen) |
+| § 4 | (weggefallen) |
+| § 5 | Grundsatz Energieeffizienz an erster Stelle |
 Abschnitt 2
-Jährliche Endenergieeinsparverpflichtung des Bundes und der Länder
-sowie Verpflichtung öffentlicher Stellen
-| § 5 | Einsparung von Endenergie |
-| § 6 | Einsparverpflichtung öffentlicher Stellen; Verordnungsermächtigungen |
+Verpflichtung öffentlicher Sektor
+| § 6 | Energieeinsparverpflichtung öffentlicher Einrichtungen |
+| § 6a | Datenerfassung Bund und Länder; Meldung im Energieverbrauchsregister |
+| § 6b | Verordnungsermächtigungen |
+| § 6c | Erwerb oder Anmietung bestehender Gebäude durch Auftraggeber nach § 98 des Gesetzes gegen Wettbewerbsbeschränkungen |
 | § 7 | Aufgaben der Bundesstelle für Energieeffizienz |
 Abschnitt 3
 Energie- oder Umweltmanagementsysteme und Umsetzungspläne für Unternehmen
 | § 8 | Einrichtung von Energie- oder Umweltmanagementsystemen |
 | § 9 | Umsetzungspläne von Endenergieeinsparmaßnahmen |
-| § 10 | Stichprobenkontrolle hinsichtlich der Einrichtung von Energie- und Umweltmanagementsystemen und der Umsetzungspläne von Energieeinsparmaßnahmen |
+| § 10 | (weggefallen) |
 Abschnitt 4
 Energieeffizienz in Rechenzentren
-| § 11 | Klimaneutrale Rechenzentren |
+| § 11 | Energieeffiziente Rechenzentren |
 | § 12 | Energie- und Umweltmanagementsysteme in Rechenzentren |
 | § 13 | Informationspflicht für Betreiber von Rechenzentren und für Betreiber von Informationstechnik; Verordnungsermächtigung |
 | § 14 | Energieeffizienzregister für Rechenzentren |
-| § 15 | Information und Beratung im Kundenverhältnis |
+| § 15 | (weggefallen) |
 Abschnitt 5
 Abwärme
-| § 16 | Vermeidung und Verwendung von Abwärme |
+| § 16 | Vermeidung und Verwendung von Abwärme; Kosten-Nutzen-Analyse |
 | § 17 | Plattform für Abwärme |
 Abschnitt 6
-Klimaneutrale Unternehmen
-| § 18 | Klimaneutrale Unternehmen; Verordnungsermächtigung |
+Vollzug
+| § 18 | Stichproben |
 Abschnitt 7
 Schlussvorschriften
 | § 19 | Bußgeldvorschriften |
 | § 20 | Übergangsvorschrift |
 | § 21 | Ausschluss |
-| Anlage 1 | Aufteilung der Endenergieeinsparung unter den Ländern |
+| Anlage 1 (zu § 6a) | Verpflichtende Vorgaben für die Datenbereitstellung der Endenergieverbräuche im öffentlichen Sektor |
 | Anlage 2 | Erklärung für eingerichtete Energie- oder Umweltmanagementsysteme |
 | Anlage 3 | Informationen von Betreibern von Rechenzentren |

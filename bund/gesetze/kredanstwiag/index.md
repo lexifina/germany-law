@@ -16,5 +16,6 @@
 - [§ 12 Rechtsaufsicht](0012.md)
 - [§ 12a Verordnungsermächtigung; Anordnungsbefugnis](0012a.md)
 - [§ 12b Finanzierungen durch ein rechtlich selbständiges Unternehmen](0012b.md)
+- [§ 12c Verordnungsermächtigung zur Übertragung der Durchführung von Aufgaben und Geschäften auf die Anstalt zur ausschließlichen Wahrnehmung](0012c.md)
 - [§ 13 Auflösung](0013.md)
 - [§ 14 Inkrafttreten](0014.md)

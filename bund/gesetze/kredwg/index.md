@@ -73,17 +73,17 @@
 - [(XXXX) §§ 13a u. 13b (weggefallen)](xxxx-13a-u-13b.md)
 - [§ 13c Gruppeninterne Transaktionen mit gemischten Holdinggesellschaften](0013c.md)
 - [§ 13d (weggefallen)](0013d.md)
-- [§ 14 Millionenkredite](0014.md)
+- [§ 14 (weggefallen)](0014.md)
 - [§ 15 Organtransaktionen](0015.md)
 - [§ 16](0016.md)
 - [§ 17 Haftungsbestimmung](0017.md)
 - [§ 18 Kreditunterlagen](0018.md)
 - [§ 18a Verbraucherdarlehen und Finanzierungshilfen; Verordnungsermächtigung](0018a.md)
-- [§ 19 Begriff des Kredits für § 14 und des Kreditnehmers für die §§ 14, 15 und 18](0019.md)
-- [§ 20 Ausnahmen von den Verpflichtungen nach § 14](0020.md)
+- [§ 19 Begriff des Kreditnehmers für die §§ 15 und 18 und des Aufsichtsorgans für die §§ 15 und 17](0019.md)
+- [§ 20 (weggefallen)](0020.md)
 - [(XXXX) §§ 20a bis 20c (weggefallen)](xxxx-20a-bis-20c.md)
 - [§ 21 Begriff des Kredits für die §§ 15 bis 18](0021.md)
-- [§ 22 Verordnungsermächtigung für Millionenkredite](0022.md)
+- [§ 22 (weggefallen)](0022.md)
 
 ### 2a. Refinanzierungsregister
 
@@ -135,6 +135,7 @@
 - [§ 25k Verstärkte Sorgfaltspflichten](0025k.md)
 - [§ 25l Geldwäscherechtliche Pflichten für Finanzholding-Gesellschaften](0025l.md)
 - [§ 25m Verbotene Geschäfte](0025m.md)
+- [§ 25n Unterstützung Verdeckter Ermittlungen und des Zeugenschutzes](0025n.md)
 
 ### 5b. Vorlage von Rechnungslegungsunterlagen
 
@@ -296,8 +297,6 @@
 - [§ 54 Verbotene Geschäfte, Handeln ohne Erlaubnis](0054.md)
 - [§ 54a Strafvorschriften](0054a.md)
 - [§ 55 Verletzung der Pflicht zur Anzeige der Zahlungsunfähigkeit oder der Überschuldung](0055.md)
-- [§ 55a Unbefugte Verwertung von Angaben über Millionenkredite](0055a.md)
-- [§ 55b Unbefugte Offenbarung von Angaben über Millionenkredite](0055b.md)
 - [§ 56 Bußgeldvorschriften](0056.md)
 - [§ 57 Bußgeldvorschriften](0057.md)
 - [§ 58 (weggefallen)](0058.md)

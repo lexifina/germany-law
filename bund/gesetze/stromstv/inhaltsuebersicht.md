@@ -75,3 +75,4 @@
 |  |
 | Schlussbestimmungen |
 | § 21 | Übergangsregelung |
+| § 22 | Zeitlich begrenzte Fassungen einzelner Verordnungsvorschriften |

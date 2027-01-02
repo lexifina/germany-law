@@ -133,7 +133,7 @@
 | § 25k | Verstärkte Sorgfaltspflichten |
 | § 25l | Geldwäscherechtliche Pflichten für Finanzholding-Gesellschaften |
 | § 25m | Verbotene Geschäfte |
-| § 25n | (weggefallen) |
+| § 25n | Unterstützung Verdeckter Ermittlungen und des Zeugenschutzes |
 |  |  |
 |  | 5b.Vorlage von Rechnungslegungsunterlagen |
 |  |  |

@@ -92,9 +92,9 @@ Planungswettbewerbe
 | § 63 | Preisgericht |
 Abschnitt 5
 Übergangs- und Schlussbestimmungen
-| § 64 | Übergangsbestimmungen |
+| § 64 | Übergangsbestimmung |
 | § 65 | Fristenberechnung |
-| § 66 | Anwendungsbestimmungen aus Anlass der Einführung von eForms |
+| § 66 | (weggefallen) |
 | Anlage 1 (zu § 28 Absatz 2) | Technische Anforderungen, Begriffsbestimmungen |
 |  |  |
 |  |  |
