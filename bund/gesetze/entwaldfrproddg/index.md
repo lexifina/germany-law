@@ -1,0 +1,18 @@
+# Gesetz zur Durchführung der EU-Verordnung für entwaldungsfreie Produkte
+
+- [Inhaltsübersicht](inhaltsuebersicht.md)
+- [§ 1 Anwendungsbereich](0001.md)
+- [§ 2 Begriffsbestimmungen](0002.md)
+- [§ 3 Aufgabenübertragung](0003.md)
+- [§ 4 Aufgabendurchführung](0004.md)
+- [§ 5 Maßnahmen der für die Durchführung zuständigen Behörden](0005.md)
+- [§ 6 Durchführung der Überwachung](0006.md)
+- [§ 7 Probenahme](0007.md)
+- [§ 8 Duldungs- und Auskunftspflichten](0008.md)
+- [§ 9 Verordnungsermächtigung](0009.md)
+- [§ 10 Weitere Verordnungsermächtigungen](0010.md)
+- [§ 11 Strafvorschriften zur Verordnung (EU) 2023/1115](0011.md)
+- [§ 12 Bußgeldvorschriften](0012.md)
+- [§ 13 Bußgeldvorschriften zur Verordnung (EU) 2023/1115](0013.md)
+- [§ 14 Einziehung](0014.md)
+- [§ 15 Weitere Maßnahmen](0015.md)
