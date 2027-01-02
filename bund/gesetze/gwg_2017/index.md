@@ -35,6 +35,7 @@
 ## Abschnitt 4 Transparenzregister
 
 - [§ 18 Einrichtung des Transparenzregisters und registerführende Stelle](0018.md)
+- [§ 18a Bestätigung von Vertretungsberechtigung](0018a.md)
 - [§ 19 Angaben zum wirtschaftlich Berechtigten](0019.md)
 - [§ 19a Angaben zu Immobilien](0019a.md)
 - [§ 19b Erfassung und Zuordnung von Immobilien](0019b.md)
@@ -43,12 +44,14 @@
 - [§ 21 Transparenzpflichten im Hinblick auf bestimmte Rechtsgestaltungen](0021.md)
 - [§ 22 Zugängliche Dokumente und Datenübermittlung an das Transparenzregister, Verordnungsermächtigung](0022.md)
 - [§ 23 Einsichtnahme in das Transparenzregister, Verordnungsermächtigung](0023.md)
-- [§ 23a Meldung von Unstimmigkeiten an die registerführende Stelle](0023a.md)
-- [§ 23b Meldung von Unstimmigkeiten bei der Zuordnung von Immobilien](0023b.md)
+- [§ 23a Einsichtnahme und Verfahren bei berechtigtem Interesse](0023a.md)
+- [§ 23b Meldung von Unstimmigkeiten und Unstimmigkeitsprüfung durch die registerführende Stelle](0023b.md)
+- [§ 23c Meldung von Unstimmigkeiten bei der Zuordnung von Immobilien](0023c.md)
 - [§ 24 Gebühren und Auslagen, Verordnungsermächtigung](0024.md)
 - [§ 25 Übertragung der Führung des Transparenzregisters, Verordnungsermächtigung](0025.md)
 - [§ 26 Europäisches System der Registervernetzung, Verordnungsermächtigung](0026.md)
 - [§ 26a Abruf durch bestimmte Behörden](0026a.md)
+- [§ 26b Informationspflichten gegenüber der Europäischen Kommission](0026b.md)
 
 ## Abschnitt 5 Zentralstelle für Finanztransaktionsuntersuchungen
 
@@ -85,13 +88,14 @@
 ## Abschnitt 7 Aufsicht, Zusammenarbeit, Bußgeldvorschriften, Datenschutz
 
 - [§ 50 Zuständige Aufsichtsbehörde](0050.md)
+- [§ 50a Koordinierende Stellen von Bund und Ländern](0050a.md)
 - [§ 51 Aufsicht, Verordnungsermächtigung](0051.md)
-- [§ 51a Verarbeitung personenbezogener Daten durch Aufsichtsbehörden](0051a.md)
+- [§ 51a Verarbeitung personenbezogener Daten](0051a.md)
 - [§ 52 Mitwirkungspflichten; Verordnungsermächtigung](0052.md)
 - [§ 53 Hinweise auf Verstöße](0053.md)
 - [§ 54 Verschwiegenheitspflicht](0054.md)
 - [§ 55 Zusammenarbeit mit anderen Behörden](0055.md)
-- [§ 56 Bußgeldvorschriften](0056.md)
+- [§ 56 Bußgeldvorschriften; Verordnungsermächtigung](0056.md)
 - [§ 57 Bekanntmachung von bestandskräftigen Maßnahmen und von unanfechtbaren Bußgeldentscheidungen](0057.md)
 - [§ 58 (weggefallen)](0058.md)
 - [§ 59 Übergangsregelung](0059.md)
