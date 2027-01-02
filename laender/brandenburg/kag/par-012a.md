@@ -1,0 +1,2 @@
+# § 12a Öffentliche Bekanntmachung
+Für diejenigen Abgabeschuldenden, die für das Kalenderjahr die gleiche Gebühr oder Steuer wie im Vorjahr zu entrichten haben, kann die Gebühr oder Steuer durch öffentliche Bekanntmachung festgesetzt werden. Für die Abgabeschuldenden treten mit dem Tage der öffentlichen Bekanntmachung die gleichen Rechtswirkungen ein, wie wenn ihnen an diesem Tage ein schriftlicher Abgabebescheid zugegangen wäre. Die öffentliche Bekanntmachung muss die Abgabeschuldnerin oder den Abgabeschuldner hierauf hinweisen und über den Rechtsbehelf belehren.

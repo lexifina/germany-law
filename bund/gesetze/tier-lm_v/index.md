@@ -1,0 +1,17 @@
+# Verordnung zur Regelung bestimmter Fragen der amtlichen Überwachung des Herstellens, Behandelns und Inverkehrbringens von Lebensmitteln tierischen Ursprungs
+
+- [§ 1 Anwendungsbereich](0001.md)
+- [§ 2 Begriffsbestimmungen](0002.md)
+- [§ 2a Anforderungen an amtliche Tierärztinnen und Tierärzte für Kontrollaufgaben nach Artikel 13 Absatz 1 Satz 2 Buchstabe a der Delegierten Verordnung (EU) 2019/624](0002a.md)
+- [§ 3 Amtliche Fachassistenten, Verordnungsermächtigung](0003.md)
+- [§ 4 Personal von Schlachtbetrieben](0004.md)
+- [§ 5 Fleischhygienerechtliche Maßnahmen im Rahmen von Zoonosen- und Seuchentilgungsprogrammen](0005.md)
+- [§ 6 Fleischuntersuchung und Untersuchung auf Trichinen vor Abgabe kleiner Mengen erlegten Wildes](0006.md)
+- [§ 7 Schlachttieruntersuchung bei der Abgabe kleiner Mengen Fleisch von Geflügel oder Hasentieren](0007.md)
+- [§ 7a Amtliche Untersuchungen bei der Gewinnung von Fleisch für den eigenen häuslichen Verbrauch](0007a.md)
+- [§ 7b Tierartspezifische Kriterien für und Anforderungen an die Durchführung der Schlachttieruntersuchung im Herkunftsbetrieb](0007b.md)
+- [§ 8 Kennzeichnung der Genusstauglichkeit](0008.md)
+- [§ 9 (weggefallen)](0009.md)
+- [§ 10 Rückstandsüberwachung](0010.md)
+- [§ 11 Übergangsvorschriften](0011.md)
+- [Anlage 1 (zu § 8)Stempel zur Kennzeichnung der Genusstauglichkeit](anlage-1.md)

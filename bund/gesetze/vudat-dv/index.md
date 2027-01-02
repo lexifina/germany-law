@@ -1,0 +1,15 @@
+# Verordnung zur Durchführung der Verkehrsunternehmensdatei nach dem Güterkraftverkehrsgesetz
+
+- [Eingangsformel](eingangsformel.md)
+- [§ 1 Verkehrsunternehmensdatei](0001.md)
+- [§ 2 Zu speichernde Daten](0002.md)
+- [§ 3 Datenübermittlung aus der Verkehrsunternehmensdatei](0003.md)
+- [§ 4 Datenübermittlung an das Bundesamt zum Zwecke der Führung der Verkehrsunternehmensdatei, Datenlöschung](0004.md)
+- [§ 4a Datenübermittlung an das Bundesamt zum Zwecke der Führung der Datei über abgeschlossene Bußgeldverfahren und Datenabruf](0004a.md)
+- [§ 4b Verfahren der Datenübermittlung an das Bundesamt zum Zwecke der allgemeinen Risikoeinstufung](0004b.md)
+- [§ 5 Auskunft an Behörden](0005.md)
+- [§ 6 Verantwortung für die Datenübermittlung und die Datenrichtigkeit](0006.md)
+- [§ 7 Organisatorische und technische Leitlinien und Maßnahmen](0007.md)
+- [§ 8 Ordnungswidrigkeiten](0008.md)
+- [§ 9 Inkrafttreten](0009.md)
+- [Schlussformel](schlussformel.md)

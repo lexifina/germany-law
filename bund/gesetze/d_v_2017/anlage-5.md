@@ -1,0 +1,29 @@
+# Anlage 5 (zu § 10 Absatz 1 Satz 2 und Absatz 2 Satz 2)Jährlicher betrieblicher Nährstoffeinsatz für Stickstoff (N) und Phosphat (P2O5) für das Düngejahr ………
+
+1. Erfassung der Daten für den betrieblichen Nährstoffeinsatz
+  – Eindeutige Bezeichnung des Betriebes: ..........
+  – Größe des Betriebes in Hektar landwirtschaftlich genutzter Fläche: ..........
+  – Beginn und Ende des Düngejahres: ..........
+  – Datum der Erstellung: ..........
+  – Gesamtbetrieblicher Düngebedarf:
+    • Stickstoff (in kg N): ..........
+    • Phosphat (in kg P2O5): .........
+2. Erfassung der im Betrieb aufgebrachten Nährstoffe
+  |  | 1 | 2 | 3 | 4 |
+  |  | Stickstoff | Phosphat |
+  |  |  | kg N |  | kg P2O5 |
+  | 1. | Mineralische Düngemittel |  | Mineralische Düngemittel |  |
+  | 2. | Wirtschaftsdünger tierischer Herkunft |  | Wirtschaftsdünger tierischer Herkunft |  |
+  | 3. | davon verfügbarer Stickstoff |  | Weidehaltung |  |
+  | 4. | Weidehaltung |  | Sonstige organische Düngemittel |  |
+  | 5. | Sonstige organische Düngemittel |  | Bodenhilfsstoffe |  |
+  | 6. | davon verfügbarer Stickstoff |  | Kultursubstrate |  |
+  | 7. | Bodenhilfsstoffe |  | Pflanzenhilfsmittel |  |
+  | 8. | Kultursubstrate |  | Abfälle zur Beseitigung (§ 28 Absatz 2 oder 3 KrWG) |  |
+  | 9. | Pflanzenhilfsmittel |  | Sonstige |  |
+  | 10. | Abfälle zur Beseitigung (§ 28 Absatz 2 oder 3 KrWG) |  |  |  |
+  | 11. | Stickstoffbindung durch Leguminosen |  |  |  |
+  | 12. | Sonstige |  |  |  |
+  | 13. | Summe Gesamtstickstoff |  | Summe Phosphat |  |
+  | 14. | Summe Gesamtstickstoff in kg N pro ha landwirtschaftlich genutzter Fläche nach § 6 Absatz 4 |  |  |  |
+  | 15. | Summe verfügbarer Stickstoff |  |  |  |

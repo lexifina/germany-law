@@ -1,0 +1,1 @@
+# Verordnung über hochwassergefährdete Gebiete im tidebeeinflussten Einzugsbereich der Weser, der Lesum und der Ochtum in der Stadtgemeinde Bremen (Hochwassergebietsverordnung Weser - Weser-HwGebV) vom 26. September 2017

@@ -1,0 +1,2 @@
+# § 29c Disziplinargericht für Notarinnen und Notare
+Die der Landesjustizverwaltung zustehenden Befugnisse und Aufgaben zur Ernennung der Beisitzerinnen und Beisitzer am Disziplinargericht für Notarinnen und Notare nach § 103 Absatz 1 der Bundesnotarordnung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 303-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 2 des Gesetzes vom 15. Juli 2022 (BGBl. I S. 1146) geändert worden ist, in der jeweils geltenden Fassung, werden auf die Präsidentin oder den Präsidenten des Oberlandesgerichts Dresden übertragen.

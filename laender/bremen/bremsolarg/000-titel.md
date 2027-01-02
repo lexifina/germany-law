@@ -1,0 +1,1 @@
+# Bremisches Gesetz zur Beschleunigung des Ausbaus von Anlagen zur Stromerzeugung aus solarer Strahlungsenergie (Bremisches Solargesetz - BremSolarG) in der Fassung der Bekanntmachung vom 29. Mai 2024

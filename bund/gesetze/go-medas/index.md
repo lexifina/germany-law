@@ -1,0 +1,15 @@
+# Geschäftsordnung des Ausschusses für medizinische Ausstattung in der Seeschifffahrt
+
+- [Inhaltsverzeichnis](inhaltsverzeichnis.md)
+- [§ 1 Mitglieder](0001.md)
+- [§ 2 Vorsitz](0002.md)
+- [§ 3 Leitung der Sitzungen](0003.md)
+- [§ 4 Geschäftsführung](0004.md)
+- [§ 5 Sitzungen](0005.md)
+- [§ 6 Ladung zur Sitzung](0006.md)
+- [§ 7 Tagesordnung](0007.md)
+- [§ 8 Elektronische Versendung](0008.md)
+- [§ 9 Aufgabenübertragung; Hinzuziehung Dritter; Kosten](0009.md)
+- [§ 10 Beschlüsse](0010.md)
+- [§ 11 Ausschussangelegenheiten, Ergebnisniederschriften](0011.md)
+- [§ 12 Unterausschüsse](0012.md)

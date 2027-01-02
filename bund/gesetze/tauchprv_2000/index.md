@@ -1,0 +1,22 @@
+# Verordnung über die Prüfung zum anerkannten Abschluss
+Geprüfter Taucher/Geprüfte Taucherin
+
+- [Eingangsformel](eingangsformel.md)
+- [§ 1 Anwendungsbereich](0001.md)
+- [§ 2 Ziel der beruflichen Fortbildung und Bezeichnung des Abschlusses](0002.md)
+- [§ 3 Zulassungsvoraussetzungen](0003.md)
+- [§ 4 Dauer und Inhalt des Fortbildungsganges](0004.md)
+- [§ 5 Gliederung der Prüfung](0005.md)
+- [§ 6 Fachtheoretischer Teil](0006.md)
+- [§ 7 Fachpraktischer Teil](0007.md)
+- [§ 8 Befreiung von einzelnen Prüfungsbestandteilen](0008.md)
+- [§ 9 Bewerten der Prüfungsleistungen](0009.md)
+- [§ 10 Bestehen der Prüfung, Gesamtnote](0010.md)
+- [§ 11 Zeugnisse](0011.md)
+- [§ 12 Wiederholung der Prüfung](0012.md)
+- [§ 13 Übergangsvorschriften](0013.md)
+- [§ 14 Inkrafttreten, Außerkrafttreten](0014.md)
+- [Anlage 1 (zu den §§ 9 und 10)Bewertungsmaßstab und -schlüssel](anlage-1.md)
+- [Anlage 2 (zu § 11)Zeugnisinhalte](anlage-2.md)
+- [Anlage 3 (zu § 4 Abs. 3)](anlage-3.md)
+- [Anlage 4 (zu § 4 Abs. 2)](anlage-4.md)

@@ -1,0 +1,15 @@
+# Verordnung über die Laufbahnen der Bundesbankbeamtinnen und Bundesbankbeamten
+
+- [Eingangsformel](eingangsformel.md)
+- [§ 1 Geltungsbereich](0001.md)
+- [§ 2 Gestaltung und Ämter der Laufbahnen](0002.md)
+- [§ 3 Einrichtung von Vorbereitungsdiensten](0003.md)
+- [§ 4 Vorbereitungsdienst für den gehobenen Bankdienst](0004.md)
+- [§ 4a Besondere Fachverwendung Bargeldlogistik im mittleren Bankdienst](0004a.md)
+- [§ 5 Befähigung für den höheren Bankdienst](0005.md)
+- [§ 6 Wechsel von Wissenschaftlerinnen und Wissenschaftlern](0006.md)
+- [§ 7 Dienstliche Beurteilung](0007.md)
+- [§ 8 Überleitung](0008.md)
+- [§ 9 Geldbearbeitungsdienst](0009.md)
+- [Anlage 1 (zu § 2 Abs 2) Laufbahnen, Ämter und Amtsbezeichnungen](anlage-1.md)
+- [Anlage 2 (zu § 8 Abs 1)](anlage-2.md)
