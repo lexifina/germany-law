@@ -9,8 +9,7 @@
 - [§ 2 Besondere Bedeutung der erneuerbaren Energien](0002.md)
 - [§ 3 Begriffsbestimmungen](0003.md)
 - [§ 4 Ausbaupfad](0004.md)
-- [§ 4a Strommengenpfad](0004a.md)
-- [§ 5 Ausbau im In- und Ausland](0005.md)
+- [§ 5 Ausbau im In- und Ausland; grenzüberschreitende Ausschreibungen](0005.md)
 - [§ 6 Finanzielle Beteiligung der Kommunen am Ausbau](0006.md)
 - [§ 7 Gesetzliches Schuldverhältnis](0007.md)
 
@@ -41,33 +40,41 @@
 ### Abschnitt 3 Kosten
 
 - [§ 16 Netzanschluss](0016.md)
-- [§ 17 Kapazitätserweiterung](0017.md)
+- [§ 17 Kapazitätserweiterung, Baukostenzuschuss, Festlegungskompetenz](0017.md)
 - [§ 18 (weggefallen)](0018.md)
 
-## Teil 3 Zahlung von Marktprämie und Einspeisevergütung
+## Teil 3 Zahlungsanspruch und Zahlungspflicht der Anlagenbetreiber, Ausschreibungen, gesetzliche Bestimmung der Zahlung
 
 
-### Abschnitt 1 Arten des Zahlungsanspruchs
+### Abschnitt 1 Zahlungsanspruch und Zahlungspflicht der Anlagenbetreiber
+
+
+#### Unterabschnitt 1 Arten des Zahlungsanspruchs der Anlagenbetreiber
 
 - [§ 19 Zahlungsanspruch](0019.md)
 - [§ 20 Marktprämie](0020.md)
-- [§ 21 Einspeisevergütung und Mieterstromzuschlag](0021.md)
+- [§ 21 Netzbetreiberabnahme und Mieterstromzuschlag](0021.md)
 - [§ 21a Sonstige Direktvermarktung](0021a.md)
 - [§ 21b Zuordnung zu einer Veräußerungsform, Wechsel](0021b.md)
 - [§ 21c Verfahren für die Zuordnung und den Wechsel](0021c.md)
 
-### Abschnitt 2 Allgemeine Bestimmungen zur Zahlung
+#### Unterabschnitt 2 Zahlungspflicht der Anlagenbetreiber
 
-- [§ 22 Wettbewerbliche Ermittlung der Marktprämie](0022.md)
+- [§ 21d Zahlungspflicht der Anlagenbetreiber, Refinanzierungsbeitrag](0021d.md)
+- [§ 21e Wegfall des Refinanzierungsbeitrags bei Verzicht auf die Marktprämie; Ausgleichszahlung](0021e.md)
+
+### Abschnitt 2 Allgemeine Bestimmungen zum Zahlungsanspruch und zur Zahlungspflicht
+
+- [§ 22 Wettbewerbliche Ermittlung des anzulegenden Werts](0022.md)
 - [§ 22a Pilotwindenergieanlagen an Land](0022a.md)
 - [§ 22b Bürgerenergiegesellschaften](0022b.md)
-- [§ 23 Allgemeine Bestimmungen zur Höhe der Zahlung](0023.md)
-- [§ 23a Besondere Bestimmung zur Höhe der Marktprämie](0023a.md)
-- [§ 23b Besondere Bestimmung zur Einspeisevergütung bei ausgeförderten Anlagen](0023b.md)
+- [§ 23 Allgemeine Bestimmungen zur Höhe der Zahlungen](0023.md)
+- [§ 23a Besondere Bestimmung zur Höhe der Marktprämie und des Refinanzierungsbeitrags](0023a.md)
+- [§ 23b Besondere Bestimmung zur Netzbetreiberabnahme in der Variante der Marktwertdurchleitung](0023b.md)
 - [§ 23c Anteilige Zahlung](0023c.md)
-- [§ 24 Zahlungsansprüche für Strom aus mehreren Anlagen](0024.md)
-- [§ 25 Beginn, Dauer und Beendigung des Anspruchs](0025.md)
-- [§ 26 Abschläge, Fälligkeit und Endabrechnung](0026.md)
+- [§ 24 Sonderregelungen für Strom aus mehreren Anlagen; Anlagenzusammenfassung](0024.md)
+- [§ 25 Beginn, Dauer und Beendigung der Zahlungspflichten](0025.md)
+- [§ 26 Fälligkeit, Abschläge und Endabrechnung](0026.md)
 - [§ 27 Aufrechnung](0027.md)
 
 ### Abschnitt 3 Ausschreibungen
@@ -79,10 +86,8 @@
 - [§ 28a Ausschreibungsvolumen und Gebotstermine für Solaranlagen des ersten Segments](0028a.md)
 - [§ 28b Ausschreibungsvolumen und Gebotstermine für Solaranlagen des zweiten Segments](0028b.md)
 - [§ 28c Ausschreibungsvolumen und Gebotstermine für Biomasse](0028c.md)
-- [§ 28d Ausschreibungsvolumen und Gebotstermine für Biomethananlagen](0028d.md)
-- [§ 28e Ausschreibungsvolumen und Gebotstermine für Innovationsausschreibungen](0028e.md)
-- [§ 28f Ausschreibungsvolumen und Gebotstermine für innovative Konzepte mit wasserstoffbasierter Stromspeicherung](0028f.md)
-- [§ 28g Ausschreibungsvolumen und Gebotstermine für Anlagen zur Erzeugung von Strom aus Grünem Wasserstoff](0028g.md)
+- [§ 28d (weggefallen)](0028d.md)
+- [§ 28e Ausschreibungsvolumen und Gebotstermine für Resilienzausschreibungen](0028e.md)
 - [§ 29 Bekanntmachung](0029.md)
 - [§ 30 Anforderungen an Gebote](0030.md)
 - [§ 30a Ausschreibungsverfahren](0030a.md)
@@ -100,14 +105,14 @@
 - [§ 36a Sicherheiten für Windenergieanlagen an Land](0036a.md)
 - [§ 36b Höchstwert für Windenergieanlagen an Land](0036b.md)
 - [§ 36c Ausschluss von Geboten für Windenergieanlagen an Land](0036c.md)
-- [§ 36d (weggefallen)](0036d.md)
+- [§ 36d Begrenzung von Entgelten zur Nutzung von Grundstücken zur Errichtung und zum Betrieb von Windenergieanlagen an Land](0036d.md)
 - [§ 36e Erlöschen von Zuschlägen für Windenergieanlagen an Land](0036e.md)
 - [§ 36f Änderungen nach Erteilung des Zuschlags für Windenergieanlagen an Land](0036f.md)
-- [§ 36g (weggefallen)](0036g.md)
+- [§ 36g Besonderes Zuschlagsverfahren für Windenergieanlagen an Land](0036g.md)
 - [§ 36h Anzulegender Wert für Windenergieanlagen an Land](0036h.md)
-- [§ 36i Dauer des Zahlungsanspruchs für Windenergieanlagen an Land](0036i.md)
+- [§ 36i Dauer der Zahlungspflichten für Windenergieanlagen an Land](0036i.md)
 - [§ 36j Zusatzgebote](0036j.md)
-- [§ 36k (weggefallen)](0036k.md)
+- [§ 36k Besondere Zahlungsbestimmungen für Windenergieanlagen an Land von Bürgerenergiegesellschaften](0036k.md)
 
 #### Unterabschnitt 3 Ausschreibungen für Solaranlagen des ersten Segments
 
@@ -115,11 +120,11 @@
 - [§ 37a Sicherheiten für Solaranlagen des ersten Segments](0037a.md)
 - [§ 37b Höchstwert für Solaranlagen des ersten Segments](0037b.md)
 - [§ 37c Nichtberücksichtigung von Geboten in benachteiligten Gebieten; Verordnungsermächtigung für die Länder](0037c.md)
-- [§ 37d Besonderes Zuschlagsverfahren für Solaranlagen des ersten Segments](0037d.md)
+- [§ 37d (weggefallen)](0037d.md)
 - [§ 37e Erlöschen von Zuschlägen für Solaranlagen des ersten Segments](0037e.md)
-- [§ 38 Zahlungsberechtigung für Solaranlagen des ersten Segments](0038.md)
-- [§ 38a Ausstellung von Zahlungsberechtigungen für Solaranlagen des ersten Segments](0038a.md)
-- [§ 38b Anzulegender Wert für Solaranlagen des ersten Segments](0038b.md)
+- [§ 38 Besondere Zahlungsbestimmungen für Solaranlagen des ersten Segments](0038.md)
+- [§ 38a Anpassung des anzulegenden Werts bei besonderen Solaranlagen](0038a.md)
+- [§ 38b Ersetzen von Solaranlagen des ersten Segments](0038b.md)
 
 #### Unterabschnitt 4 Ausschreibungen für Solaranlagen des zweiten Segments
 
@@ -127,8 +132,8 @@
 - [§ 38d Projektsicherungsbeitrag](0038d.md)
 - [§ 38e Höchstwert für Solaranlagen des zweiten Segments](0038e.md)
 - [§ 38f Zuschläge für Solaranlagen des zweiten Segments](0038f.md)
-- [§ 38g Dauer des Zahlungsanspruchs für Solaranlagen des zweiten Segments](0038g.md)
-- [§ 38h Anzulegender Wert für Solaranlagen des zweiten Segments](0038h.md)
+- [§ 38g Dauer der Zahlungspflichten für Solaranlagen des zweiten Segments](0038g.md)
+- [§ 38h Ersetzen von Solaranlagen des zweiten Segments](0038h.md)
 - [§ 38i (weggefallen)](0038i.md)
 
 #### Unterabschnitt 5 Ausschreibungen für Biomasseanlagen
@@ -144,19 +149,14 @@
 - [§ 39h Dauer des Zahlungsanspruchs für Biomasseanlagen](0039h.md)
 - [§ 39i Besondere Zahlungsbestimmungen für Biomasseanlagen](0039i.md)
 
-#### Unterabschnitt 6 Ausschreibungen für Biomethananlagen
+#### Unterabschnitt 6 (weggefallen)
 
-- [§ 39j Anwendbarkeit des Unterabschnitts 5](0039j.md)
-- [§ 39k Gebote für Biomethananlagen](0039k.md)
-- [§ 39l Höchstwert für Biomethananlagen](0039l.md)
-- [§ 39m Besondere Zahlungsbestimmungen für Biomethananlagen](0039m.md)
+- [(XXXX) §§ 39j bis 39m (weggefallen)](xxxx-39j-bis-39m.md)
 
-#### Unterabschnitt 7 Ausschreibungen für innovative Konzepte
+#### Unterabschnitt 7 Resilienzausschreibungen
 
-- [§ 39n Innovationsausschreibungen](0039n.md)
-- [§ 39o Ausschreibungen für innovative Konzepte mit wasserstoffbasierter Stromspeicherung](0039o.md)
-- [§ 39p Ausschreibungen für Anlagen zur Erzeugung von Strom aus Grünem Wasserstoff](0039p.md)
-- [§ 39q Besondere Zahlungsbestimmungen für Anlagen zur Erzeugung von Strom aus Grünem Wasserstoff](0039q.md)
+- [§ 39n Resilienzausschreibungen](0039n.md)
+- [(XXXX) §§ 39o bis 39q (weggefallen)](xxxx-39o-bis-39q.md)
 
 ### Abschnitt 4 Gesetzliche Bestimmung der Zahlung
 
@@ -186,17 +186,15 @@
 
 ### Abschnitt 5 Rechtsfolgen und Strafen
 
-- [§ 51 Verringerung des Zahlungsanspruchs bei negativen Preisen](0051.md)
-- [§ 51a Verlängerung des Vergütungszeitraums bei negativen Preisen](0051a.md)
+- [§ 51 Verringerung des Zahlungsanspruchs und der Zahlungspflicht bei negativen Preisen](0051.md)
+- [§ 51a Verlängerung des Zahlungszeitraums bei negativen Preisen](0051a.md)
 - [§ 51b Verringerung des Zahlungsanspruchs für Biogasanlagen in Ausschreibungen bei schwach positiven und negativen Preisen](0051b.md)
 - [§ 52 Zahlungen bei Pflichtverstößen](0052.md)
 - [§ 52a Netztrennung oder Unterbindung der Einspeisung durch andere Maßnahmen bei schweren Pflichtverstößen](0052a.md)
-- [§ 53 Verringerung der Einspeisevergütung](0053.md)
-- [§ 53a (weggefallen)](0053a.md)
-- [§ 53b Verringerung des Zahlungsanspruchs bei Regionalnachweisen](0053b.md)
-- [§ 53c Verringerung des Zahlungsanspruchs bei einer Stromsteuerbefreiung](0053c.md)
+- [§ 53 Verringerung des anzulegenden Werts im Rahmen der Netzbetreiberabnahme](0053.md)
+- [§ 53a Zahlungen bei überhöhtem Entgelt für die Nutzung von Grundstücken für die Errichtung und den Betrieb von Windenergieanlagen an Land](0053a.md)
+- [§ 53b Anpassung der Zahlungen bei einer Stromsteuerbefreiung](0053b.md)
 - [§ 54 Verringerung des Zahlungsanspruchs bei Ausschreibungen für Solaranlagen des ersten Segments](0054.md)
-- [§ 54a (weggefallen)](0054a.md)
 - [§ 55 Pönalen](0055.md)
 - [§ 55a Erstattung von Sicherheiten](0055a.md)
 - [§ 55b Rückforderung](0055b.md)
@@ -236,7 +234,6 @@
 
 - [§ 78 (weggefallen)](0078.md)
 - [§ 79 Herkunftsnachweise](0079.md)
-- [§ 79a Regionalnachweise](0079a.md)
 - [§ 80 Doppelvermarktungsverbot](0080.md)
 - [§ 80a Kumulierung](0080a.md)
 
@@ -265,14 +262,14 @@
 - [§ 88a Verordnungsermächtigung zu grenzüberschreitenden Ausschreibungen](0088a.md)
 - [§ 88b Verordnungsermächtigung zur Anschlussförderung von Güllekleinanlagen](0088b.md)
 - [§ 88c Verordnungsermächtigung zur Zielerreichung](0088c.md)
-- [§ 88d Verordnungsermächtigung zu Innovationsausschreibungen](0088d.md)
-- [§ 88e Verordnungsermächtigung zu den Ausschreibungen für innovative Konzepte mit wasserstoffbasierter Stromspeicherung](0088e.md)
-- [§ 88f Verordnungsermächtigung zu den Ausschreibungen für Anlagen zur Erzeugung von Strom aus Grünem Wasserstoff](0088f.md)
+- [§ 88d Verordnungsermächtigung zu Resilienzausschreibungen](0088d.md)
+- [§ 88e Verordnungsermächtigung zu Intraday-Referenzpreisen](0088e.md)
+- [§ 88f Verordnungsermächtigung zur Anwendbarkeit der Begrenzung von Entgelten zur Nutzung von Grundstücken zur Errichtung und zum Betrieb von Windenergieanlagen an Land](0088f.md)
 - [§ 89 Verordnungsermächtigung zur Stromerzeugung aus Biomasse](0089.md)
 - [§ 90 Verordnungsermächtigung zu Nachhaltigkeitsanforderungen für Biomasse](0090.md)
 - [§ 91 Verordnungsermächtigung zum Ausgleichsmechanismus](0091.md)
-- [§ 92 Verordnungsermächtigung zu Herkunftsnachweisen und Regionalnachweisen](0092.md)
-- [§ 93 Verordnungsermächtigung zu Anforderungen an Grünen Wasserstoff](0093.md)
+- [§ 92 Verordnungsermächtigung zu Herkunftsnachweisen](0092.md)
+- [§ 93 Verordnungsermächtigung zu Gebühren und Auslagen im Zusammenhang mit Herkunftsnachweisen](0093.md)
 - [§ 94 Verordnungsermächtigung zu systemdienlichem Anlagenbetrieb](0094.md)
 - [§ 95 Weitere Verordnungsermächtigungen](0095.md)
 - [§ 96 Gemeinsame Bestimmungen](0096.md)
@@ -282,15 +279,15 @@
 - [§ 97 Kooperationsausschuss](0097.md)
 - [§ 98 Jährliches Monitoring zur Zielerreichung](0098.md)
 - [§ 99 Erfahrungsbericht](0099.md)
-- [§ 99a Fortschrittsbericht Windenergie an Land](0099a.md)
-- [§ 99b Bericht zur Bürgerenergie](0099b.md)
 
 ### Abschnitt 3 Schlussbestimmungen
 
 - [§ 100 Übergangsbestimmungen](0100.md)
-- [§ 101 Beihilferechtlicher Genehmigungsvorbehalt](0101.md)
-- [Anlage 1 (zu § 23a)Höhe der Marktprämie](anlage-1.md)
+- [§ 101 Übergangsbestimmung zur Abwicklung des Regionalnachweisregisters](0101.md)
+- [§ 102 Weitere Bestimmungen für bestehende Anlagen](0102.md)
+- [§ 103 Übergangsbestimmung für Ausschreibungen für Windenergieanlagen an Land und Solaranlagen im Jahr 2027](0103.md)
+- [§ 104 Beihilferechtlicher Genehmigungsvorbehalt](0104.md)
+- [Anlage 1 (zu § 23a)Höhe der Marktprämie und des Refinanzierungsbeitrags](anlage-1.md)
 - [Anlage 2 (zu § 36h)Referenzertrag](anlage-2.md)
 - [Anlage 3 (zu § 50b)Voraussetzungen und Höhe der Flexibilitätsprämie](anlage-3.md)
-- [Anlage 4 (weggefallen)](anlage-4.md)
-- [Anlage 5 (zu § 3 Nummer 43c)Südregion](anlage-5.md)
+- [Anlage 4 (zu § 3 Nummer 36a, 38 und 43c)Nordregion, Region Mitte-Nord, Südregion](anlage-4.md)
